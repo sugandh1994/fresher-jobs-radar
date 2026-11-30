@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-11-29T07:50:16+00:00",
+  "started_at": "2026-11-30T08:51:41+00:00",
   "sources": {
     "adzuna": {
-      "fetched": 1269,
+      "fetched": 1282,
       "error": null,
-      "after_filter": 475,
-      "after_dedupe": 448
+      "after_filter": 460,
+      "after_dedupe": 424
     },
     "greenhouse": {
-      "fetched": 3599,
+      "fetched": 3598,
       "error": null,
       "boards": {
         "groww": {
@@ -22,57 +22,57 @@
           "after_filter": 0
         },
         "inmobi": {
-          "fetched": 63,
+          "fetched": 64,
           "error": null,
           "after_filter": 0
         },
         "rubrik": {
-          "fetched": 231,
+          "fetched": 237,
           "error": null,
           "after_filter": 5
         },
         "databricks": {
-          "fetched": 889,
+          "fetched": 893,
           "error": null,
           "after_filter": 0
         },
         "stripe": {
-          "fetched": 771,
+          "fetched": 770,
           "error": null,
           "after_filter": 1
         },
         "mongodb": {
-          "fetched": 424,
+          "fetched": 423,
           "error": null,
           "after_filter": 1
         },
         "okta": {
-          "fetched": 360,
+          "fetched": 358,
           "error": null,
           "after_filter": 0
         },
         "twilio": {
-          "fetched": 114,
+          "fetched": 113,
           "error": null,
           "after_filter": 0
         },
         "elastic": {
-          "fetched": 376,
+          "fetched": 371,
           "error": null,
           "after_filter": 0
         },
         "airbnb": {
-          "fetched": 200,
+          "fetched": 199,
           "error": null,
           "after_filter": 0
         },
         "hackerrank": {
-          "fetched": 32,
+          "fetched": 33,
           "error": null,
           "after_filter": 2
         },
         "highradius": {
-          "fetched": 63,
+          "fetched": 61,
           "error": null,
           "after_filter": 0
         },
@@ -86,16 +86,16 @@
       "after_dedupe": 10
     },
     "lever": {
-      "fetched": 339,
+      "fetched": 335,
       "error": null,
       "boards": {
         "meesho": {
-          "fetched": 63,
+          "fetched": 60,
           "error": null,
           "after_filter": 0
         },
         "cred": {
-          "fetched": 10,
+          "fetched": 12,
           "error": null,
           "after_filter": 0
         },
@@ -110,33 +110,33 @@
           "after_filter": 0
         },
         "fampay": {
-          "fetched": 13,
+          "fetched": 12,
           "error": null,
-          "after_filter": 3
+          "after_filter": 2
         },
         "paytm": {
-          "fetched": 198,
+          "fetched": 196,
           "error": null,
-          "after_filter": 13
+          "after_filter": 12
         }
       },
-      "after_filter": 17,
-      "after_dedupe": 16
+      "after_filter": 15,
+      "after_dedupe": 14
     }
   },
   "steps": {
-    "fetched": 5207,
-    "normalized": 5207,
-    "after_filter": 502,
-    "after_dedupe": 472,
+    "fetched": 5215,
+    "normalized": 5215,
+    "after_filter": 485,
+    "after_dedupe": 446,
     "tagged": 0,
-    "after_scope": 472,
-    "final": 472
+    "after_scope": 446,
+    "final": 446
   },
   "dedupe": {
     "removed_by_rule": {
       "url": 0,
-      "fingerprint": 26,
+      "fingerprint": 35,
       "fuzzy": 4
     },
     "examples": [
@@ -144,101 +144,119 @@
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:5982438399",
-          "title": "Apprentice. IT. Development Program",
-          "company": "Eaton Corporation",
-          "location": "Pune, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/5982438399?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:5983167727",
+          "title": "Software Engineer- Apprentice",
+          "company": "Bank of America",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/5983167727?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:5982438400",
-          "title": "Apprentice. IT. Development Program",
-          "company": "Eaton Corporation",
-          "location": "Pune, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/5982438400?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:5982738179",
+          "title": "Software Engineer- Apprentice",
+          "company": "Bank of America",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/5982738179?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:5981957182",
-          "title": "Apprentice-Technical",
+          "id": "adzuna:5982737711",
+          "title": "Apprentice - Production",
+          "company": "Piramal Pharma",
+          "location": "Madhya Pradesh, India",
+          "url": "https://www.adzuna.in/details/5982737711?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:5982736538",
+          "title": "Apprentice - Production",
+          "company": "Piramal Pharma",
+          "location": "Madhya Pradesh, India",
+          "url": "https://www.adzuna.in/details/5982736538?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:5982737711",
+          "title": "Apprentice - Production",
+          "company": "Piramal Pharma",
+          "location": "Madhya Pradesh, India",
+          "url": "https://www.adzuna.in/details/5982737711?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:5982735967",
+          "title": "Apprentice - Production",
+          "company": "Piramal Pharma",
+          "location": "Madhya Pradesh, India",
+          "url": "https://www.adzuna.in/details/5982735967?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:5982737711",
+          "title": "Apprentice - Production",
+          "company": "Piramal Pharma",
+          "location": "Madhya Pradesh, India",
+          "url": "https://www.adzuna.in/details/5982737711?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:5982731695",
+          "title": "Apprentice - Production",
+          "company": "Piramal Pharma",
+          "location": "Madhya Pradesh, India",
+          "url": "https://www.adzuna.in/details/5982731695?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:5982732637",
+          "title": "Apprentice",
           "company": "JLL",
           "location": "India",
-          "url": "https://www.adzuna.in/details/5981957182?utm_medium=api&utm_source=167425b9"
+          "url": "https://www.adzuna.in/details/5982732637?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:5981955932",
-          "title": "Apprentice - Technical",
+          "id": "adzuna:5982728809",
+          "title": "Apprentice",
           "company": "JLL",
           "location": "India",
-          "url": "https://www.adzuna.in/details/5981955932?utm_medium=api&utm_source=167425b9"
+          "url": "https://www.adzuna.in/details/5982728809?utm_medium=api&utm_source=167425b9"
         }
       },
       {
-        "rule": "fingerprint",
-        "score": null,
+        "rule": "fuzzy",
+        "score": 96.2962962962963,
         "kept": {
-          "id": "adzuna:5981958809",
-          "title": "Graduate Engineer Trainee",
-          "company": "GE HealthCare",
-          "location": "Bangalore, Karnataka, India",
-          "url": "https://www.adzuna.in/details/5981958809?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:5982719098",
+          "title": "ITI Fitter/Turner/Machinist",
+          "company": "Hire & Retain",
+          "location": "Mumbai, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/5982719098?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:5981944475",
-          "title": "Graduate Engineer Trainee",
-          "company": "GE HealthCare",
-          "location": "Bangalore, Karnataka, India",
-          "url": "https://www.adzuna.in/details/5981944475?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:5981958809",
-          "title": "Graduate Engineer Trainee",
-          "company": "GE HealthCare",
-          "location": "Bangalore, Karnataka, India",
-          "url": "https://www.adzuna.in/details/5981958809?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5981943702",
-          "title": "Graduate Engineer Trainee",
-          "company": "GE HealthCare",
-          "location": "Bangalore, Karnataka, India",
-          "url": "https://www.adzuna.in/details/5981943702?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:5980912402",
-          "title": "IT Intern",
-          "company": "Johnson Controls",
-          "location": "Bangalore, Karnataka, India",
-          "url": "https://www.adzuna.in/details/5980912402?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5980907400",
-          "title": "IT Intern",
-          "company": "Johnson Controls",
-          "location": "Bangalore, Karnataka, India",
-          "url": "https://www.adzuna.in/details/5980907400?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:5981958777",
+          "title": "Iti Fitter/Machinist/Turnur",
+          "company": "Hire & Retain",
+          "location": "Mumbai, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/5981958777?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fuzzy",
         "score": 100.0,
         "kept": {
-          "id": "adzuna:5981958777",
-          "title": "Iti Fitter/Machinist/Turnur",
+          "id": "adzuna:5982719098",
+          "title": "ITI Fitter/Turner/Machinist",
           "company": "Hire & Retain",
           "location": "Mumbai, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/5981958777?utm_medium=api&utm_source=167425b9"
+          "url": "https://www.adzuna.in/details/5982719098?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
           "id": "adzuna:5981929937",
@@ -268,24 +286,6 @@
       },
       {
         "rule": "fuzzy",
-        "score": 93.02325581395348,
-        "kept": {
-          "id": "adzuna:5972892396",
-          "title": "US IT Trainee Recruiter",
-          "company": "DevCare solutions pvt ltd",
-          "location": "Chennai, Tamil Nadu, India",
-          "url": "https://www.adzuna.in/details/5972892396?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5971629973",
-          "title": "Trainee US Recruiter",
-          "company": "DevCare solutions pvt ltd",
-          "location": "Chennai, Tamil Nadu, India",
-          "url": "https://www.adzuna.in/details/5971629973?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fuzzy",
         "score": 100.0,
         "kept": {
           "id": "lever:paytm:426a6834-1397-4e65-94af-69874c790805",
@@ -308,8 +308,8 @@
     "from_cache": 0,
     "newly_tagged": 0,
     "fallback": 0,
-    "untagged": 472,
-    "error": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChWra17zz1gJNMf54pFZJ'}",
+    "untagged": 446,
+    "error": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChYq479hY1Ldmrxvpyo9P'}",
     "usage": {
       "requests": 0,
       "input_tokens": 0,
@@ -322,11 +322,11 @@
     "role_not_other": 0,
     "city_not_other": 0,
     "total_tagged": 0,
-    "total": 472
+    "total": 446
   },
   "out_of_scope": {
     "hidden": 0,
     "examples": []
   },
-  "finished_at": "2026-11-29T07:51:36+00:00"
+  "finished_at": "2026-11-30T08:52:55+00:00"
 }
