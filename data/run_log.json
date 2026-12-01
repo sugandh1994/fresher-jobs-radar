@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-11-30T08:51:41+00:00",
+  "started_at": "2026-12-01T16:28:44+00:00",
   "sources": {
     "adzuna": {
-      "fetched": 1282,
+      "fetched": 1262,
       "error": null,
-      "after_filter": 460,
-      "after_dedupe": 424
+      "after_filter": 481,
+      "after_dedupe": 445
     },
     "greenhouse": {
-      "fetched": 3598,
+      "fetched": 3570,
       "error": null,
       "boards": {
         "groww": {
@@ -17,52 +17,52 @@
           "after_filter": 1
         },
         "druva": {
-          "fetched": 24,
+          "fetched": 18,
           "error": null,
           "after_filter": 0
         },
         "inmobi": {
-          "fetched": 64,
+          "fetched": 65,
           "error": null,
           "after_filter": 0
         },
         "rubrik": {
-          "fetched": 237,
+          "fetched": 234,
           "error": null,
-          "after_filter": 5
+          "after_filter": 3
         },
         "databricks": {
-          "fetched": 893,
+          "fetched": 883,
           "error": null,
           "after_filter": 0
         },
         "stripe": {
-          "fetched": 770,
+          "fetched": 765,
           "error": null,
           "after_filter": 1
         },
         "mongodb": {
-          "fetched": 423,
+          "fetched": 422,
           "error": null,
           "after_filter": 1
         },
         "okta": {
-          "fetched": 358,
+          "fetched": 364,
           "error": null,
           "after_filter": 0
         },
         "twilio": {
-          "fetched": 113,
+          "fetched": 114,
           "error": null,
           "after_filter": 0
         },
         "elastic": {
-          "fetched": 371,
+          "fetched": 364,
           "error": null,
           "after_filter": 0
         },
         "airbnb": {
-          "fetched": 199,
+          "fetched": 194,
           "error": null,
           "after_filter": 0
         },
@@ -77,20 +77,20 @@
           "after_filter": 0
         },
         "sigmoid": {
-          "fetched": 43,
+          "fetched": 44,
           "error": null,
           "after_filter": 0
         }
       },
-      "after_filter": 10,
-      "after_dedupe": 10
+      "after_filter": 8,
+      "after_dedupe": 8
     },
     "lever": {
-      "fetched": 335,
+      "fetched": 333,
       "error": null,
       "boards": {
         "meesho": {
-          "fetched": 60,
+          "fetched": 65,
           "error": null,
           "after_filter": 0
         },
@@ -100,7 +100,7 @@
           "after_filter": 0
         },
         "zeta": {
-          "fetched": 38,
+          "fetched": 37,
           "error": null,
           "after_filter": 1
         },
@@ -115,23 +115,23 @@
           "after_filter": 2
         },
         "paytm": {
-          "fetched": 196,
+          "fetched": 190,
           "error": null,
-          "after_filter": 12
+          "after_filter": 13
         }
       },
-      "after_filter": 15,
+      "after_filter": 16,
       "after_dedupe": 14
     }
   },
   "steps": {
-    "fetched": 5215,
-    "normalized": 5215,
-    "after_filter": 485,
-    "after_dedupe": 446,
+    "fetched": 5165,
+    "normalized": 5165,
+    "after_filter": 505,
+    "after_dedupe": 466,
     "tagged": 0,
-    "after_scope": 446,
-    "final": 446
+    "after_scope": 466,
+    "final": 466
   },
   "dedupe": {
     "removed_by_rule": {
@@ -144,18 +144,54 @@
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:5983167727",
-          "title": "Software Engineer- Apprentice",
-          "company": "Bank of America",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/5983167727?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:5984617505",
+          "title": "AR Caller - International Voice (Fresher only)",
+          "company": "Harmony United Psychiatric Care",
+          "location": "Hyderabad, Telangana, India",
+          "url": "https://www.adzuna.in/details/5984617505?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:5982738179",
-          "title": "Software Engineer- Apprentice",
-          "company": "Bank of America",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/5982738179?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:5983678450",
+          "title": "AR Caller - International Voice (Fresher only)",
+          "company": "Harmony United Psychiatric Care",
+          "location": "Golconda, Hyderabad, India",
+          "url": "https://www.adzuna.in/details/5983678450?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:5983446934",
+          "title": "ITI Fitter/Turner/machinist",
+          "company": "Hire & Retain",
+          "location": "Mumbai, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/5983446934?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:5982719098",
+          "title": "ITI Fitter/Turner/Machinist",
+          "company": "Hire & Retain",
+          "location": "Mumbai, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/5982719098?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:5984346054",
+          "title": "BITs Interns Jan - June 2027",
+          "company": "Deutsche Bank",
+          "location": "Pune, Maharashtra, India",
+          "url": "https://www.adzuna.in/land/ad/5984346054?se=dCLaSqTt8RGQdLwIYceHBQ&utm_medium=api&utm_source=167425b9&v=07CC3FACA53EC7F5C118A2E1DF6E30648B2D3E51"
+        },
+        "dropped": {
+          "id": "adzuna:5984346001",
+          "title": "BITs Interns Jan -June 2027",
+          "company": "Deutsche Bank",
+          "location": "Pune, Maharashtra, India",
+          "url": "https://www.adzuna.in/land/ad/5984346001?se=dCLaSqTt8RGQdLwIYceHBQ&utm_medium=api&utm_source=167425b9&v=4BDF34F3ECBB1E6A8F254B4DE841D93268AC51BF"
         }
       },
       {
@@ -195,50 +231,14 @@
         }
       },
       {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:5982737711",
-          "title": "Apprentice - Production",
-          "company": "Piramal Pharma",
-          "location": "Madhya Pradesh, India",
-          "url": "https://www.adzuna.in/details/5982737711?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5982731695",
-          "title": "Apprentice - Production",
-          "company": "Piramal Pharma",
-          "location": "Madhya Pradesh, India",
-          "url": "https://www.adzuna.in/details/5982731695?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:5982732637",
-          "title": "Apprentice",
-          "company": "JLL",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/5982732637?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5982728809",
-          "title": "Apprentice",
-          "company": "JLL",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/5982728809?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
         "rule": "fuzzy",
         "score": 96.2962962962963,
         "kept": {
-          "id": "adzuna:5982719098",
-          "title": "ITI Fitter/Turner/Machinist",
+          "id": "adzuna:5983446934",
+          "title": "ITI Fitter/Turner/machinist",
           "company": "Hire & Retain",
           "location": "Mumbai, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/5982719098?utm_medium=api&utm_source=167425b9"
+          "url": "https://www.adzuna.in/details/5983446934?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
           "id": "adzuna:5981958777",
@@ -252,11 +252,11 @@
         "rule": "fuzzy",
         "score": 100.0,
         "kept": {
-          "id": "adzuna:5982719098",
-          "title": "ITI Fitter/Turner/Machinist",
+          "id": "adzuna:5983446934",
+          "title": "ITI Fitter/Turner/machinist",
           "company": "Hire & Retain",
           "location": "Mumbai, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/5982719098?utm_medium=api&utm_source=167425b9"
+          "url": "https://www.adzuna.in/details/5983446934?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
           "id": "adzuna:5981929937",
@@ -308,8 +308,8 @@
     "from_cache": 0,
     "newly_tagged": 0,
     "fallback": 0,
-    "untagged": 446,
-    "error": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChYq479hY1Ldmrxvpyo9P'}",
+    "untagged": 466,
+    "error": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChbKitWYD7BonJ9tBZ8y8'}",
     "usage": {
       "requests": 0,
       "input_tokens": 0,
@@ -322,11 +322,11 @@
     "role_not_other": 0,
     "city_not_other": 0,
     "total_tagged": 0,
-    "total": 446
+    "total": 466
   },
   "out_of_scope": {
     "hidden": 0,
     "examples": []
   },
-  "finished_at": "2026-11-30T08:52:55+00:00"
+  "finished_at": "2026-12-01T16:30:03+00:00"
 }
