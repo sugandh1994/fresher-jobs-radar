@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-01T16:28:44+00:00",
+  "started_at": "2026-12-02T21:54:26+00:00",
   "sources": {
     "adzuna": {
-      "fetched": 1262,
+      "fetched": 1285,
       "error": null,
       "after_filter": 481,
-      "after_dedupe": 445
+      "after_dedupe": 443
     },
     "greenhouse": {
-      "fetched": 3570,
+      "fetched": 3564,
       "error": null,
       "boards": {
         "groww": {
@@ -17,67 +17,67 @@
           "after_filter": 1
         },
         "druva": {
-          "fetched": 18,
+          "fetched": 17,
           "error": null,
           "after_filter": 0
         },
         "inmobi": {
-          "fetched": 65,
+          "fetched": 64,
           "error": null,
           "after_filter": 0
         },
         "rubrik": {
-          "fetched": 234,
+          "fetched": 230,
           "error": null,
           "after_filter": 3
         },
         "databricks": {
-          "fetched": 883,
+          "fetched": 881,
           "error": null,
           "after_filter": 0
         },
         "stripe": {
-          "fetched": 765,
+          "fetched": 762,
           "error": null,
           "after_filter": 1
         },
         "mongodb": {
-          "fetched": 422,
+          "fetched": 425,
           "error": null,
           "after_filter": 1
         },
         "okta": {
-          "fetched": 364,
+          "fetched": 367,
           "error": null,
           "after_filter": 0
         },
         "twilio": {
-          "fetched": 114,
+          "fetched": 110,
           "error": null,
           "after_filter": 0
         },
         "elastic": {
-          "fetched": 364,
+          "fetched": 373,
           "error": null,
           "after_filter": 0
         },
         "airbnb": {
-          "fetched": 194,
+          "fetched": 188,
           "error": null,
           "after_filter": 0
         },
         "hackerrank": {
-          "fetched": 33,
+          "fetched": 31,
           "error": null,
           "after_filter": 2
         },
         "highradius": {
-          "fetched": 61,
+          "fetched": 64,
           "error": null,
           "after_filter": 0
         },
         "sigmoid": {
-          "fetched": 44,
+          "fetched": 43,
           "error": null,
           "after_filter": 0
         }
@@ -86,13 +86,13 @@
       "after_dedupe": 8
     },
     "lever": {
-      "fetched": 333,
+      "fetched": 329,
       "error": null,
       "boards": {
         "meesho": {
-          "fetched": 65,
+          "fetched": 64,
           "error": null,
-          "after_filter": 0
+          "after_filter": 1
         },
         "cred": {
           "fetched": 12,
@@ -110,36 +110,72 @@
           "after_filter": 0
         },
         "fampay": {
-          "fetched": 12,
+          "fetched": 11,
           "error": null,
           "after_filter": 2
         },
         "paytm": {
-          "fetched": 190,
+          "fetched": 188,
           "error": null,
           "after_filter": 13
         }
       },
-      "after_filter": 16,
-      "after_dedupe": 14
+      "after_filter": 17,
+      "after_dedupe": 15
     }
   },
   "steps": {
-    "fetched": 5165,
-    "normalized": 5165,
-    "after_filter": 505,
-    "after_dedupe": 466,
+    "fetched": 5178,
+    "normalized": 5178,
+    "after_filter": 506,
+    "after_dedupe": 465,
     "tagged": 0,
-    "after_scope": 466,
-    "final": 466
+    "after_scope": 465,
+    "final": 465
   },
   "dedupe": {
     "removed_by_rule": {
       "url": 0,
-      "fingerprint": 35,
-      "fuzzy": 4
+      "fingerprint": 38,
+      "fuzzy": 3
     },
     "examples": [
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:5986463865",
+          "title": "Accounting and Settlement - Fresher Role",
+          "company": "WTW",
+          "location": "Thane, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/5986463865?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:5986425588",
+          "title": "Accounting and Settlement - Fresher Role",
+          "company": "WTW",
+          "location": "Thane, Maharashtra, India",
+          "url": "https://www.adzuna.in/land/ad/5986425588?se=XO5B8Zru8RGae8sIyluaHA&utm_medium=api&utm_source=167425b9&v=0889F404AC9D806D6F5EFF1681044C3641698D3A"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:5984298407",
+          "title": "Panel Helpdesk Trainee (Voice)",
+          "company": "Sago",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/5984298407?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:5984298408",
+          "title": "Panel Helpdesk Trainee - Voice",
+          "company": "Sago",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/5984298408?utm_medium=api&utm_source=167425b9"
+        }
+      },
       {
         "rule": "fingerprint",
         "score": null,
@@ -180,90 +216,18 @@
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:5984346054",
-          "title": "BITs Interns Jan - June 2027",
-          "company": "Deutsche Bank",
-          "location": "Pune, Maharashtra, India",
-          "url": "https://www.adzuna.in/land/ad/5984346054?se=dCLaSqTt8RGQdLwIYceHBQ&utm_medium=api&utm_source=167425b9&v=07CC3FACA53EC7F5C118A2E1DF6E30648B2D3E51"
+          "id": "adzuna:5986479378",
+          "title": "Apprentice",
+          "company": "American Express",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/5986479378?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:5984346001",
-          "title": "BITs Interns Jan -June 2027",
-          "company": "Deutsche Bank",
-          "location": "Pune, Maharashtra, India",
-          "url": "https://www.adzuna.in/land/ad/5984346001?se=dCLaSqTt8RGQdLwIYceHBQ&utm_medium=api&utm_source=167425b9&v=4BDF34F3ECBB1E6A8F254B4DE841D93268AC51BF"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:5982737711",
-          "title": "Apprentice - Production",
-          "company": "Piramal Pharma",
-          "location": "Madhya Pradesh, India",
-          "url": "https://www.adzuna.in/details/5982737711?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5982736538",
-          "title": "Apprentice - Production",
-          "company": "Piramal Pharma",
-          "location": "Madhya Pradesh, India",
-          "url": "https://www.adzuna.in/details/5982736538?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:5982737711",
-          "title": "Apprentice - Production",
-          "company": "Piramal Pharma",
-          "location": "Madhya Pradesh, India",
-          "url": "https://www.adzuna.in/details/5982737711?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5982735967",
-          "title": "Apprentice - Production",
-          "company": "Piramal Pharma",
-          "location": "Madhya Pradesh, India",
-          "url": "https://www.adzuna.in/details/5982735967?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fuzzy",
-        "score": 96.2962962962963,
-        "kept": {
-          "id": "adzuna:5983446934",
-          "title": "ITI Fitter/Turner/machinist",
-          "company": "Hire & Retain",
-          "location": "Mumbai, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/5983446934?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5981958777",
-          "title": "Iti Fitter/Machinist/Turnur",
-          "company": "Hire & Retain",
-          "location": "Mumbai, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/5981958777?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fuzzy",
-        "score": 100.0,
-        "kept": {
-          "id": "adzuna:5983446934",
-          "title": "ITI Fitter/Turner/machinist",
-          "company": "Hire & Retain",
-          "location": "Mumbai, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/5983446934?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5981929937",
-          "title": "Iti Fitter/Turnur/ Machinist",
-          "company": "Hire & Retain",
-          "location": "Mumbai, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/5981929937?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:5986479222",
+          "title": "Apprentice",
+          "company": "American Express",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/5986479222?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -282,6 +246,24 @@
           "company": "Equifax",
           "location": "India",
           "url": "https://www.adzuna.in/details/5974345858?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fuzzy",
+        "score": 96.96969696969697,
+        "kept": {
+          "id": "adzuna:5985708360",
+          "title": "Customers Service",
+          "company": "Aditya Jagdish Tanna",
+          "location": "Navi Mumbai, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/5985708360?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:5981296579",
+          "title": "Customer Service",
+          "company": "Aditya Jagdish Tanna",
+          "location": "Navi Mumbai, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/5981296579?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -308,8 +290,8 @@
     "from_cache": 0,
     "newly_tagged": 0,
     "fallback": 0,
-    "untagged": 466,
-    "error": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChbKitWYD7BonJ9tBZ8y8'}",
+    "untagged": 465,
+    "error": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChdeNLY5sGWCS4VsyawQQ'}",
     "usage": {
       "requests": 0,
       "input_tokens": 0,
@@ -322,11 +304,11 @@
     "role_not_other": 0,
     "city_not_other": 0,
     "total_tagged": 0,
-    "total": 466
+    "total": 465
   },
   "out_of_scope": {
     "hidden": 0,
     "examples": []
   },
-  "finished_at": "2026-12-01T16:30:03+00:00"
+  "finished_at": "2026-12-02T21:55:46+00:00"
 }
