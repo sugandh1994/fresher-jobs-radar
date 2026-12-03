@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-02T21:54:26+00:00",
+  "started_at": "2026-12-03T12:10:22+00:00",
   "sources": {
     "adzuna": {
-      "fetched": 1285,
+      "fetched": 1254,
       "error": null,
-      "after_filter": 481,
-      "after_dedupe": 443
+      "after_filter": 488,
+      "after_dedupe": 441
     },
     "greenhouse": {
-      "fetched": 3564,
+      "fetched": 3545,
       "error": null,
       "boards": {
         "groww": {
@@ -17,47 +17,47 @@
           "after_filter": 1
         },
         "druva": {
-          "fetched": 17,
+          "fetched": 16,
           "error": null,
           "after_filter": 0
         },
         "inmobi": {
-          "fetched": 64,
+          "fetched": 66,
           "error": null,
           "after_filter": 0
         },
         "rubrik": {
-          "fetched": 230,
+          "fetched": 229,
           "error": null,
           "after_filter": 3
         },
         "databricks": {
-          "fetched": 881,
+          "fetched": 872,
           "error": null,
           "after_filter": 0
         },
         "stripe": {
-          "fetched": 762,
+          "fetched": 759,
           "error": null,
           "after_filter": 1
         },
         "mongodb": {
-          "fetched": 425,
+          "fetched": 431,
           "error": null,
           "after_filter": 1
         },
         "okta": {
-          "fetched": 367,
+          "fetched": 364,
           "error": null,
           "after_filter": 0
         },
         "twilio": {
-          "fetched": 110,
+          "fetched": 108,
           "error": null,
           "after_filter": 0
         },
         "elastic": {
-          "fetched": 373,
+          "fetched": 364,
           "error": null,
           "after_filter": 0
         },
@@ -77,7 +77,7 @@
           "after_filter": 0
         },
         "sigmoid": {
-          "fetched": 43,
+          "fetched": 44,
           "error": null,
           "after_filter": 0
         }
@@ -86,11 +86,11 @@
       "after_dedupe": 8
     },
     "lever": {
-      "fetched": 329,
+      "fetched": 326,
       "error": null,
       "boards": {
         "meesho": {
-          "fetched": 64,
+          "fetched": 63,
           "error": null,
           "after_filter": 1
         },
@@ -100,7 +100,7 @@
           "after_filter": 0
         },
         "zeta": {
-          "fetched": 37,
+          "fetched": 36,
           "error": null,
           "after_filter": 1
         },
@@ -110,7 +110,7 @@
           "after_filter": 0
         },
         "fampay": {
-          "fetched": 11,
+          "fetched": 10,
           "error": null,
           "after_filter": 2
         },
@@ -125,21 +125,39 @@
     }
   },
   "steps": {
-    "fetched": 5178,
-    "normalized": 5178,
-    "after_filter": 506,
-    "after_dedupe": 465,
+    "fetched": 5125,
+    "normalized": 5125,
+    "after_filter": 513,
+    "after_dedupe": 463,
     "tagged": 0,
-    "after_scope": 465,
-    "final": 465
+    "after_scope": 463,
+    "final": 463
   },
   "dedupe": {
     "removed_by_rule": {
       "url": 0,
-      "fingerprint": 38,
-      "fuzzy": 3
+      "fingerprint": 48,
+      "fuzzy": 2
     },
     "examples": [
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:5987433565",
+          "title": "Medical Executive / Marketing Trainee",
+          "company": "Boolean Staffing Recruitment Solutions Pvt Ltd",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/5987433565?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:5987433564",
+          "title": "Medical Executive / Marketing Trainee",
+          "company": "Boolean Staffing Recruitment Solutions Pvt Ltd",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/5987433564?utm_medium=api&utm_source=167425b9"
+        }
+      },
       {
         "rule": "fingerprint",
         "score": null,
@@ -151,11 +169,29 @@
           "url": "https://www.adzuna.in/details/5986463865?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:5986425588",
+          "id": "adzuna:5986177389",
           "title": "Accounting and Settlement - Fresher Role",
           "company": "WTW",
           "location": "Thane, Maharashtra, India",
-          "url": "https://www.adzuna.in/land/ad/5986425588?se=XO5B8Zru8RGae8sIyluaHA&utm_medium=api&utm_source=167425b9&v=0889F404AC9D806D6F5EFF1681044C3641698D3A"
+          "url": "https://www.adzuna.in/details/5986177389?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:5987240027",
+          "title": "Customer Service",
+          "company": "Deepak Kushal Kunder",
+          "location": "Navi Mumbai, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/5987240027?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:5985708396",
+          "title": "Customer Service",
+          "company": "Deepak Kushal Kunder",
+          "location": "Navi Mumbai, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/5985708396?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -195,75 +231,21 @@
         }
       },
       {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:5983446934",
-          "title": "ITI Fitter/Turner/machinist",
-          "company": "Hire & Retain",
-          "location": "Mumbai, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/5983446934?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5982719098",
-          "title": "ITI Fitter/Turner/Machinist",
-          "company": "Hire & Retain",
-          "location": "Mumbai, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/5982719098?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:5986479378",
-          "title": "Apprentice",
-          "company": "American Express",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/5986479378?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5986479222",
-          "title": "Apprentice",
-          "company": "American Express",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/5986479222?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fuzzy",
-        "score": 95.45454545454545,
-        "kept": {
-          "id": "adzuna:5977321148",
-          "title": "Trainee Data Sceintist",
-          "company": "Equifax",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/5977321148?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5974345858",
-          "title": "Trainee Data Scientist",
-          "company": "Equifax",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/5974345858?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
         "rule": "fuzzy",
         "score": 96.96969696969697,
         "kept": {
+          "id": "adzuna:5987240028",
+          "title": "Customer Service",
+          "company": "Aditya Jagdish Tanna",
+          "location": "Navi Mumbai, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/5987240028?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
           "id": "adzuna:5985708360",
           "title": "Customers Service",
           "company": "Aditya Jagdish Tanna",
           "location": "Navi Mumbai, Maharashtra, India",
           "url": "https://www.adzuna.in/details/5985708360?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5981296579",
-          "title": "Customer Service",
-          "company": "Aditya Jagdish Tanna",
-          "location": "Navi Mumbai, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/5981296579?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -290,8 +272,8 @@
     "from_cache": 0,
     "newly_tagged": 0,
     "fallback": 0,
-    "untagged": 465,
-    "error": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChdeNLY5sGWCS4VsyawQQ'}",
+    "untagged": 463,
+    "error": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChemeGK6xchr4QCe6AEzN'}",
     "usage": {
       "requests": 0,
       "input_tokens": 0,
@@ -304,11 +286,11 @@
     "role_not_other": 0,
     "city_not_other": 0,
     "total_tagged": 0,
-    "total": 465
+    "total": 463
   },
   "out_of_scope": {
     "hidden": 0,
     "examples": []
   },
-  "finished_at": "2026-12-02T21:55:46+00:00"
+  "finished_at": "2026-12-03T12:11:45+00:00"
 }

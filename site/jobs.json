@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-02T21:55:46+00:00",
- "count": 465,
+ "updated_at": "2026-12-03T12:11:45+00:00",
+ "count": 463,
  "taxonomy": {
   "roles": [
    "Software Engineering",
@@ -43,14 +43,122 @@
  },
  "jobs": [
   {
-   "id": "adzuna:5986637633",
-   "title": "DET Intern",
-   "company": "Technobotix Pvt Ltd",
+   "id": "adzuna:5987433565",
+   "title": "Medical Executive / Marketing Trainee",
+   "company": "Boolean Staffing Recruitment Solutions Pvt Ltd",
    "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5986637633?utm_medium=api&utm_source=167425b9",
+   "url": "https://www.adzuna.in/details/5987433565?utm_medium=api&utm_source=167425b9",
    "source": "adzuna",
    "posted_at": "2026-12-03",
-   "description": "Role Summary We are looking for motivated and enthusiastic Diploma Engineer Trainee (DET) Interns in Mechanical Engineering to join our R&D and Production teams. This opportunity is ideal for fresh diploma graduates or candidates with up to one year of experience who are eager to gain practical industry exposure and develop their technical skills in mechanical engineering, manufacturing processes, and product development. Key Responsibilities 1. R&D Support Assist engineers in the design, devel…",
+   "description": "Job Description – ME/MT (Medical Executive / Marketing Trainee) Job Locations: Ernakulam, Mumbai & Calicut ( Kozhikode ) Segment: Gastroenterology Educational Qualification B.Sc., B.Pharma, Nursing or any other Science background. Experience Freshers can be considered for South India locations. Experienced candidates with relevant pharma sales/marketing experience can also apply. Age Limit Maximum 28 years. Roles & Responsibilities Promote gastroenterology products to doctors and healthcare pro…",
+   "role": null,
+   "city": null,
+   "experience_hint": "28 years",
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": null,
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987275380",
+   "title": "Inventory Management Intern – Technical Operations",
+   "company": "GALAXEYE SPACE SOLUTIONS PRIVATE LIMITED",
+   "location_raw": "Bandikodigehalli, Bangalore, India",
+   "url": "https://www.adzuna.in/details/5987275380?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "JOB DESCRIPTION Inventory Management Intern – Technical Operations Company: GalaxEye Space Pvt. Ltd. Department: Technical Operations – Inventory Management Position Type: Internship Duration: 6 Months Joining: Immediate joiners preferred Reporting To: Inventory Manager / Inventory Management In-charge 1. Role Overview GalaxEye is looking for a detail-oriented and technically inclined Inventory Management Intern to support the verification, management, documentation, storage, and digitisation o…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Bengaluru",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987240010",
+   "title": "Fresher,Brand Promoter",
+   "company": "Teamlease Digital Private Limited",
+   "location_raw": "Noida, Gautam Buddha Nagar, India",
+   "url": "https://www.adzuna.in/details/5987240010?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Urgent Hiring Male- Field Promoters For- Leading Cigarette Brand Interested candidate -9582480717 Interested candidate Please Share the cv -([HIDDEN TEXT]) Profile- *Product Survey Executive* (Cigarette Sampling & Product Survey, Outlet/Shop Customer Feedback, Field Promotions) Note- *Only Freshers Male Candidates Required* *Age Limit 21 to 27 Years Good English Speaking Required Locations- *North Delhi* *Central Delhi* *West Delhi* *East Delhi* *Noida* *Greater Noida* *Gurgaon* Free Job no any…",
+   "role": null,
+   "city": null,
+   "experience_hint": "21 to 27 Years",
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Delhi NCR",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987239999",
+   "title": "Customer Support",
+   "company": "Artech Infosystems Private Limited",
+   "location_raw": "Noida, Gautam Buddha Nagar, India",
+   "url": "https://www.adzuna.in/details/5987239999?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "WE ARE HIRING | Customer Service Representative – Chat Support Client: MNC Healthcare Location: Noida Experience: 0–3 Years (Freshers with excellent communication skills can apply) Work Mode: 100% Work from Office Shift: Rotational Shifts Working Days: 5 Days a Week | Rotational Weekly Offs Key Responsibilities: Handle inbound customer queries through chat support. Understand customer concerns and provide accurate and timely resolutions. Manage multiple chat conversations simultaneously. Mainta…",
+   "role": null,
+   "city": null,
+   "experience_hint": "0–3 Years",
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Delhi NCR",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987240025",
+   "title": "WE ARE HIRING | PROCUREMENT & STRATEGIC SOURCING |",
+   "company": "Livec Staffing Services Private Limited",
+   "location_raw": "Pune, Maharashtra, India",
+   "url": "https://www.adzuna.in/details/5987240025?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Exciting opportunity for freshers to kick-start their career in Procurement Operations! Location: Pune Work Mode: Work From Office (WFO) Shift: Rotational / Night Shifts Qualification: B.Tech MBA Experience: Freshers Role: Procurement Operations CTC: Up to ₹3.5 LPA Drive Date: 3rd December Required Skills: Direct / Indirect / Capital Equipment Sourcing SAP, e-Sourcing & e-Auctions Negotiation & Analytical Skills Stakeholder Management Team Leadership & Client Management Skills: Procurement Man…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Pune",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987240028",
+   "title": "Customer Service",
+   "company": "Aditya Jagdish Tanna",
+   "location_raw": "Navi Mumbai, Maharashtra, India",
+   "url": "https://www.adzuna.in/details/5987240028?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Description We are looking for a dedicated Customer Service Representative to join our team in India. This entry-level position is ideal for freshers looking to start their career in customer service. The successful candidate will be responsible for assisting customers with their inquiries, providing information about products and services, and resolving issues to ensure customer satisfaction. Responsibilities Respond to customer inquiries via phone, email, and chat in a timely and professional…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Mumbai",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987240007",
+   "title": "Telecalling Officer",
+   "company": "Oleti Jaiprakash",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5987240007?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "JOB DESCRIPTION – TELECALLING OFFICER (Hindi, Telugu, Kannada) Job Title: Telecalling Officer (Hindi, Telugu, kannada) Experience: Freshers to Experienced Educational Qualification: Any Graduate Location: Porur, Chennai Salary: ₹2.5 LPA – ₹4 LPA Working Days: 6 Days a Week (Sunday - Fixed Off) Role Overview We are looking for a Telecalling Officer to handle customer communication, EMI and payment-related follow-ups, coordinate with agencies, and ensure timely resolution of customer queries. Key…",
    "role": null,
    "city": null,
    "experience_hint": null,
@@ -61,14 +169,248 @@
    "logo": null
   },
   {
-   "id": "adzuna:5986637647",
-   "title": "Graduate Engineer Trainee – Mechanical Engineering",
-   "company": "Technobotix Pvt Ltd",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5986637647?utm_medium=api&utm_source=167425b9",
+   "id": "adzuna:5987240027",
+   "title": "Customer Service",
+   "company": "Deepak Kushal Kunder",
+   "location_raw": "Navi Mumbai, Maharashtra, India",
+   "url": "https://www.adzuna.in/details/5987240027?utm_medium=api&utm_source=167425b9",
    "source": "adzuna",
    "posted_at": "2026-12-03",
-   "description": "Role Summary We are looking for motivated and enthusiastic Graduate Engineer Trainees (GET) in Mechanical Engineering to join our R&D and Production teams. This is an entry-level opportunity for fresh graduates or candidates with up to one year of experience who are eager to build a strong foundation in engineering practices, manufacturing processes, and product development. Key Responsibilities R&D Support Assist engineers in designing, developing, and testing mechanical components and assembl…",
+   "description": "Urgent Hiring – Customer Support Executive (BPO) Location: Mumbai (Malad , Andheri , Thane, Airoli ) Salary: 18,000 – 50,000 per month (Depending on experience, communication skills, and process) Eligibility: Only Mumbai-based candidates can apply. Freshers and experienced candidates are welcome. Minimum qualification: HSC (12th Pass) or Graduate. Good English communication skills. Basic computer knowledge. Willing to work in rotational shifts/Night shifts (if required). Job Responsibilities: H…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Mumbai",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987240017",
+   "title": "Estimation Engineer - VASAI - ELECTRICAL MANUFACTUING COMPANY",
+   "company": "Resource Management Group Plus Private Limited",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5987240017?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Dear Candidate, Greetings We currently have a requirement for Estimation Engineer in a leading Electrical Manufacturing compnay based in Vasai. Qualifications: B.E in Electrical Experience working in Electrical Manufacturing company Location: Vasai Immediate Joiners Freshers are welcomed Do share your resume on [HIDDEN TEXT] to discuss about this opportunity. Skills: Estimation, Costing Experience: 1.00-3.00 Years",
+   "role": null,
+   "city": null,
+   "experience_hint": "00 Years",
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": null,
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987239817",
+   "title": "Customer Support Executive",
+   "company": "Artech Infosystems Private Limited",
+   "location_raw": "Noida, Ghaziabad, India",
+   "url": "https://www.adzuna.in/details/5987239817?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Experience - Fresher to 2year Education: B.Com, B.A, Bsc. Typing Speed 25WPM / Accuracy : 95% Excellent Comm skill. Shift – Night Shift Interview face to face: 2rounds Interview Location: Noida Office at Artech Infosystems, Candor Techspace, Plot No. 2, Tower 5, 5th Floor, Sector 62, Noida, Uttar Pradesh – 201307 Work Location: Oxygen Business Park (SEZ), Plot No. 07, Sector 144, Noida, Uttar Pradesh 201304 We are looking for a customer-focused Customer Service Representative (Chat Support) to …",
+   "role": null,
+   "city": null,
+   "experience_hint": "2year",
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Delhi NCR",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987239780",
+   "title": "Non Voice",
+   "company": "Artech Infosystems Private Limited",
+   "location_raw": "Noida, Ghaziabad, India",
+   "url": "https://www.adzuna.in/details/5987239780?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Hello, Greeting for the day Hiring Alert | Freshers & Experienced Candidates Welcome! We are actively hiring 100 Customer Service Representatives (Chat Support) for a leading global healthcare project. Work Locations: | Noida Employment Type: Candidates will be on Artech payroll and will work for our client. Interview Mode: Face-to-Face (Noida) CTC: Case-to-case basis Position Details Role: Clinical Support Associate Location: Noida Experience: 0-3 Years (Freshers are welcome to apply) Shift: N…",
+   "role": null,
+   "city": null,
+   "experience_hint": "0-3 Years",
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Delhi NCR",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987239813",
+   "title": "Fresher",
+   "company": "Artech Infosystems Private Limited",
+   "location_raw": "Noida, Ghaziabad, India",
+   "url": "https://www.adzuna.in/details/5987239813?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Joining Locations: Noida Interview Process: In-person Walk-in Typing Test Domain Round ( Final Client Round ) Drive Dates : Daily Walkin @ Artech Noida Drive Timing : 10:00 AM to 2:00 PM Contact Dtails 90756999037 Walk-in Interview Details : Interview Location: Artech Infosystems Pvt. Ltd. Candor Techspace, Plot No. 2, Tower 5, Fifth Floor, Sector 62, Noida Interview Time: 10:00 AM to 2:00 PM Artech SPOC: Deepak Kumar Juyal Offered CTC Range: Fresher : 1.82 LPA Exp : 3 LPA Minimum Eligibility…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Delhi NCR",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987232954",
+   "title": "Business Development Executive (BDE)",
+   "company": "Steigen Elevators",
+   "location_raw": "Rajkot, Gujarat, India",
+   "url": "https://www.adzuna.in/details/5987232954?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Job Title: Business Development Executive (BDE) Department: Branding, Marketing & Sales Location: Rajkot, Gujarat (On-site) Employment Type: Full-time Experience: 0–3 years in sales, business development or client servicing (freshers with strong communication skills are welcome) Reports To: Founder Compensation: Fixed salary as per experience performance-based incentives About Us We are a premium branding and visual engineering studio based in Rajkot. We help manufacturers, product brands and …",
+   "role": null,
+   "city": null,
+   "experience_hint": "0–3 years",
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Other India",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987232983",
+   "title": "Social Media Executive (Fresher)",
+   "company": "Careerbloc",
+   "location_raw": "New Delhi, Delhi, India",
+   "url": "https://www.adzuna.in/details/5987232983?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "About the Opportunity A fast-growing talent acceleration and career enablement platform in India, we empower job seekers and professionals with real-world learning, career coaching, and employer connections. Our social media channels are central to our brand growth, community engagement, and student acquisition—making this role a critical driver of our digital presence and impact. Role & Responsibilities Create, schedule, and publish engaging content across Instagram, LinkedIn, Facebook, and Yo…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Delhi NCR",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987232908",
+   "title": "Sales Associate",
+   "company": "Uhomes.com",
+   "location_raw": "Mumbai, Maharashtra, India",
+   "url": "https://www.adzuna.in/details/5987232908?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "About uhomes.com uhomes.com is a global student accommodation platform that helps international students find and book safe, verified, and convenient housing near universities across different countries. Founded in 2015, uhomes.com offers a wide range of student accommodation options across the UK, USA, Canada, Australia, Europe, and Asia. We are looking for enthusiastic and customer-focused Sales Consultants who are passionate about helping students find the right accommodation. Freshers are w…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Mumbai",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987232933",
+   "title": "Sales Associate",
+   "company": "Uhomes.com",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5987232933?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "About uhomes.com uhomes.com is a global student accommodation platform that helps international students find and book safe, verified, and convenient housing near universities across different countries. Founded in 2015, uhomes.com offers a wide range of student accommodation options across the UK, USA, Canada, Australia, Europe, and Asia. We are looking for enthusiastic and customer-focused Sales Consultants who are passionate about helping students find the right accommodation. Freshers are w…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": null,
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987232899",
+   "title": "Business Development Associate",
+   "company": "NextNation",
+   "location_raw": "Bangalore, Karnataka, India",
+   "url": "https://www.adzuna.in/details/5987232899?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Business Development Associate Company: NextNation Location: HSR Layout, Bangalore Work Mode: On-site Experience: 1–3 Years (Freshers can also apply) Employment Type: Full-time About NextNation NextNation is a growing immigration solutions provider committed to helping individuals and families achieve their global aspirations. We provide end-to-end immigration assistance for individuals seeking opportunities abroad for work, education, and family purposes. Job Overview We are looking for a dyna…",
+   "role": null,
+   "city": null,
+   "experience_hint": "1–3 Years",
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Bengaluru",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987232902",
+   "title": "Consultant Pulmonologist",
+   "company": "Medico Hub",
+   "location_raw": "Rewari, Haryana, India",
+   "url": "https://www.adzuna.in/details/5987232902?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Contact 91050 24073 URGENT HIRING – CONSULTANT PULMONOLOGIST Hospital Type: Multispeciality Hospital Location: Rewari, Haryana Position: Consultant Pulmonologist Qualification - MD / DNB / DTCD in Respiratory Medicine / Pulmonary Medicine. - Valid Medical Council Registration is mandatory. Experience - Freshers and experienced candidates are welcome. - Candidates with expertise in respiratory and critical care management preferred. Key Responsibilities - Provide pulmonary OPD and IPD consul…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Other India",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987228130",
+   "title": "Data Engineer/ Data Validation Intern",
+   "company": "RChilli",
+   "location_raw": "Mohali, Punjab, India",
+   "url": "https://www.adzuna.in/details/5987228130?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Job Description: Data Entry or Data Validation Intern / Fresher Department: Data Team Location: Mohali, Shift - Day shift Employment Type: Internship (Full-Time) About the Role We are looking for a detail-oriented and motivated Data Validation Intern/Fresher to join our Data team. This is a great opportunity for someone starting their career in data operations, quality assurance, or analytics to gain hands-on experience validating, cleaning, and maintaining the accuracy and integrity of large d…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Other India",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987216866",
+   "title": "Customer service Executive",
+   "company": "Skylab Hygiene India Pvt. Ltd",
+   "location_raw": "Coimbatore, Tamil Nadu, India",
+   "url": "https://www.adzuna.in/details/5987216866?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "CUSTOMER SERVICE EXECUTIVE Required for an established brand of Hygiene Care Products,to deal with Hospitality care, Health care, Educational Institutions & Industries Job Description : To give demonstration of the product to the clients as the presale process Training to client _ post sale process Payment collection Should be willing to do field visits No sales targets Job Requirements: Age : 21 yrs to 25 yrs Graduate Two wheeler is mandatory preferably only Freshers from Coimbatore City Whats…",
+   "role": null,
+   "city": null,
+   "experience_hint": "21 yrs",
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Coimbatore",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5986637633",
+   "title": "DET Intern",
+   "company": "Technobotix Pvt Ltd",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5986637633?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Role Summary We are looking for motivated and enthusiastic Diploma Engineer Trainee (DET) Interns in Mechanical Engineering to join our R&D and Production teams. This opportunity is ideal for fresh diploma graduates or candidates with up to one year of experience who are eager to gain practical industry exposure and develop their technical skills in mechanical engineering, manufacturing processes, and product development. Key Responsibilities 1. R&D Support Assist engineers in the design, devel…",
    "role": null,
    "city": null,
    "experience_hint": null,
@@ -94,6 +436,78 @@
     "adzuna"
    ],
    "city_from_location": "Other India",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5986637647",
+   "title": "Graduate Engineer Trainee – Mechanical Engineering",
+   "company": "Technobotix Pvt Ltd",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5986637647?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Role Summary We are looking for motivated and enthusiastic Graduate Engineer Trainees (GET) in Mechanical Engineering to join our R&D and Production teams. This is an entry-level opportunity for fresh graduates or candidates with up to one year of experience who are eager to build a strong foundation in engineering practices, manufacturing processes, and product development. Key Responsibilities R&D Support Assist engineers in designing, developing, and testing mechanical components and assembl…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": null,
+   "logo": null
+  },
+  {
+   "id": "adzuna:5986637610",
+   "title": "Freshers ( Customer success and Lead generation )",
+   "company": "InFynd",
+   "location_raw": "Coimbatore South, Coimbatore, India",
+   "url": "https://www.adzuna.in/details/5986637610?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Lead Generation • Qualify inbound enquiries received through website, live chat, email, WhatsApp and phone. • Generate outbound leads using LinkedIn, email campaigns, online research and other prospecting channels. • Schedule product demonstrations for the sales team. • Maintain accurate lead records in the CRM and follow up with prospects. Customer Onboarding • Assist customers with account setup, activation and product onboarding. • Conduct product walkthroughs and help customers understand k…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Coimbatore",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5986637605",
+   "title": "Coporate Sales/B2B Sales - Bangalore",
+   "company": "2coms",
+   "location_raw": "Khengrapatti, Kolkata, India",
+   "url": "https://www.adzuna.in/details/5986637605?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Designation- Trainee-Client Acquisition Location- Bangalore-marathalli Responsibilities- Lead Generation: Search for and identify new businesses (leads) that could benefit from our services. Cold Calling: Reach out to CHRO,CXO,HR head of the corporates via phone to introduce our company and spark interest. Client Communication: Talk to business owners and managers to understand what they need and how we can help. Maintain CRM data Requirements Only MBA Freshers /Graduates/less than 1 year exper…",
+   "role": null,
+   "city": null,
+   "experience_hint": "1 year",
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Kolkata",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5986637584",
+   "title": "Customer care executive ( Faridabad )",
+   "company": "Naukripay",
+   "location_raw": "Faridabad, Haryana, India",
+   "url": "https://www.adzuna.in/details/5986637584?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Job Description – Customer Care Executive Job Title: Customer Care Executive / Customer Support Executive Industry: BPO / Customer Service / Corporate / E-Commerce / Services Department: Customer Support & Operations Employment Type: Full-Time Experience Required: 0–3 Years (Freshers Can Apply) Job Location: As per Company Requirement Salary: As per Experience & Industry Standards Job Summary We are looking for a dedicated, professional, and customer-focused Customer Care Executive to handle cu…",
+   "role": null,
+   "city": null,
+   "experience_hint": "0–3 Years",
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Delhi NCR",
    "logo": null
   },
   {
@@ -126,6 +540,24 @@
    "role": null,
    "city": null,
    "experience_hint": "0 – 2 Years",
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Delhi NCR",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5986636462",
+   "title": "Vending Machine Operator/Delivery Force",
+   "company": "Happiest Resume",
+   "location_raw": "Gurgaon, Haryana, India",
+   "url": "https://www.adzuna.in/details/5986636462?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Urgent Hiring Company Name *Daalchini Logistics* Position - *Vending machine Operator* Experience - *Fresher can also apply* Location - *Gurgaon* Salary - *17000 in hand(15000 basic 500 Attandance bouns 1500 naps) ( Petrol allowance 3/km) 3k to 4k incentives(Depends on refilling)* *(Monthly Salary will be - 18k to 20k)* Must Required - *Own Bike , Driving licence , Adharcard*, *Pancard*,*Smartphone* JD - *You have to Refill the vending machine with snacks and beverage* Thanks & Regards *Akash …",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
    "sources": [
     "adzuna"
    ],
@@ -205,6 +637,330 @@
    "logo": null
   },
   {
+   "id": "adzuna:5986633990",
+   "title": "Accounts Payable",
+   "company": "Trigent Software Private Limited",
+   "location_raw": "Richmond Town, Bangalore, India",
+   "url": "https://www.adzuna.in/details/5986633990?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Accounts Payable Location: Bengalore Exp: Fresher Responsibilities include collecting physical invoices and finance documents, scanning them, and organizing physical and digital files for easy audit retrieval. Perform initial data entry and validation of invoice details using Vendor Invoice Management (VIM) software. Assist in verifying purchase order details and routing workflow exceptions to senior team members or approvers. Maintain high data accuracy, adhere to company document retention gu…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Bengaluru",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987462387",
+   "title": "Apprentice",
+   "company": "American Express",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5987462387?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Apprentice Gurugram, HR, India(Hybrid) Job Description How will you make an impact in this role? As a global leader in financial services, American Express has built its reputation on continual innovation and forward-thinking. And since we are committed to becoming the world's most respected service brand, we continually strive to deliver the best possible service to our customers all around the world. Global Commercial Services (GCS) provides a range of card programs, lending solutions and exp…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": null,
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987462376",
+   "title": "Apprentice",
+   "company": "American Express",
+   "location_raw": "Gurgaon, Haryana, India",
+   "url": "https://www.adzuna.in/details/5987462376?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Apprentice Gurugram, HR, India(Hybrid) Job Description How will you make an impact in this role? American Express Global Commercial Services (GCS) is the leading payment card issuer for businesses in the United States and various international markets and supports business owners and companies with products and services to help them run and grow their businesses. GCS trainee apprentice will be responsible for supporting GCS India Operations and the role will involve structured training, collabo…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Delhi NCR",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987462263",
+   "title": "Human Resource-Apprenticeship",
+   "company": "Marriott",
+   "location_raw": "Mussoorie, Dehradun, India",
+   "url": "https://www.adzuna.in/details/5987462263?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Additional Information Job Number 26155575 Job Category Management Development Programs/Interns Location Village - Siya, Kempty Fall Road, Tehri Garhwal, Mussoorie Uttar 248179, India VIEW ON MAP (https://www.google.com/maps?q=Village%20-%20Siya%2C%20Kempty%20Fall%20Road%2C%20Tehri%20Garhwal%2C%20Mussoorie%20Uttar%20248179%2C%20India) Schedule Full Time Located Remotely? N Position Type Non-Management Build upon your classroom studies through our Hotel Internship Program opportunities. You will…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Other India",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987462028",
+   "title": "2027 CRDP Summer Internship - Early Careers",
+   "company": "Wells Fargo",
+   "location_raw": "Bangalore, Karnataka, India",
+   "url": "https://www.adzuna.in/details/5987462028?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "About this role: Wells Fargo is seeking an Intern Analyst. In this role, you will: Participate in formal internship program and workshops for low complexity initiatives within Internship Program Review various assignments to become familiar with policies and procedures for which answers can be quickly obtained, related to low-to-medium risk tasks and deliverable Receive direction from a manager and exercise independent judgment while developing understanding of compliance and risk management…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Bengaluru",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987461273",
+   "title": "C&P Engineer Studies - AC network Analysis",
+   "company": "Omterra",
+   "location_raw": "Gurgaon, Haryana, India",
+   "url": "https://www.adzuna.in/details/5987461273?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Company: Siemens Energy India Limited Organization: Grid Technologies Business Unit: Service Full / Part time: Full-time Experience Level: Entry-Level / Graduate A Snapshot of Your Day As a Control & Protection Engineer Studies, you will support the execution of electrical system studies for global transmission and grid connection projects within Omterra's Grid Technologies Solutions business. Working alongside experienced engineers, you will perform power system simulations, contribute to prot…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Delhi NCR",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987460782",
+   "title": "Intern (Bachelor's)",
+   "company": "Honeywell Aerospace",
+   "location_raw": "Bangalore, Karnataka, India",
+   "url": "https://www.adzuna.in/details/5987460782?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Join a company that's reintroducing itself to the aviation community we've helped advance for more than a century. At Honeywell Aerospace (NASDAQ: HONA), we're launching as an independent, publicly traded aerospace and defense company built on a legacy of operational excellence and mission-focused execution. Our new brand identity pairs that heritage with real momentum, as we build technology that helps pilots navigate with confidence, aircraft operate more efficiently, and operators stay ahead…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Bengaluru",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987239913",
+   "title": "Workforce Management - Intern",
+   "company": "IBM",
+   "location_raw": "Bangalore, Karnataka, India",
+   "url": "https://www.adzuna.in/details/5987239913?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Introduction We are looking for a dynamic and analytical pursuing MBA/PGDM – student to join the Workforce Management team. The function ensures the organization has the right talent, skills, timing, location, and cost mix to meet business requirements. The intern will work at the intersection of Supply Chain, Business Operations, Talent Management, Analytics, and Financial Planning, supporting workforce planning, deployment, skills, hiring, reporting, governance, and process improvement. Your …",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Bengaluru",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987233010",
+   "title": "Graphic Design Intern",
+   "company": "Wildship Enterprises Private Limited",
+   "location_raw": "Mumbai, Maharashtra, India",
+   "url": "https://www.adzuna.in/details/5987233010?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Job Description – Graphic Design Intern Company: WildShip Enterprises Pvt. Ltd. Brand: Svastika.in Location: Mumbai (Vikhroli) Employment Type: Full-time Internship | Work from Office Internship Duration: 3 Months Working Days: Monday – Friday (5 Days a Week) Working Hours: 10:00 AM – 7:00 PM Monthly Stipend: ₹10,000 – ₹15,000 About the Company WildShip Enterprises Pvt. Ltd. is the parent company of Svastika, a brand that beautifully blends aesthetics with cultural and spiritual essence. We are…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Mumbai",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987232994",
+   "title": "Management Trainee, Influencer Marketing",
+   "company": "HOWL Digital",
+   "location_raw": "Mumbai, Maharashtra, India",
+   "url": "https://www.adzuna.in/details/5987232994?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "We're looking for Management Trainees to join our influencer marketing team. You'll work closely with creators and brands and learn by handling live campaigns. What you'll do Research and shortlist creators for brand campaigns. Reach out to creators and coordinate briefs, timelines and deliverables. Support campaign execution, content tracking and approvals. Maintain creator databases and campaign trackers. Prepare performance reports and campaign decks. Keep up with trends, formats and platfor…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Mumbai",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987233018",
+   "title": "Graphic Designer",
+   "company": "YourFriendlyhr",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5987233018?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "We are looking for an aspiring Graphic Designer with a strong sense of visual aesthetics and creativity. The ideal candidate should be comfortable working on different design projects, exploring creative concepts, and transforming ideas into visually appealing designs. Work Mode: Remote Employment Type: Full-time Monthly Budget: Up to ₹35,000 Experience: 0–2 Years Preferred Joining: Immediate to 30 days Key Responsibilities Create visual designs for social media, marketing campaigns, and other …",
+   "role": null,
+   "city": null,
+   "experience_hint": "0–2 Years",
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": null,
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987232854",
+   "title": "Sales Intern",
+   "company": "Versatile.club",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5987232854?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Sales Intern | Employer Of Record | Fully remote Vertical: Employer Of Record Location: Fully remote Shift: 6 PM to 2 AM IST Duration: 3 to 6 months, with a full-time path About Versatile Club Versatile Club is an India-native recruitment and Employer Of Record company based in Bengaluru. Global companies hire in India without setting up an entity: we employ their India team on our own Indian entity and handle the contracts, payroll and compliance. Our clients are mostly US, UK, Australian and …",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": null,
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987232874",
+   "title": "Legal Intern",
+   "company": "Genrobotic Innovations Private Limited",
+   "location_raw": "Thiruvananthapuram, Kerala, India",
+   "url": "https://www.adzuna.in/details/5987232874?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "We are looking for a Legal Intern to support secretarial and regulatory compliance, MCA portal filings, drafting and reviewing agreements, preparing board resolutions, notices, agendas and circular resolutions, and assisting with corporate governance matters. Duration : 3 Months Responsibilities Prepare and file statutory forms, returns, and other documents with regulatory authorities as required. Draft, review, and maintain agreements, contracts, and legal documentation. Draft Board Resolution…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Other India",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987232888",
+   "title": "Event Marketing Intern",
+   "company": "Growqai",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5987232888?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "We’re Hiring: Event Marketing Intern | Pune If you thrive on people, energy, and bringing ideas to life off-screen—this isn’t your average desk internship. FLIPP , a vibrant coworking café in Balewadi, Pune , is looking for an outgoing, high-ownership Event Marketing Intern to run our events, host our community, and build brand collaborations. Location: Balewadi, Pune (In-Office) Schedule: Full-Time (Sat–Sun working | 1 weekday off) Joining: Immediate (No ongoing college classes) Growth: Paid i…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": null,
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987232883",
+   "title": "Founders Office Intern",
+   "company": "TheJobsMap",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5987232883?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Location: Remote Stipend: INR 15,000/month Duration: 3 months Schedule: Weekdays 1pm to 8pm, weekends 2pm to 5pm (about 40 hours a week) About the role We're a small, fast-growing team that helps startups hire great people. You'll work directly with leadership on the three things that run the business: winning clients, assessing candidates and keeping operations running. What You'll Do 1. Growth: win new clients (about 40%) Build lead lists of startups that are hiring (funding news, job posts, …",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": null,
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987232838",
+   "title": "Bid Strategy Intern",
+   "company": "Wevois Labs Pvt Ltd",
+   "location_raw": "Jaipur, Rajasthan, India",
+   "url": "https://www.adzuna.in/details/5987232838?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Job Summary WeVOIS Labs Pvt. Ltd. is looking for a proactive and detail-oriented Bid Strategy Intern to support its tendering and business development activities in the Solid Waste Management (SWM) and waste management sector. The intern will assist in identifying government and private sector tender opportunities, analyzing bid requirements, preparing technical and financial proposals, and coordinating with internal teams to ensure accurate and timely bid submissions. This role offers practica…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Jaipur",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987033414",
+   "title": "Apprentice Hiring for 2026- 2027",
+   "company": "Deutsche Bank",
+   "location_raw": "Pune, Maharashtra, India",
+   "url": "https://www.adzuna.in/land/ad/5987033414?se=WAU5iBLv8RGc0fyPIeXoJg&utm_medium=api&utm_source=167425b9&v=DEA8F1E3C56127B5674D431220D6E8AE7C12D39E",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "This job is with Deutsche Bank, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Position Overview About the programme: This 12-month apprenticeship , under India's National Apprenticeship Training Scheme, provides valuable on-the-job training; Please note, there is no obligation for permanent employment with Deutsche Bank Group upon completion of the Apprenticeship Training tenure. Role D…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Pune",
+   "logo": "assets/logos/db.com.png"
+  },
+  {
+   "id": "adzuna:5986637653",
+   "title": "Software Engineer",
+   "company": "NectarIT Technologies Private Limited",
+   "location_raw": "Coimbatore South, Coimbatore, India",
+   "url": "https://www.adzuna.in/details/5986637653?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Job Title : Software Engineer Location: Coimbatore, Tamilnadu, India Experience: 0–1 Year Open Positions: 5 About Nectar Nectar is an AI-first product company building intelligent platforms that transform how enterprises leverage AI, automation, and connected technologies. Our products combine Generative AI, Agentic AI, IoT, and cloud-native technologies to deliver intelligent, scalable, and secure experiences for customers worldwide. At Nectar, we continuously innovate and enhance our core pro…",
+   "role": null,
+   "city": null,
+   "experience_hint": "0–1 Year",
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Coimbatore",
+   "logo": null
+  },
+  {
    "id": "adzuna:5986637646",
    "title": "QA Engineer",
    "company": "NectarIT Technologies Private Limited",
@@ -220,6 +976,24 @@
     "adzuna"
    ],
    "city_from_location": "Coimbatore",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5986637642",
+   "title": "Korean Culture Intern",
+   "company": "367 agency",
+   "location_raw": "Mauda, Nagpur, India",
+   "url": "https://www.adzuna.in/details/5986637642?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "This is a remote position. Duration: 3 Months Stipend: ₹15,000 per month Mode: Remote Type: Full-Time Internship | Monday to Friday | 9.30 AM to 6.30 PM About the role We are building a social page that is Korean culture first and need someone who is deep in K culture and is creating content on social, understands social trends, is not camera shy and can work on Canva to create social content. Someone who's genuinely interested in Korean culture and understands at least one part of it beyond th…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Other India",
    "logo": null
   },
   {
@@ -256,6 +1030,186 @@
     "adzuna"
    ],
    "city_from_location": "Jaipur",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5986633952",
+   "title": "AI Intern",
+   "company": "VDart Software Services Pvt. Ltd.",
+   "location_raw": "Richmond Town, Bangalore, India",
+   "url": "https://www.adzuna.in/details/5986633952?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Job Title : AI Intern Location : Bangalore Role summary: Build production grade AI applications, prompt engineering and model integration for enterprise clients. Build ingestion pipelines and orchestrate feature/embedding pipelines. Key responsibilities Develop applications using LLM APIs (Azure / OpenAI) and open-source models. Implement prompt templates, evaluation loops and model instruction tuning. Hands-on expertise on Agentic engineering and Vibe coding and usage of AI tools and Coding ag…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Bengaluru",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987462466",
+   "title": "Graduate Environmental Scientist",
+   "company": "Stantec",
+   "location_raw": "Pune, Maharashtra, India",
+   "url": "https://www.adzuna.in/details/5987462466?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Stantec is a global leader in sustainable engineering, architecture, and environmental consulting. The diverse perspectives of our partners and interested parties drive us to think beyond what's previously been done on critical issues like climate change, digital transformation, and future-proofing our cities and infrastructure. We innovate at the intersection of community, creativity, and client relationships to advance communities everywhere, so that together we can redefine what's possible. …",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Pune",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987462469",
+   "title": "Graduate Environmental Scientist",
+   "company": "Stantec",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5987462469?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Stantec is a global leader in sustainable engineering, architecture, and environmental consulting. The diverse perspectives of our partners and interested parties drive us to think beyond what's previously been done on critical issues like climate change, digital transformation, and future-proofing our cities and infrastructure. We innovate at the intersection of community, creativity, and client relationships to advance communities everywhere, so that together we can redefine what's possible. …",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": null,
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987461330",
+   "title": "Buyer",
+   "company": "Omterra",
+   "location_raw": "Pune, Maharashtra, India",
+   "url": "https://www.adzuna.in/details/5987461330?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Company: Siemens Energy Industrial Turbomachinery India Private Limited Organization: Transformation of Industry Business Unit: Compression Full / Part time: Full-time Experience Level: Entry-Level / Graduate A Snapshot of Your Day Lead and coordinate the purchase and delivery of assigned\\mechanical commodities like Hardware's, fasteners, machined parts acc. To\\drawing, for aftermarket requirement in a manner that is consistent with\\Company policies and performance goals. How You'll Make an Imp…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Pune",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987461305",
+   "title": "Procurement - Specialist Professional",
+   "company": "Omterra",
+   "location_raw": "Pune, Maharashtra, India",
+   "url": "https://www.adzuna.in/details/5987461305?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Company: Siemens Energy Industrial Turbomachinery India Private Limited Organization: Transformation of Industry Business Unit: Compression Full / Part time: Full-time Experience Level: Entry-Level / Graduate A Snapshot of Your Day Lead and coordinate the purchase and delivery of assigned\\ auxiliary commodities like gas seal panel, lube oil units, seal gas\\ conditioning skids, fin fan coolers, process gas coolers, pumps, enclosures\\ etc. from inter-company and third party sources for project re…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Pune",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987232953",
+   "title": "Junior IT Administrator",
+   "company": "Foyr",
+   "location_raw": "Hyderabad, Telangana, India",
+   "url": "https://www.adzuna.in/details/5987232953?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Company: Foyr (RBJ Technologies Private Limited) Location: Remote (India) Employment Type: Full-time Department: Operations / IT About Foyr Foyr is a cloud-based design technology company building tools for interior designers and real estate professionals. We are a lean, remote-first team spread across India, and we are looking for a hands-on IT Administrator to bring structure and reliability to how we manage our tech infrastructure and people operations. Role Overview As our first dedicated I…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Hyderabad",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987232864",
+   "title": "Junior Recruiter (Upto 10K/TARGET BASED)",
+   "company": "Mindtel",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5987232864?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "About the Opportunity A fast-growing tech-enabled recruitment solutions provider, we specialize in scaling high-impact hiring engines for startups and mid-market companies across India. We deploy data-driven sourcing, AI-assisted screening, and performance-linked compensation models to deliver quality hires on aggressive timelines — all while empowering our recruiters with autonomy, targets, and high upside. Role & Responsibilities Drive end-to-end recruitment for assigned roles: sourcing, scre…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": null,
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987216894",
+   "title": "8369915538 Casting Call For - Jio Hotstar Web Series / OTT Project",
+   "company": "Freelance coordinator",
+   "location_raw": "Mumbai, Maharashtra, India",
+   "url": "https://www.adzuna.in/details/5987216894?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "\"8369915538\" Casting Call For - Jio Hotstar Web Series / OTT Project Requirement Project Type - Web Series / OTT Show for Jio Hotstar Gender - Male / Female Age - 22 - 45 age group Shoot Location:Mumbai / Hyderabad/Delhi/Pune/Bangalore. Shoot Date - Upcoming Schedule. Suager - Good Budget AS Per ROle Character Description Looking for fresh faces and experienced actors for lead, supporting and junior artist roles. Confident, natural acting, all looks welcome. What You Get OTT Platform Exposure P…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Mumbai",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5987059059",
+   "title": "Junior Project Engineer | Service Centre India",
+   "company": "Doka Group",
+   "location_raw": "Malappuram, Kerala, India",
+   "url": "https://www.adzuna.in/details/5987059059?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Job Description Advanced Formwork Co. Ltd. (Doka) is looking for a motivated, enthusiastic and results-oriented Junior Project Engineer to join its Engineering team at the India Service Centre in Malappuram, Kerala. The position requires a dedicated individual with a strong foundation in civil or structural engineering, an interest in formwork design and a willingness to develop technical expertise. The successful candidate will support the engineering team in developing safe, economical and te…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Other India",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5986637657",
+   "title": "Junior Engineer – BIM Consulting",
+   "company": "Advenser Engineering services Pvt Ltd",
+   "location_raw": "Bannerghatta Road, Bangalore, India",
+   "url": "https://www.adzuna.in/details/5986637657?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-03",
+   "description": "Position: Junior Engineer – BIM Consulting Experience: 1–2 Years Location:Kochi Job Summary We are looking for a Junior Engineer – BIM Consulting to support BIM coordination, model review, and project delivery activities across multiple disciplines. About Advenser: Advenser is a global engineering service provider specializing in Building Information Modeling (BIM), CAD, and design support services. With over a decade of experience in delivering value-driven solutions, we are now expanding our …",
+   "role": null,
+   "city": null,
+   "experience_hint": "1–2 Years",
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Bengaluru",
    "logo": null
   },
   {
@@ -457,6 +1411,24 @@
    "logo": null
   },
   {
+   "id": "adzuna:5986276327",
+   "title": "FEMALE HR & TALENT ACQUISITION EXECUTIVES",
+   "company": "Votiko Solutions PVT LTD",
+   "location_raw": "Surat, Gujarat, India",
+   "url": "https://www.adzuna.in/details/5986276327?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-02",
+   "description": "WE ARE HIRING – FEMALE HR & TALENT ACQUISITION EXECUTIVES Multiple Vacancies | Immediate Hiring | Surat WFO Votiko Solutions Pvt. Ltd. is looking for enthusiastic and motivated female candidates to join our HR & Recruitment team. Location: ICC Building, Ring Road, Surat, Gujarat Work Mode: Work From Office (WFO) Position: Female HR & Talent Acquisition Executive Salary: ₹15,000 – ₹25,000 per month Working Hours: 9:00 AM – 6:00 PM Qualification: Graduation Mandatory Experience: Freshers…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Other India",
+   "logo": null
+  },
+  {
    "id": "adzuna:5986177241",
    "title": "Group Loan Sales & Collection",
    "company": "GramPro Business Services Pvt. Ltd.",
@@ -490,6 +1462,42 @@
     "adzuna"
    ],
    "city_from_location": null,
+   "logo": null
+  },
+  {
+   "id": "adzuna:5986100623",
+   "title": "Operations & Quality Associate",
+   "company": "Apna",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5986100623?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-02",
+   "description": "About Apna Company Since 2019, apna has connected over 60 million jobseekers with more than 250,000 enterprises and small businesses across India. Founded by Nirmit Parikh, a Stanford graduate and serial entrepreneur who recognized the challenges in entry-level hiring, apna has rapidly grown to become India's fastest unicorn in 2021—achieving this milestone in just 21 months. Backed by marquee global investors - Insight Partners, Tiger Global, Lightspeed India, Sequoia Capital, and GSV, we're r…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": null,
+   "logo": "assets/logos/apna.co.png"
+  },
+  {
+   "id": "adzuna:5986070064",
+   "title": "Freshers Hiring | Associate Center Manager",
+   "company": "CultFit",
+   "location_raw": "Jaipur, Rajasthan, India",
+   "url": "https://www.adzuna.in/details/5986070064?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-02",
+   "description": "About This job is provided by apna.co About the Role: The Centre Manager is the face of a Cultfit center and is responsible for delivering a seamless member experience, driving sales performance, and ensuring operational excellence. This role requires strong ownership, customer centricity, and a passion for creating an energetic, service-driven fitness environment. Key Responsibilities Sales & Business Growth Achieve monthly targets for memberships, renewals, and upsells. Drive walk-in/trial co…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Jaipur",
    "logo": null
   },
   {
@@ -634,60 +1642,6 @@
     "adzuna"
    ],
    "city_from_location": "Chennai",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5985708396",
-   "title": "Customer Service",
-   "company": "Deepak Kushal Kunder",
-   "location_raw": "Navi Mumbai, Maharashtra, India",
-   "url": "https://www.adzuna.in/details/5985708396?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "description": "Urgent Hiring – Customer Support Executive (BPO) Location: Mumbai ( Malad , Andheri , Airoli , Thane , Bhayander) Salary: 18,000 – 50,000 per month (Depending on experience, communication skills, and process) Eligibility: Only Mumbai-based candidates can apply. Freshers and experienced candidates are welcome. Minimum qualification: HSC (12th Pass) or Graduate. Good English communication skills. Basic computer knowledge. Willing to work in rotational shifts/Night shifts (if required). Job Respon…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Mumbai",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5985708360",
-   "title": "Customers Service",
-   "company": "Aditya Jagdish Tanna",
-   "location_raw": "Navi Mumbai, Maharashtra, India",
-   "url": "https://www.adzuna.in/details/5985708360?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "description": "Description We are looking for enthusiastic individuals to join our Customer Service team in India. This role is perfect for freshers or entry-level candidates who are eager to start their career in a dynamic environment. You will be the first point of contact for our customers, helping to resolve their issues and ensuring a positive experience. Responsibilities Provide excellent customer service by addressing inquiries and resolving issues promptly. Assist customers via phone, email, and chat …",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Mumbai",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5985679634",
-   "title": "Social Media Executive (Fresher)",
-   "company": "Careerbloc",
-   "location_raw": "New Delhi, Delhi, India",
-   "url": "https://www.adzuna.in/details/5985679634?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "description": "About the Opportunity A fast-growing talent acceleration and career enablement platform in India, we empower job seekers and professionals with real-world learning, career coaching, and employer connections. Our social media channels are central to our brand growth, community engagement, and student acquisition—making this role a critical driver of our digital presence and impact. Role & Responsibilities Create, schedule, and publish engaging content across Instagram, LinkedIn, Facebook, and Yo…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Delhi NCR",
    "logo": null
   },
   {
@@ -1042,24 +1996,6 @@
    "source": "adzuna",
    "posted_at": "2026-12-02",
    "description": "Job Description Job Title Software Engineer Intern Department R&D Position Type Internship Job Location Bangalore Shift Timings Regular Work Mode WFO Industry Type Software Development Travel Required No Why Us? TOMIA is an innovator and leader in global monetization solutions. Their software optimizes and orchestrates critical inter-carrier business processes including data and financial clearing, network roaming, real-time campaign management, and interconnect solutions. TOMIA creates transfo…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5986479378",
-   "title": "Apprentice",
-   "company": "American Express",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5986479378?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "description": "Description How will you make an impact in this role? As a global leader in financial services, American Express has built its reputation on continual innovation and forward-thinking. And since we are committed to becoming the world’s most respected service brand, we continually strive to deliver the best possible service to our customers all around the world. Global Commercial Services (GCS) provides a range of card programs, lending solutions and expense management tools to help companies aro…",
    "role": null,
    "city": null,
    "experience_hint": null,
@@ -1592,6 +2528,42 @@
    "logo": null
   },
   {
+   "id": "adzuna:5986405499",
+   "title": "Business Strategy Intern ( Gyan TV )",
+   "company": "Lokal App",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5986405499?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-02",
+   "description": "About Lokal Lokal is building products and experiences for the next billion internet users in Bharat. We are a fast-growing technology company focused on solving real-world problems through technology, content, and community-driven platforms. At Lokal, we believe in giving people ownership, encouraging experimentation, and creating opportunities to solve meaningful business challenges. The Opportunity We are looking for two highly driven Business Strategy Interns to join our team, with one inte…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": null,
+   "logo": null
+  },
+  {
+   "id": "adzuna:5986405503",
+   "title": "Intern- Product Design",
+   "company": "Innovaccer Analytics",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5986405503?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-02",
+   "description": "About the team Innovaccer builds AI agents for healthcare that automate administrative work, so care teams can get back to care. Our design team makes complex, data-rich workflows clear, trustworthy, and useful for the people who rely on them. As a Product Design Intern, you'll work with a mentor and collaborate with designers, product managers, and engineers on real product problems. You'll learn by making, sharing work early, and improving it through feedback. A Day in the Life Learn by build…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": null,
+   "logo": "assets/logos/innovaccer.com.png"
+  },
+  {
    "id": "adzuna:5986405488",
    "title": "Sales Intern - India",
    "company": "ServerHub",
@@ -1664,6 +2636,42 @@
    "logo": null
   },
   {
+   "id": "adzuna:5986177196",
+   "title": "Customer Support Specialist",
+   "company": "e-KHOOL",
+   "location_raw": "Thiruvananthapuram, Kerala, India",
+   "url": "https://www.adzuna.in/details/5986177196?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-02",
+   "description": "Ready to start your aspiring career with us e-KHOOL is the best place to start your career with internships and also, prove your technical expertise. e-KHOOL Careers Job Search: Discover Your Career Path Development Manager Apply now Customer Support Specialist Apply now Devops Engineer Apply now PHP Developer Apply now Python Developer Apply now React Js Developer Apply now React Native Apply now Software Testing Apply now UI/ UX Designer Apply now Oops! We couldn’t find any Job matching your …",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Other India",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5986177054",
+   "title": "Full Stack Development Intern",
+   "company": "SNB Innovations",
+   "location_raw": "Ahmedabad, Gujarat, India",
+   "url": "https://www.adzuna.in/details/5986177054?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-02",
+   "description": "SnB Innovations Ahmedabad, Gujarat Web Development 6 Months About This Role This is an internship role for a Full Stack Development Intern. The Intern will be involved in daily tasks such as programming, software development, and applying analytical skills to build and improve AI-driven applications. The role also includes collaborating with the sales team to ensure alignment with client needs. This is an on-site role located in Ahmedabad. Key Responsibilities Develop and maintain web applicati…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Ahmedabad",
+   "logo": null
+  },
+  {
    "id": "adzuna:5986105784",
    "title": "AI Video Creator Intern (Generative Media & Brand Storytelling)",
    "company": "Qube Cinema",
@@ -1690,6 +2698,24 @@
    "source": "adzuna",
    "posted_at": "2026-12-02",
    "description": "This role is for one of Weekday's clients. Role Type: Independent Contractor Location: Remote Compensation: $70–$90 USD per hour Work Arrangement: Part-Time Job Summary We are seeking Junior Transactional Attorneys to contribute their legal knowledge and transactional experience to the development and evaluation of advanced AI systems. This opportunity is ideal for early-career legal professionals interested in the intersection of law and technology, particularly those with foundational experie…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": null,
+   "logo": null
+  },
+  {
+   "id": "adzuna:5986100619",
+   "title": "CVAT Annotation Intern",
+   "company": "Origin",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5986100619?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-02",
+   "description": "About Origin Origin (previously 10xConstruction) is building general-purpose autonomous robots for US construction to tackle rising costs, safety risks, and labour shortages. Our modular, multi-trade platform combines purpose-built hardware with real-time site intelligence to navigate complex environments and execute tasks with precision. Trained in high-fidelity simulation and already deployed on live sites, our robots deliver 5x faster execution, 250% margin expansion, and significant cost sa…",
    "role": null,
    "city": null,
    "experience_hint": null,
@@ -1860,6 +2886,42 @@
    ],
    "city_from_location": "Bengaluru",
    "logo": "assets/logos/gehealthcare.com.png"
+  },
+  {
+   "id": "adzuna:5985834467",
+   "title": "Apprentice-Finance",
+   "company": "Eaton Corporation",
+   "location_raw": "Pune, Maharashtra, India",
+   "url": "https://www.adzuna.in/details/5985834467?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-02",
+   "description": "What you'll do: We are seeking a detail-oriented and experienced Apprentice-Finance to join our Enterprise Accounting and Reporting team. This role involves corporate, intercompany accounting, treasury operations, and compliance initiatives. Key Responsibilities: - Prepare and compile monthly and quarterly bank and balance sheet reconciliations to ensure compliance with GAAP and internal controls. - Provide month-end accounting support for GFA corporate ledgers, including journal entries and al…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Pune",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5985737493",
+   "title": "BITs Interns Jan -June 2027",
+   "company": "Deutsche Bank",
+   "location_raw": "Mumbai, Maharashtra, India",
+   "url": "https://www.adzuna.in/land/ad/5985737493?se=loxXixLv8RGaGvP5lHOr5Q&utm_medium=api&utm_source=167425b9&v=A78786A1D34AEC66418F2D9CDBFFE5E978296B7B",
+   "source": "adzuna",
+   "posted_at": "2026-12-02",
+   "description": "This job is with Deutsche Bank, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Position Overview BITS Intern Location Mumbai Internship Duration 6 months About the business division Investment Bank is a global leader in capital markets and advisory services, supporting corporate, institutional, and sovereign clients across regions. A core strength lies in its Fixed Income & Currencies (F…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Mumbai",
+   "logo": "assets/logos/db.com.png"
   },
   {
    "id": "adzuna:5985715210",
@@ -2114,24 +3176,6 @@
    "logo": "assets/logos/hsbc.com.png"
   },
   {
-   "id": "adzuna:5985836052",
-   "title": "Trainee-Special Programs",
-   "company": "Marriott",
-   "location_raw": "Amritsar, Punjab, India",
-   "url": "https://www.adzuna.in/details/5985836052?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "description": "Additional Information Job Number 26156297 Job Category Administrative Location 52 Mall Road, Amritsar Punja 143001, India VIEW ON MAP (https://www.google.com/maps?q=52%20Mall%20Road%2C%20Amritsar%20Punja%20143001%2C%20India) Schedule Full Time Located Remotely? N Position Type Non-Management At Courtyard, we're passionate about better serving the needs of travelers everywhere. It's what inspired us to create the first hotel designed specifically for business travelers, and it's why the Courtya…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Other India",
-   "logo": null
-  },
-  {
    "id": "adzuna:5985836006",
    "title": "Trainee-Special Programs",
    "company": "Marriott",
@@ -2168,42 +3212,6 @@
    "logo": null
   },
   {
-   "id": "adzuna:5986469746",
-   "title": "Supervisor",
-   "company": "Landmark Group",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5986469746?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "description": "Simplified Job Description - Executive / Junior Executive (Retail Operations) Job Details Designation: Executive / Junior Executive Department: Retail Operations Experience: 2-5 Years Education: Graduate Location: Stores Reports To: Concept Manager Team Managed: CSR and Senior CSR staff Role Purpose Support the Concept Manager in achieving sales targets, maintaining store standards, managing stock, delivering excellent customer service, and ensuring smooth store operations. Key Responsibilities…",
-   "role": null,
-   "city": null,
-   "experience_hint": "2-5 Years",
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5986469190",
-   "title": "Capital Markets Operations New Associate",
-   "company": "Accenture",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5986469190?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "description": "Skill required: Trade Processing- Asset Servicing - Trade Finance Designation: Capital Markets Operations New Associate Qualifications: Any Graduation Years of Experience: 0 to 1 years About Accenture Accenture is a global professional services company with leading capabilities in digital, cloud and security.Combining unmatched experience and specialized skills across more than 40 industries, we offer Strategy and Consulting, Technology and Operations services, and Accenture Song— all powered b…",
-   "role": null,
-   "city": null,
-   "experience_hint": "0 to 1 years",
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": "assets/logos/accenture.com.png"
-  },
-  {
    "id": "adzuna:5986482909",
    "title": "Job Posting Title Maintenance and Repair Associate",
    "company": "Maersk",
@@ -2237,24 +3245,6 @@
     "adzuna"
    ],
    "city_from_location": "Bengaluru",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5985835688",
-   "title": "Health Information Systems Support",
-   "company": "IQVIA",
-   "location_raw": "Chennai, Tamil Nadu, India",
-   "url": "https://www.adzuna.in/details/5985835688?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "description": "Chennai, India Full time R1579187 Job Description Summary Entry-level professional individual contributor who works under close supervision. Problems faced are routine. Essential Functions Works with customers and project management teams to identify key project milestones and implementation timelines. Builds, documents and maintains new and existing customer-centric business critical solutions. Develops and implements solution validation plans. Ensures quality control during implementati…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Chennai",
    "logo": null
   },
   {
@@ -2302,78 +3292,6 @@
    "source": "adzuna",
    "posted_at": "2026-12-02",
    "description": "Description We are looking for a detail-oriented and proactive individual to join our Finance Reconciliation team. This junior-level role will primarily support the record-record reconciliation processes related to our new banking partner, JPMorgan, as well as ensure accurate tracking and resolution of bank charges. The successful candidate will also assist with broader reconciliation tasks and provide administrative and reporting support to the team. Responsibilities: Perform daily and weekly …",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Bengaluru",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5986479587",
-   "title": "Junior Chemist",
-   "company": "ALS Global",
-   "location_raw": "Bangalore, Karnataka, India",
-   "url": "https://www.adzuna.in/details/5986479587?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "description": "At ALS, we encourage you to dream big. When you join us, you’ll be part of a global team harnessing the power of scientific testing and data-driven insights to build a healthier future. Testing of Samples, recording of the raw data and reporting the results using ICP-MS, ICP-OES and pH instruments. To perform the Method Validation / Verification / Transfer as per the Protocol. To prepare Method Validation / Verification Protocols. To prepare Method Validation / Verification Reports. Online docu…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Bengaluru",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5986478853",
-   "title": "Junior Python Developer",
-   "company": "NewVison",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5986478853?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "description": "Junior Python Developer Must Have 3–4 years of professional software development experience with Python . Strong understanding of Python fundamentals , OOP, data structures, exception handling, and clean coding practices. Hands-on experience with at least one Python web framework — FastAPI, Flask, or Django . Experience developing and integrating REST APIs ; familiarity with GraphQL is an advantage. Good understanding of relational databases such as PostgreSQL/MySQL and/or NoSQL databases. Expe…",
-   "role": null,
-   "city": null,
-   "experience_hint": "3–4 years",
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5986476197",
-   "title": "Engineer II (2-5 years of exp Integration Engineer- Azure Logic Apps)",
-   "company": "AtkinsRéalis",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5986476197?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "description": "Job Description Overview We are looking for a dynamic and enthusiastic self-starter to join our team as a Junior/Senior Engineer. This role will be based at our AtkinsRéalis office in Bangalore, IN. Junior/Senior Engineer to support the delivery of multi-organizational integration projects. The ideal candidate will be an experienced software developer with a background in building data integrations, who enjoys optimizing systems as well as building them from the ground up. The position holder w…",
-   "role": null,
-   "city": null,
-   "experience_hint": "2-5 years",
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5986473897",
-   "title": "Junior HRBP",
-   "company": "Deliver",
-   "location_raw": "Bangalore, Karnataka, India",
-   "url": "https://www.adzuna.in/details/5986473897?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-02",
-   "description": "Job Description – Junior HR Business Partner (Junior HRBP) Location: Bangalore Function: Human Resources Reports to: Manager – HR / HRBP Department: Human Resources Role Overview We are looking for a proactive and people-oriented Junior HR Business Partner to support HR operations and business partnering activities across corporate and project locations. The role involves employee engagement, performance management, workforce coordination, employee relations, HR operations and ensuring effectiv…",
    "role": null,
    "city": null,
    "experience_hint": null,
@@ -2456,24 +3374,6 @@
    "logo": null
   },
   {
-   "id": "adzuna:5984730100",
-   "title": "Office Assistant – Trichy",
-   "company": "Sisco Jobs",
-   "location_raw": "Srirangam, Tiruchirappalli, India",
-   "url": "https://www.adzuna.in/details/5984730100?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "Sisco Jobs is actively recruiting on behalf of a reputed enterprise in Trichy, Tamil Nadu for an Office Assistant. Key Responsibilities Handle day-to-day office administration, filing and documentation. Carry out data entry and maintain records in MS Office. Answer calls and coordinate with staff, visitors and vendors. Support the team with errands and general office tasks. Requirements Any degree or equivalent; freshers are welcome. Basic computer skills and good communication in Tamil and Eng…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Other India",
-   "logo": null
-  },
-  {
    "id": "adzuna:5984730101",
    "title": "Site Engineer – Trichy (Woraiyur)",
    "company": "Sisco Jobs",
@@ -2485,6 +3385,24 @@
    "role": null,
    "city": null,
    "experience_hint": "1 year",
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Other India",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5984730100",
+   "title": "Office Assistant – Trichy",
+   "company": "Sisco Jobs",
+   "location_raw": "Srirangam, Tiruchirappalli, India",
+   "url": "https://www.adzuna.in/details/5984730100?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-01",
+   "description": "Sisco Jobs is actively recruiting on behalf of a reputed enterprise in Trichy, Tamil Nadu for an Office Assistant. Key Responsibilities Handle day-to-day office administration, filing and documentation. Carry out data entry and maintain records in MS Office. Answer calls and coordinate with staff, visitors and vendors. Support the team with errands and general office tasks. Requirements Any degree or equivalent; freshers are welcome. Basic computer skills and good communication in Tamil and Eng…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
    "sources": [
     "adzuna"
    ],
@@ -2615,24 +3533,6 @@
     "adzuna"
    ],
    "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5983879635",
-   "title": "Java Fresher Mail",
-   "company": "Test",
-   "location_raw": "Bangalore, Karnataka, India",
-   "url": "https://www.adzuna.in/details/5983879635?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "Minimum qualification & Experience: Bachelor's degree in mass communication, business management, or any other related field. Minimum 8 years of relevant experience in General Services and Administration with at least 4 years' experience with growing supervisory accountability in roles within similar operations. Job purpose: Support and lead the development of strategic Events & CSR initiatives, promote company's visibility to its business, products or corporate announcements, and enhance its r…",
-   "role": null,
-   "city": null,
-   "experience_hint": "8 years",
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Bengaluru",
    "logo": null
   },
   {
@@ -2798,42 +3698,6 @@
    "logo": null
   },
   {
-   "id": "adzuna:5983875944",
-   "title": "Sales Associate",
-   "company": "Uhomes.com",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5983875944?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "About uhomes.com uhomes.com is a global student accommodation platform that helps international students find and book safe, verified, and convenient housing near universities across different countries. Founded in 2015, uhomes.com offers a wide range of student accommodation options across the UK, USA, Canada, Australia, Europe, and Asia. We are looking for enthusiastic and customer-focused Sales Consultants who are passionate about helping students find the right accommodation. Freshers are w…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5983734038",
-   "title": "Assistant Manager - General Ledger (CA Freshers)",
-   "company": "WNS Global Services",
-   "location_raw": "Mumbai, Maharashtra, India",
-   "url": "https://www.adzuna.in/details/5983734038?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "Job Description General Ledger: Support month end and year end books closing process for the entities responsible. bnalysis of Balance Sheet and Profit and Loss on monthly basis. Responsible for review of Transfer Pricing arrangements along with the underlying transaction. Review of Intercompany transaction and ensuring settlement on monthly basis. Review of Internal controls and approving the checklist on monthly basis. Reviewing schedule forming back up for notes to financial statements and o…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Mumbai",
-   "logo": null
-  },
-  {
    "id": "adzuna:5983605719",
    "title": "Trainee – Technical Support / Associate Technical Support",
    "company": "MarketOne International",
@@ -2867,6 +3731,24 @@
     "adzuna"
    ],
    "city_from_location": "Bengaluru",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5983552470",
+   "title": "IT Business Development Executive",
+   "company": "RELQ TECHNOLOGIES LLC",
+   "location_raw": "India",
+   "url": "https://www.adzuna.in/details/5983552470?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-12-01",
+   "description": "a { text-decoration: none; color: 464feb; } tr th, tr td { border: 1px solid e6e6e6; } tr th { background-color: f5f5f5; } Job Description: IT Business Development Trainee (SaaS Applications) Position IT Business Development Trainee (SaaS Sales & Marketing) Experience 6 Months - 1 Year Location As per company requirement Job Summary We are seeking a dynamic and motivated IT Business Development Executive with 6 months to 1 year of experience in SaaS application sales, digital marketing, or busi…",
+   "role": null,
+   "city": null,
+   "experience_hint": "1 Year",
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": null,
    "logo": null
   },
   {
@@ -2922,438 +3804,6 @@
    ],
    "city_from_location": null,
    "logo": "assets/logos/db.com.png"
-  },
-  {
-   "id": "adzuna:5984917116",
-   "title": "Intern",
-   "company": "GE HealthCare",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5984917116?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "Job Description Summary The intern works on projects in the next gen visualization platform Software/Hardware development teams. GE HealthCare is a leading global medical technology and digital solutions innovator. Our purpose is to create a world where healthcare has no limits. Unlock your ambition, turn ideas into world-changing realities, and join an organization where every voice makes a difference, and every difference builds a healthier world. For more information visit: https://www.gehea…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": "assets/logos/gehealthcare.com.png"
-  },
-  {
-   "id": "adzuna:5984916730",
-   "title": "Intern- Software Testing & Diagnostic- 2027",
-   "company": "Rolls-Royce",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5984916730?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "Job Description Intern, Software Testing & Diagnostic Duration: 6 months (Jan-Jun 2027) Location: Pune At Rolls-Royce we are proud to be a business that has truly helped to shape the modern world and are committed to always being a force for progress; powering, protecting and connecting people everywhere. By joining Rolls-Royce in an Emerging Talent programme, you'll have the opportunity to work on world-class solutions, supported by a culture that believes individuality is our greatest strengt…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5984916692",
-   "title": "Technology Early Career Entry Program",
-   "company": "State Street",
-   "location_raw": "Bangalore, Karnataka, India",
-   "url": "https://www.adzuna.in/details/5984916692?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "Who we are looking for Our program is designed to develop graduates both technically and professionally towards becoming our future leaders and technology experts. You’ll learn from some of the most respected highly qualified people in the industry and be supported by individual mentors and development programs. The role requires attention to detail and good understanding of coding, design, development of applications and Software Development Life Cycle (SDLC) methodologies. Our interns will ge…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Bengaluru",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5984916351",
-   "title": "Index Management - Summer Intern",
-   "company": "OSTTRA",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5984916351?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "About the Role: Grade Level (for internal use): 05 Position Description The S&P Dow Jones Indices Index Management and Production Group (IMPG) intern program is a three-month, full-time position beginning around June 2026. The program seeks to attract high achievers from a diverse pool of undergraduate and postgraduate institutions. As an intern, you will get exposure to several teams within the S&P Dow Jones Indices Index Management and Production Group. Exceptional learning agility, time mana…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5984916010",
-   "title": "University Intern - Project Pranita",
-   "company": "Marriott Hotels Resorts",
-   "location_raw": "Goa, India",
-   "url": "https://www.adzuna.in/details/5984916010?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "Description Build upon your classroom studies through our Hotel Internship Program opportunities. You will learn first-hand about a hotel's operations. Our Hotel Internship Program allows you to truly experience the industry from the ground up, where our founders and many of our leaders began. You will get immersed in Marriott's culture and business and find your true calling in the travel industry. Our internships are typically available in many different areas of the hotel. By gaining hands-o…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Other India",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5984915961",
-   "title": "Intern- Digital & Automation",
-   "company": "Rolls-Royce",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5984915961?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "Job Description Intern, Digital & Automation Duration: 6 months (Jan-Jun 2026) Location: Pune At Rolls-Royce we are proud to be a business that has truly helped to shape the modern world and are committed to always being a force for progress; powering, protecting and connecting people everywhere. By joining Rolls-Royce in an Emerging Talent programme, you'll have the opportunity to work on world-class solutions, supported by a culture that believes individuality is our greatest strength, and al…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5984912868",
-   "title": "Intern Bachelors User Exp Dsgn",
-   "company": "Honeywell",
-   "location_raw": "Bangalore, Karnataka, India",
-   "url": "https://www.adzuna.in/details/5984912868?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "Description As an Intern Bachelors User Experience Design here at Honeywell, you will play a crucial role in shaping the user experience of our products and solutions. You will collaborate with cross-functional teams to define user experience goals and requirements. You will work closely with stakeholders to understand their needs and translate them into intuitive and user-centric designs. You will assist in the design process from concept development to final implementation, ensuring that desi…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Bengaluru",
-   "logo": "assets/logos/honeywell.com.png"
-  },
-  {
-   "id": "adzuna:5984909775",
-   "title": "Intern - PDS, Projects",
-   "company": "JLL",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5984909775?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "JLL empowers you to shape a brighter way . Our people at JLL are shaping the future of real estate for a better world by combining world class services, advisory and technology for our clients. We are committed to hiring the best, most talented people and empowering them to thrive, grow meaningful careers and to find a place where they belong. Whether you’ve got deep experience in commercial real estate, skilled trades or technology, or you’re looking to apply your relevant experience to a new …",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5984907626",
-   "title": "2027 Spring Computer Science Engineer Undergraduate Intern",
-   "company": "MKS Instruments",
-   "location_raw": "Gurgaon, Haryana, India",
-   "url": "https://www.adzuna.in/details/5984907626?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "A Day in Your Life at MKS: As a Spring Computer Science Engineer Undergraduate Intern at MKS, you will partner with IT teams to develop, support and contribute to the IT processes. In this role, you will report to the IT-Manager - Support. You Will Make an Impact By: Understand and execute the ERP technology. Work directly with business owners and Business Relationship Managers to identify objectives and goals related to effective support of ERP/SAP Development areas, contribute to continuous i…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Delhi NCR",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5984906271",
-   "title": "Intern- Engineering Sates & Project Management",
-   "company": "Rolls-Royce",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5984906271?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "Job Description Intern, Engineering Sates & Project Management Duration: 6 months (Jan-Jun 2027) Location: Pune At Rolls-Royce we are proud to be a business that has truly helped to shape the modern world and are committed to always being a force for progress; powering, protecting and connecting people everywhere. By joining Rolls-Royce in an Emerging Talent programme, you'll have the opportunity to work on world-class solutions, supported by a culture that believes individuality is our greates…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5984904795",
-   "title": "BITs Interns",
-   "company": "Deutsche Bank",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5984904795?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "Job Description: We are committed to being the best financial services provider in the world, balancing passion with precision to deliver superior solutions for our clients. This is made possible by our people: agile minds, able to see beyond the obvious and act effectively in an ever-changing global business landscape. As you’ll discover, our culture supports this. Diverse, international and shaped by a variety of different perspectives, we’re driven by a shared sense of purpose. At every leve…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": "assets/logos/db.com.png"
-  },
-  {
-   "id": "adzuna:5984899584",
-   "title": "Intern Bachelors Embedded Eng",
-   "company": "Honeywell Aerospace",
-   "location_raw": "Hyderabad, Telangana, India",
-   "url": "https://www.adzuna.in/details/5984899584?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "Description As an Intern Bachelors Embedded Eng here at Honeywell Aerospace, you will gain hands-on experience in the design and development of embedded software solutions. This internship will provide you with the opportunity to work alongside experienced engineers, contribute to real projects, and develop your technical skills in a supportive and innovative environment. In this role, you will impact the development of cutting-edge embedded systems, contributing to the success of projects and …",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Hyderabad",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5984821298",
-   "title": "Full Stack Developer Intern",
-   "company": "Richpanel",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5984821298?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "Quick Highlights • Role: Build and ship real product features alongside Richpanel’s engineering team. • Duration: 3-month internship, with an opportunity to convert to a full-time role based on performance. • Joining: Immediate joiners only. • Location: In-office, Bengaluru. • Tech: JavaScript/TypeScript, Vue.js or React, Node.js, MongoDB/SQL, Git, and AI-assisted development tools. About Richpanel Richpanel builds AI-powered customer support software for ecommerce brands. Our engineers solve r…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5984736428",
-   "title": "AI Intern",
-   "company": "Evnek Technologies Pvt Ltd",
-   "location_raw": "Immedihalli, Bangalore, India",
-   "url": "https://www.adzuna.in/details/5984736428?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "Job Title: AI Intern Location: Remote – Bangalore Start Date: Immediate BE/ BTech/ MCA/MTech (Computer Science) only Apply only 2027/2028 pass out candidates About the Role We are looking for a passionate and motivated AI Intern to join our team. This internship offers hands-on experience in Artificial Intelligence and Machine Learning, providing exposure to real-world projects and industry practices. Key Responsibilities Assist in developing and testing AI/ML models Work with data collection, …",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Bengaluru",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5984730032",
-   "title": "Marketing Intern",
-   "company": "Sun360",
-   "location_raw": "Vasco da Gama, South Goa, India",
-   "url": "https://www.adzuna.in/details/5984730032?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "About Us: At SUN360 , we’re more than just a solar company—we’re building a sustainable future. Since 2013, we’ve been driving solar adoption across residential, commercial, and industrial sectors. With 15 MW installations across Goa, we’re on a mission to make clean energy accessible, impactful, and innovative. Join Our Team: If you’re creative, curious, and passionate about marketing, this is your chance to learn, grow, and make a real difference. At SUN360, your ideas are heard, your creativ…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Other India",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5984680770",
-   "title": "Junior Next.js Developer",
-   "company": "Quixta",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5984680770?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "About the role You'll join our frontend team and build features in Next.js under the guidance of a Senior Next.js Developer. What you'll do Build UI components, pages and features in Next.js and React. Turn designs into responsive, pixel-accurate interfaces. Integrate APIs with guidance from senior teammates. Fix bugs, improve existing features and write clean, maintainable code. Take part in code reviews, standups and sprint planning. What we're looking for 1-3 years of experience with React o…",
-   "role": null,
-   "city": null,
-   "experience_hint": "1-3 years",
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5984680773",
-   "title": "Junior React Native Developer",
-   "company": "Quixta",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5984680773?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "About the role You'll join our React Native team and work under a Senior React Native Developer to build and ship features for our iOS and Android apps. You'll also work with the Backend team on API integrations. This is a good role for someone who wants to grow quickly in mobile development. What you'll do Build mobile app features and UI components in React Native (Expo). Integrate backend APIs into the mobile app with guidance from the senior developer and the Backend team. Fix bugs, write t…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5984680780",
-   "title": "Junior Backend & Data Developer",
-   "company": "Quixta",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5984680780?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "About the role You'll join our Backend, Data & ML team and support API development, database work, integrations and data tasks under the guidance of senior teammates. What you'll do Build and maintain backend APIs and services. Write database queries, migrations and data scripts. Support third-party and internal integrations. Help with data processing and cleaning tasks. Fix bugs, write tests and document your work. What we're looking for 1-3 years of backend experience (internships and strong …",
-   "role": null,
-   "city": null,
-   "experience_hint": "1-3 years",
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5984660921",
-   "title": "Graphic Designer Intern",
-   "company": "Ajaib Crypto",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5984660921?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "Getting to Know Ajaib We've been experiencing hyper-growth the past year, becoming Indonesia's 7th Unicorn Startup and the first Investment Fintech Unicorn in South East Asia 2,5 years after Ajaib first launched. With the global financial technology market expected to grow gradually, we aim to make stock trading accessible for millennials through our mobile-first approach. In 2022, we opened our new head office in the Indonesia Stock Exchange Building, and we're just getting started! The three …",
-   "role": null,
-   "city": null,
-   "experience_hint": "5 years",
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5984345294",
-   "title": "Human Resources Intern",
-   "company": "Johnson Matthey",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/land/ad/5984345294?se=9nx2-Jru8RGFFK6QArUgFg&utm_medium=api&utm_source=167425b9&v=D0018E9746F6587C6F9904398E479CF359E35C1B",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "This job is with Johnson Matthey, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Human Resources Intern (6-Month Internship) Job Summary We are seeking a motivated, proactive, and detail-oriented Human Resources Intern to join our People Services team for a 6-month internship. This role offers hands on exposure to HR operations and employee lifecycle processes, including onboarding, offb…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5984345090",
-   "title": "Fixtures- SolidWorks Jr. Engineer",
-   "company": "Jabil",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/land/ad/5984345090?se=9nx2-Jru8RGFFK6QArUgFg&utm_medium=api&utm_source=167425b9&v=1934BEA41B52D52F572EC4E283FA1C3CCFCDE2E2",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "This job is with Jabil, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At Jabil (NYSE: JBL), we are proud to be a trusted partner for the world's top brands, offering comprehensive engineering, supply chain, and manufacturing solutions. With 60 years of experience across industries and a vast network of over 100 sites worldwide, Jabil combines global reach with local expertise to deliver…",
-   "role": null,
-   "city": null,
-   "experience_hint": "60 years",
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5984345099",
-   "title": "Human Resources Intern",
-   "company": "Johnson Matthey",
-   "location_raw": "Rewari, Haryana, India",
-   "url": "https://www.adzuna.in/land/ad/5984345099?se=9nx2-Jru8RGFFK6QArUgFg&utm_medium=api&utm_source=167425b9&v=AED64853304A45704029FAC03D0D44DF9C69B655",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "This job is with Johnson Matthey, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Human Resources Intern (6-Month Internship) Job Summary We are seeking a motivated, proactive, and detail-oriented Human Resources Intern to join our People Services team for a 6-month internship. This role offers hands on exposure to HR operations and employee lifecycle processes, including onboarding, offb…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Other India",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5984091566",
-   "title": "Index Design Intern",
-   "company": "S&P Global",
-   "location_raw": "Mumbai, Maharashtra, India",
-   "url": "https://www.adzuna.in/details/5984091566?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "About the Role: Grade Level (for internal use): 05 The Team: The S&P Dow Jones Indices (S&P DJI) Index Design team is seeking a Summer Intern for 2027 to join our Mumbai office. The Index Design team is a global team with colleagues across Mumbai, Gurgaon, Noida, Beijing, London, Frankfurt, New York, Dallas and Mexico. The team is responsible for designing and implementing innovative and customized index solutions across global financial markets. As part of the internship, you will work closely…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Mumbai",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5984091563",
-   "title": "Index Management - Summer Intern",
-   "company": "S&P Global",
-   "location_raw": "Mumbai, Maharashtra, India",
-   "url": "https://www.adzuna.in/details/5984091563?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-12-01",
-   "description": "About the Role: Grade Level (for internal use): 05 Position Description The S&P Dow Jones Indices Index Management and Production Group (IMPG) intern program is a three-month, full-time position beginning around June 2026. The program seeks to attract high achievers from a diverse pool of undergraduate and postgraduate institutions. As an intern, you will get exposure to several teams within the S&P Dow Jones Indices Index Management and Production Group. Exceptional learning agility, time mana…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Mumbai",
-   "logo": null
   },
   {
    "id": "adzuna:5984908722",
@@ -3428,11 +3878,11 @@
    "logo": null
   },
   {
-   "id": "adzuna:5984058096",
-   "title": "IT Trainee, Industrial Solutions",
+   "id": "adzuna:5984058095",
+   "title": "Intern, Smart Factory Solutions",
    "company": "Magna International, Inc",
    "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5984058096?utm_medium=api&utm_source=167425b9",
+   "url": "https://www.adzuna.in/details/5984058095?utm_medium=api&utm_source=167425b9",
    "source": "adzuna",
    "posted_at": "2026-12-01",
    "description": "We see a future where everyone can live and move without limitations. That's why we are developing technologies, systems and concepts that make vehicles safer and cleaner, while serving our communities, the planet and, above all, people. In the right environment, your ideas can turn into industry-changing automotive technologies and improve the lives of people around the world. Let's create the future of mobility, together. Job descriptions may display in multiple languages based on your langua…",
@@ -3446,11 +3896,11 @@
    "logo": null
   },
   {
-   "id": "adzuna:5984058095",
-   "title": "Intern, Smart Factory Solutions",
+   "id": "adzuna:5984058096",
+   "title": "IT Trainee, Industrial Solutions",
    "company": "Magna International, Inc",
    "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5984058095?utm_medium=api&utm_source=167425b9",
+   "url": "https://www.adzuna.in/details/5984058096?utm_medium=api&utm_source=167425b9",
    "source": "adzuna",
    "posted_at": "2026-12-01",
    "description": "We see a future where everyone can live and move without limitations. That's why we are developing technologies, systems and concepts that make vehicles safer and cleaner, while serving our communities, the planet and, above all, people. In the right environment, your ideas can turn into industry-changing automotive technologies and improve the lives of people around the world. Let's create the future of mobility, together. Job descriptions may display in multiple languages based on your langua…",
@@ -3608,24 +4058,6 @@
    "logo": null
   },
   {
-   "id": "adzuna:5983480546",
-   "title": "FTS - Associate (6 months contract)",
-   "company": "BDO EDGE India Private Limited",
-   "location_raw": "Badshahpur, Gurgaon, India",
-   "url": "https://www.adzuna.in/details/5983480546?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-30",
-   "description": "Job Title: Associate Job Designation: Associate - Fixed Term Staff Location: Gurugram Department: Audit Assurance Job Type: 6 months Contract (Confirmation subject to performance) Experience Level: Fresher About BDO EDGE: BDO EDGE India Private Limited is an entity, based in India created through a strategic partnership among BDO member firms: in India, the United States, the United Kingdom, and Germany. It operates independently within the BDO network of accounting and advisory firms, enhancin…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Delhi NCR",
-   "logo": null
-  },
-  {
    "id": "adzuna:5983480547",
    "title": "Trainee Operations Executive",
    "company": "PBL Transport",
@@ -3641,6 +4073,24 @@
     "adzuna"
    ],
    "city_from_location": "Chennai",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5983480546",
+   "title": "FTS - Associate (6 months contract)",
+   "company": "BDO EDGE India Private Limited",
+   "location_raw": "Badshahpur, Gurgaon, India",
+   "url": "https://www.adzuna.in/details/5983480546?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-11-30",
+   "description": "Job Title: Associate Job Designation: Associate - Fixed Term Staff Location: Gurugram Department: Audit Assurance Job Type: 6 months Contract (Confirmation subject to performance) Experience Level: Fresher About BDO EDGE: BDO EDGE India Private Limited is an entity, based in India created through a strategic partnership among BDO member firms: in India, the United States, the United Kingdom, and Germany. It operates independently within the BDO network of accounting and advisory firms, enhancin…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Delhi NCR",
    "logo": null
   },
   {
@@ -3662,24 +4112,6 @@
    "logo": null
   },
   {
-   "id": "adzuna:5983479115",
-   "title": "Required Business Development Officer, Vidyaranyapura, Bangalore",
-   "company": "EducoHire",
-   "location_raw": "Vidyaranyapura, Bangalore, India",
-   "url": "https://www.adzuna.in/details/5983479115?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-30",
-   "description": "Job Description – Business Development Officer Job Title: Business Development Officer Department: Business Development / Sales Qualification: Graduate in any discipline Experience: Freshers and Experienced Candidates Salary: Gross Salary up to ₹40,000 per month Job Summary We are looking for a proactive and result-oriented Business Development Officer to support business growth, develop new opportunities and build strong professional relationships. The role involves fieldwork, client interacti…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Bengaluru",
-   "logo": null
-  },
-  {
    "id": "adzuna:5983479112",
    "title": "Required Student Service Coordinator - ( Job ID - 24777)",
    "company": "EducoHire",
@@ -3695,132 +4127,6 @@
     "adzuna"
    ],
    "city_from_location": "Bengaluru",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5983462807",
-   "title": "Intern- Programme",
-   "company": "THF",
-   "location_raw": "Jaipur, Rajasthan, India",
-   "url": "https://www.adzuna.in/details/5983462807?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-30",
-   "description": "BACKGROUND The Hans Foundation (THF), established in 2009, is a Public Charitable Trust that works towards creating an equitable society to enhance quality of life for all through the empowerment of marginalized and underprivileged communities in India. The Hans Foundation works for the Health and Wellbeing of remote and under-served groups, with an additional focus on children, persons with disabilities and women. THF also works for holistic Education and Livelihood development of our communit…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Jaipur",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5983459166",
-   "title": "Customer support Executive",
-   "company": "Post A Resume",
-   "location_raw": "Ahmedabad, Gujarat, India",
-   "url": "https://www.adzuna.in/details/5983459166?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-30",
-   "description": "Job Description: Job Description Freshers to 1 year of experience candidate preferred. Excellent English Communication is a must Learning enthusiast Presentable skill is a must Managing a team of representatives offering customer support. Overseeing the customer service process. Resolving customer complaints brought to your attention. Creating policies and procedures. Planning the training and standardization of service delivery. Monitoring the work of individual representatives and of the team…",
-   "role": null,
-   "city": null,
-   "experience_hint": "1 year",
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Ahmedabad",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5983446934",
-   "title": "ITI Fitter/Turner/machinist",
-   "company": "Hire & Retain",
-   "location_raw": "Mumbai, Maharashtra, India",
-   "url": "https://www.adzuna.in/details/5983446934?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-30",
-   "description": "Job Description: HIRE AND RETAIN 100% FREE JOB URGEN REQURED ITI FITTER/ TURNUR/ MACHINIST FRESHER/ EXPERIENCED DEPARTMENT: QULITY INSPECTOR / PRODUTION/ MAITANANCE SALARY: 10K TO 15K ( SALARY DEPENDS EXPERIENCE AND INTERVIEW) DUTY TIME: 8.30AM TO 5PM LOCATION: ASANGAON WHATSAPP RESUME: 9967516629 Recruitment Services We are here to offer global recruiting services to our clients. We know what you want and can customize our sources, accordingly.",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Mumbai",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5983333994",
-   "title": "Chat Customer Service Representative - Shirpur Campus",
-   "company": "TTEC",
-   "location_raw": "Ahmedabad, Gujarat, India",
-   "url": "https://www.adzuna.in/details/5983333994?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-30",
-   "description": "Be the spark that brightens days and ignite your career with TTEC’s award-winning employment experience. As a Chat Customer Service Representative working on site in Ahmedabad, Gujarat (Opp. L.J. Group of Institutes, Off S.G. Highway, Makarba), you’ll be a part of bringing humanity to business. experienceTTEC Apply in-person for immediate interview - Monday to Friday - 10:30 AM to 4:00 PM Interested in Relocating? Virtual interviews accepted as well What You’ll Be Doing Do you have a passion fo…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Ahmedabad",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5983333763",
-   "title": "Project Trainee",
-   "company": "Duruper",
-   "location_raw": "Chennai, Tamil Nadu, India",
-   "url": "https://www.adzuna.in/details/5983333763?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-30",
-   "description": "Job Summary We are looking for enthusiastic Project Trainees with a basic understanding of industrial automation and digital technologies. Selected candidates will initially join as interns and gain practical exposure to PLC, SCADA, IIoT, instrumentation, and industrial process monitoring through project execution and customer-site activities. Duruper is recruiting on behalf of a client for this position. Roles & Responsibilities Assist in the implementation and execution of industrial automati…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Chennai",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5983333802",
-   "title": "Business Development Intern",
-   "company": "GLOPBE",
-   "location_raw": "Ahmedabad, Gujarat, India",
-   "url": "https://www.adzuna.in/details/5983333802?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-30",
-   "description": "Key Responsibilities Lead Research & Prospecting Research and identify potential B2B clients. Find relevant companies and key decision-makers. Conduct lead research using Google, LinkedIn, and other online platforms. Identify potential prospects based on target market requirements. Research companies and understand their business and potential requirements. Sales Pipeline Management Maintain and nurture a healthy pipeline through regular follow-ups. Schedule meetings with prospective clients. U…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Ahmedabad",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5982989587",
-   "title": "Fitters - (Freshers / Experienced)",
-   "company": "Ayush",
-   "location_raw": "Coimbatore, Tamil Nadu, India",
-   "url": "https://www.adzuna.in/details/5982989587?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-30",
-   "description": "Fitters Freshers / Exp Job Location: Coimbatore - Peelamedu / Chinniampalayam / Neelambur / Arasur / Thennampalayam Contact : 88702 66194 Qualification: 10th / 12th / any ITI / Diploma Experience : 0 - 3 Yrs Salary: Rs.15000/- to Rs. 25000/- (OT Extra) Timing : 8.30AM 5.30 PM (only Day Shifts No Night shifts) ESI, PF, Bonus Available! Room Free! Food facility available! Sunday Holiday Contact : 88702 66194",
-   "role": null,
-   "city": null,
-   "experience_hint": "0 - 3 Yrs",
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Coimbatore",
    "logo": null
   },
   {
@@ -3842,21 +4148,21 @@
    "logo": null
   },
   {
-   "id": "adzuna:5983169249",
-   "title": "Associate cloud Security Engineer",
-   "company": "NTT America, Inc.",
-   "location_raw": "Hyderabad, Telangana, India",
-   "url": "https://www.adzuna.in/details/5983169249?utm_medium=api&utm_source=167425b9",
+   "id": "adzuna:5983333763",
+   "title": "Project Trainee",
+   "company": "Duruper",
+   "location_raw": "Chennai, Tamil Nadu, India",
+   "url": "https://www.adzuna.in/details/5983333763?utm_medium=api&utm_source=167425b9",
    "source": "adzuna",
    "posted_at": "2026-11-30",
-   "description": "Make an impact with NTT DATA Join a company that is pushing the boundaries of what is possible. We are renowned for our technical excellence and leading innovations, and for making a difference to our clients and society. Our workplace embraces diversity and inclusion - it's a place where you can grow, belong and thrive. Your day at NTT DATA The Associate Security Platform Engineer is an entry level subject matter expert, responsible for learning how to facilitate problem resolution and mentori…",
+   "description": "Job Summary We are looking for enthusiastic Project Trainees with a basic understanding of industrial automation and digital technologies. Selected candidates will initially join as interns and gain practical exposure to PLC, SCADA, IIoT, instrumentation, and industrial process monitoring through project execution and customer-site activities. Duruper is recruiting on behalf of a client for this position. Roles & Responsibilities Assist in the implementation and execution of industrial automati…",
    "role": null,
    "city": null,
    "experience_hint": null,
    "sources": [
     "adzuna"
    ],
-   "city_from_location": "Hyderabad",
+   "city_from_location": "Chennai",
    "logo": null
   },
   {
@@ -3875,150 +4181,6 @@
     "adzuna"
    ],
    "city_from_location": "Delhi NCR",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5982738472",
-   "title": "Physician Assistant",
-   "company": "Apollo Group",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5982738472?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-29",
-   "description": "JOB DESCRIPTION Designation: Physician Assistant Department: Medical Reporting to: Dy. Medical Superintendent Qualification: PGD Physician Assistant / Pharm D Years of Experience: Fresher – 5yrs Job Responsibilities: Will assist the Physician and / or surgeons in the non medical administrative work like: Adhere to the code of conduct / code of ethics applicable to all Hospital employees. Management of appointments. Manage referrals. Secretarial help for Physicians and Surgeons. Following up the…",
-   "role": null,
-   "city": null,
-   "experience_hint": "5yrs",
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5982737658",
-   "title": "Intern",
-   "company": "Wasatch Property Management",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5982737658?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-29",
-   "description": "If you are a current employee who is interested in applying to this position, please navigate to the internal Careers site to apply. Disclaimer: MarketStar is committed to ensuring integrity and transparency in our recruitment practices. We DO NOT charge any fees at any stage of the recruitment process. In case you receive any unsolicited requests for payments, please report to > immediately. Role: Intern Experience: Fresher. Location- Hyderabad. About MarketStar: In everything we do, we believ…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5982736687",
-   "title": "IT Recruiter – AI-Powered Hiring with JustInterview.ai",
-   "company": "Techdome × JIA",
-   "location_raw": "Hyderabad, Telangana, India",
-   "url": "https://www.adzuna.in/details/5982736687?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-29",
-   "description": "Location: Indore / Hyderabad Experience: 0–1.5 years (internship experience counts) Employment Type: Full-time Joining: Immediate joiners preferred Tools: JustInterview.ai (JIA), Keka, LinkedIn, Naukri, Boolean search Most recruiters read about AI hiring. You'll do it every day. Join Techdome as an IT Recruiter and run end-to-end technical hiring – for Techdome and for our clients – on JustInterview.ai , the AI hiring platform used by 2,000 companies. About Techdome & JustInterview.ai (JIA) Tec…",
-   "role": null,
-   "city": null,
-   "experience_hint": "5 years",
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Hyderabad",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5982736021",
-   "title": "Executive Accounts",
-   "company": "MM Staffing & Career Consultants",
-   "location_raw": "Ahmedabad, Gujarat, India",
-   "url": "https://www.adzuna.in/details/5982736021?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-29",
-   "description": "Job Description: Firm name – GJM & Co. (Chartered Accountants) Division – US Accounting V2 (Executive Accounts) Mid Level AP Executive (Vacancies – 2 PAX – Experience – Up to 2 Years) OR V3 (Officer Accounts) – Junior/Fresher Level (Vacancies – 2 PAX – Experience - Fresher) Job Description: Accounts Payable, Vendor Management, Vendor Set-ups, AP Bills processing, Vendor Reconciliations, Vendor Payments, Liaison over emails or calls to resolve Vendor queries. Qualifications: B.Com or M.Com Skill…",
-   "role": null,
-   "city": null,
-   "experience_hint": "2 Years",
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Ahmedabad",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5982732483",
-   "title": "IT Administrator Intern",
-   "company": "Chapter247 Infotech",
-   "location_raw": "Indore, Madhya Pradesh, India",
-   "url": "https://www.adzuna.in/details/5982732483?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-29",
-   "description": "We are looking for an enthusiastic IT Administrator Intern who has a basic understanding of computer hardware, networking, operating systems, and IT support. The candidate will assist with day-to-day IT operations, troubleshooting, and system maintenance. Required Skills: Basic knowledge of computer hardware and software troubleshooting. Understanding of Windows and Linux operating systems. Knowledge of networking fundamentals (LAN, Wi-Fi, IP Address, TCP/IP). Basic experience with software ins…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Indore",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5982730068",
-   "title": "Field Sales Associate",
-   "company": "Mantras2Success",
-   "location_raw": "Ahmedabad, Gujarat, India",
-   "url": "https://www.adzuna.in/details/5982730068?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-29",
-   "description": "Job Description: Job Description: Managing Sales of Water Products like Softners, Purifiers of a Global Brand Making Product presentations to Architects, Societies, Consultants Should be a go-getter for Sales Targets Mapping new projects and funnel creation Friendly personality and prior experience related to water products Min Sales experience to be 3 years (freshers pl dont apply) Min education graduates in any stream Should be friendly, good pleasing personality Willing to solve problems que…",
-   "role": null,
-   "city": null,
-   "experience_hint": "3 years",
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Ahmedabad",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5982721939",
-   "title": "ITI Fresher / Male - HPS/2023/603",
-   "company": "Harsh Placement Services",
-   "location_raw": "Dadra and Nagar Haveli, India",
-   "url": "https://www.adzuna.in/details/5982721939?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-29",
-   "description": "Job Description: JOB DESCRIPTION 23.08.23 HPS/2023/603 ITI Fresher Male 4 0 to 0.6 ITI Fitter works on a construction site to install industrial pipework in factories and large buildings . Their duties include installing and repairing pipes using welding methods, completing jobs on time and ensuring safety on a job site. Using and maintaining specialised machines and tools Assembling components so they are ready for installation Reading and interpreting project plans Coordinating with the labou…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Other India",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5982720421",
-   "title": "QC Technician - Day Shift",
-   "company": "SoHo Dragon, India",
-   "location_raw": "Ahmedabad, Gujarat, India",
-   "url": "https://www.adzuna.in/details/5982720421?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-29",
-   "description": "SoHo Dragon, India is a growing company and is always on the lookout for new, energized talent to join our team. We are hiring freshers to experienced candidates for one of our biotech clients in the US. Shift Timings: 7 AM to 5:30 PM Experience: 0 to 4 years Location: Ahmedabad Responsibilities: • Perform accessioning verification by reviewing all Test Requisition Forms and specimen data to ensure information has been entered correctly. • Issue discrepancy reports to the lab for corrective act…",
-   "role": null,
-   "city": null,
-   "experience_hint": "0 to 4 years",
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Ahmedabad",
    "logo": null
   },
   {
@@ -4724,42 +4886,6 @@
    "logo": null
   },
   {
-   "id": "adzuna:5981466225",
-   "title": "Associate Security Platform Engineer",
-   "company": "NTT America, Inc.",
-   "location_raw": "Hyderabad, Telangana, India",
-   "url": "https://www.adzuna.in/details/5981466225?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-28",
-   "description": "Make an impact with NTT DATA Join a company that is pushing the boundaries of what is possible. We are renowned for our technical excellence and leading innovations, and for making a difference to our clients and society. Our workplace embraces diversity and inclusion - it's a place where you can grow, belong and thrive. Your day at NTT DATA The Associate Security Platform Engineer is an entry level subject matter expert, responsible for learning how to facilitate problem resolution and mentori…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Hyderabad",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5981466220",
-   "title": "Associate Security Platform Engineer",
-   "company": "NTT America, Inc.",
-   "location_raw": "Bangalore, Karnataka, India",
-   "url": "https://www.adzuna.in/details/5981466220?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-28",
-   "description": "Make an impact with NTT DATA Join a company that is pushing the boundaries of what is possible. We are renowned for our technical excellence and leading innovations, and for making a difference to our clients and society. Our workplace embraces diversity and inclusion - it's a place where you can grow, belong and thrive. Your day at NTT DATA The Associate Security Platform Engineer is an entry level subject matter expert, responsible for learning how to facilitate problem resolution and mentori…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Bengaluru",
-   "logo": null
-  },
-  {
    "id": "adzuna:5981464158",
    "title": "Officer",
    "company": "Citigroup",
@@ -5045,24 +5171,6 @@
     "adzuna"
    ],
    "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5980299367",
-   "title": "HR Intern",
-   "company": "Wirality",
-   "location_raw": "Bangalore, Karnataka, India",
-   "url": "https://www.adzuna.in/details/5980299367?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-27",
-   "description": "(Immediate joiners will be prioritised for this hiring) About Wirality Hi! We are Wirality. We are an independent, growth-driven creative and media agency built for the internet age. Brands and consumers today are connected by culture, content, and conversations and we operate right at the centre of that bridge. Our philosophy is ART x MATH: creative intuition powered by media intelligence and performance thinking. This means fast decisions, sharper strategy, constant iteration, and measurable …",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Bengaluru",
    "logo": null
   },
   {
@@ -5912,24 +6020,6 @@
    "logo": null
   },
   {
-   "id": "adzuna:5978681965",
-   "title": "Business Development Trainee- Freshers",
-   "company": "2coms",
-   "location_raw": "Bazargate, Mumbai, India",
-   "url": "https://www.adzuna.in/details/5978681965?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-25",
-   "description": "Hiring: Field Sales Apprentice / Business Development Trainee Industry: Banking / NBFC / Financial Services Job Locations: Vapi, Bharuch, Bhubaneswar, Gandhidham, Jamnagar, Mumbai This is a field sales role. Job Overview: As an Apprentice Trainee, you will support business development and loan sourcing activities by identifying potential customers, developing channel partner networks, and assisting in the loan application process. You will gain practical exposure to customer acquisition, partne…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Mumbai",
-   "logo": null
-  },
-  {
    "id": "adzuna:5978681970",
    "title": "Hiring Field Sales - Freshers",
    "company": "2coms",
@@ -5945,6 +6035,24 @@
     "adzuna"
    ],
    "city_from_location": "Bengaluru",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5978681965",
+   "title": "Business Development Trainee- Freshers",
+   "company": "2coms",
+   "location_raw": "Bazargate, Mumbai, India",
+   "url": "https://www.adzuna.in/details/5978681965?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-11-25",
+   "description": "Hiring: Field Sales Apprentice / Business Development Trainee Industry: Banking / NBFC / Financial Services Job Locations: Vapi, Bharuch, Bhubaneswar, Gandhidham, Jamnagar, Mumbai This is a field sales role. Job Overview: As an Apprentice Trainee, you will support business development and loan sourcing activities by identifying potential customers, developing channel partner networks, and assisting in the loan application process. You will gain practical exposure to customer acquisition, partne…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Mumbai",
    "logo": null
   },
   {
@@ -6218,24 +6326,6 @@
    "logo": null
   },
   {
-   "id": "adzuna:5978014832",
-   "title": "Assistant Consultant - Project Procurement (Bilingual - French)",
-   "company": "WSP USA",
-   "location_raw": "Noida, Ghaziabad, India",
-   "url": "https://www.adzuna.in/details/5978014832?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-25",
-   "description": "WSP is looking for an Assistant Project Procurement Specialist to join our Procurement & Contract Management team. This entry level role is ideal for a candidate interested in developing a career in project procurement within a dynamic, multidisciplinary professional services environment. The Procurement Coordinator provides administrative and coordination support to project procurement teams, contributing to the smooth execution of procurement activities while gaining exposure to sourcing, pur…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Delhi NCR",
-   "logo": null
-  },
-  {
    "id": "adzuna:5978649472",
    "title": "ERP Executive",
    "company": "Quality HR India",
@@ -6488,24 +6578,6 @@
    "logo": "assets/logos/bruker.com.png"
   },
   {
-   "id": "adzuna:5976703933",
-   "title": "CS/CA – Industrial Trainee",
-   "company": "Majestic Basmati Rice Pvt.Ltd",
-   "location_raw": "Bhopal, Madhya Pradesh, India",
-   "url": "https://www.adzuna.in/details/5976703933?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-24",
-   "description": "Hiring: CA / CS Industrial Trainees Company: Majestic Basmati Rice Pvt. Ltd. Location: Bhopal, Madhya Pradesh Open Positions: 2 Employment Type: Full-time | On-site Training Duration: As per applicable ICAI / ICSI guidelines Stipend: As per company policy and applicable institute guidelines About the Opportunity Majestic Basmati Rice Pvt. Ltd. is inviting applications from eligible CA and CS students interested in pursuing Industrial Training and gaining practical corporate exposure in a manufa…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Other India",
-   "logo": null
-  },
-  {
    "id": "adzuna:5976703896",
    "title": "Human Resource Trainee",
    "company": "HaystackAnalytics Pvt Ltd",
@@ -6521,6 +6593,24 @@
     "adzuna"
    ],
    "city_from_location": "Mumbai",
+   "logo": null
+  },
+  {
+   "id": "adzuna:5976703933",
+   "title": "Company Secretary (ICSI) – Industrial Trainee",
+   "company": "Majestic Basmati Rice Pvt.Ltd",
+   "location_raw": "Bhopal, Madhya Pradesh, India",
+   "url": "https://www.adzuna.in/details/5976703933?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-11-24",
+   "description": "Hiring:CS Industrial Trainees Company: Majestic Basmati Rice Pvt. Ltd. Location: Bhopal, Madhya Pradesh Open Positions: 2 Employment Type: Full-time | On-site Training Duration: As per applicable ICSI guidelines Stipend: As per company policy and applicable institute guidelines About the Opportunity Majestic Basmati Rice Pvt. Ltd. is inviting applications from eligible CS students interested in pursuing Industrial Training and gaining practical corporate exposure in a manufacturing organisation…",
+   "role": null,
+   "city": null,
+   "experience_hint": null,
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Other India",
    "logo": null
   },
   {
@@ -6668,24 +6758,6 @@
    "logo": null
   },
   {
-   "id": "adzuna:5975269497",
-   "title": "Search Intelligence Associate Trainee",
-   "company": "BigOhTech",
-   "location_raw": "Noida, Ghaziabad, India",
-   "url": "https://www.adzuna.in/details/5975269497?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-22",
-   "description": "Company: BigOhTech Department: Growth / Marketing Role: Search Intelligence Associate Trainee Location: Noida About BigOhTech BigOhTech is an AI-led technology company focused on digital transformation and enterprise software solutions. We believe in combining technology, innovation, and data-driven strategies to create meaningful business impact. We are looking for curious, analytical, and enthusiastic individuals who want to build a career in modern SEO, AI Search Optimization (AIO), Generati…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Delhi NCR",
-   "logo": null
-  },
-  {
    "id": "adzuna:5975269483",
    "title": "Trainee -Maintenance",
    "company": "SDP HR Solution",
@@ -6697,78 +6769,6 @@
    "role": null,
    "city": null,
    "experience_hint": "0–1 Year",
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Other India",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5975266634",
-   "title": "Trainee - Associate",
-   "company": "Varun Beverages",
-   "location_raw": "India",
-   "url": "https://www.adzuna.in/details/5975266634?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-22",
-   "description": "Description The Associate will work in the Production department of Varun Beverages Ltd., operating and monitoring palletizer machines to ensure smooth and timely palletizing of finished beverage goods. The role demands adherence to safety, quality, and 5S standards while supporting daily production goals and maintaining a clean work environment. Responsibilities Operate palletizer machines efficiently and monitor performance. Ensure proper stacking and secure palletizing of finished goods. Ach…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": null,
-   "logo": null
-  },
-  {
-   "id": "adzuna:5975007118",
-   "title": "Junior Technical Applications Engineer",
-   "company": "Innovative Engineering Products Private Limited",
-   "location_raw": "Vadodara, Gujarat, India",
-   "url": "https://www.adzuna.in/details/5975007118?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-22",
-   "description": "Job Type: Full Time Job Location: Remote Jamnagar / Rajkot / Ahmedabad / Vadodara Morbi Vapi Mumbai Indore Preferred Experience: 1-2 Years About The Role Innovative Engineering Products Pvt. Ltd. is looking for enthusiastic, curious, and technically inclined Graduate Engineer Trainees (GETs) / Junior Technical Applications Engineers who aspire to build a career in industrial engineering, application development, and technical sales. This role offers an opportunity to work across Innovative’s di…",
-   "role": null,
-   "city": null,
-   "experience_hint": "1-2 Years",
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Other India",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5974799193",
-   "title": "Sourcing Analyst - Trainee Engineer",
-   "company": "GE HealthCare",
-   "location_raw": "Bangalore, Karnataka, India",
-   "url": "https://www.adzuna.in/details/5974799193?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-22",
-   "description": "Job Description Summary Sourcing Analyst (Trainee Engineer) for E&M Components Sourcing Team. Supports Sourcing activities for Category Team. Coordinates with vendors, manages report and dashboards. Collaborate with cross functional teams and global team. GE HealthCare is a leading global medical technology and digital solutions innovator. Our purpose is to create a world where healthcare has no limits. Unlock your ambition, turn ideas into world-changing realities, and join an organization whe…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Bengaluru",
-   "logo": "assets/logos/gehealthcare.com.png"
-  },
-  {
-   "id": "adzuna:5974643397",
-   "title": "Legal Intern",
-   "company": "Genrobotic Innovations Private Limited",
-   "location_raw": "Thiruvananthapuram, Kerala, India",
-   "url": "https://www.adzuna.in/details/5974643397?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-22",
-   "description": "We are looking for a Legal Intern to support secretarial and regulatory compliance, MCA portal filings, drafting and reviewing agreements, preparing board resolutions, notices, agendas and circular resolutions, and assisting with corporate governance matters. Duration : 3 Months Responsibilities Prepare and file statutory forms, returns, and other documents with regulatory authorities as required. Draft, review, and maintain agreements, contracts, and legal documentation. Draft Board Resolution…",
-   "role": null,
-   "city": null,
-   "experience_hint": null,
    "sources": [
     "adzuna"
    ],
@@ -6809,24 +6809,6 @@
     "adzuna"
    ],
    "city_from_location": "Ahmedabad",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5974351598",
-   "title": "Trainee Executive – Freshers – Customer Support Intern – Voice Process",
-   "company": "Harmony United Psychiatric Care",
-   "location_raw": "Hyderabad, Telangana, India",
-   "url": "https://www.adzuna.in/details/5974351598?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-21",
-   "description": "Job Title: Internship Program US Healthcare Customer Support Intern – Voice Process Location: Hyderabad, Telangana Company: Harmony United Medsolutions Pvt. Ltd. (HUMS) About Us Harmony United Medsolutions Pvt. Ltd. (HUMS) is a dynamic organization dedicated to supporting healthcare operations through professional administrative and healthcare support services. With over 10 years of expertise, HUMS provides comprehensive medical billing, accounts receivable management, and healthcare support se…",
-   "role": null,
-   "city": null,
-   "experience_hint": "10 years",
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Hyderabad",
    "logo": null
   },
   {
@@ -6989,24 +6971,6 @@
     "adzuna"
    ],
    "city_from_location": "Kochi",
-   "logo": null
-  },
-  {
-   "id": "adzuna:5973499273",
-   "title": "Production Assistant",
-   "company": "HaystackAnalytics Pvt Ltd",
-   "location_raw": "Navi Mumbai, Maharashtra, India",
-   "url": "https://www.adzuna.in/details/5973499273?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-21",
-   "description": "Position: Manufacturing Assistant Total Experience: 0-1 Years Location: Navi Mumbai Based out of IIT Bombay, Haystack Analytics is a HealthTech company creating clinical genomics products that enable diagnostic labs and hospitals to offer accurate and personalized diagnostics. Supported by India's most respected science agencies (DST, BIRAC, DBT), we have launched a portfolio of products to offer genomics in infectious diseases. Our genomics-based diagnostic solution for Tuberculosis was recogn…",
-   "role": null,
-   "city": null,
-   "experience_hint": "0-1 Years",
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Mumbai",
    "logo": null
   },
   {
@@ -7766,6 +7730,24 @@
    "logo": null
   },
   {
+   "id": "adzuna:5963997936",
+   "title": "Content Writer",
+   "company": "Leapswitch Networks Pvt Ltd",
+   "location_raw": "Mumbai, Maharashtra, India",
+   "url": "https://www.adzuna.in/details/5963997936?utm_medium=api&utm_source=167425b9",
+   "source": "adzuna",
+   "posted_at": "2026-11-13",
+   "description": "Company: Leapswitch Networks Location: Mumbai(Onsite, Mumbai preferred) Type: Full-time Experience: 0–1 years About Leapswitch Leapswitch has been building and running infrastructure since 2006. 20 years in the market, 120 engineers, 2,000 customers across 15 countries. We're bootstrapped, profitable, and still run by the people who started it. About the role You'll own long-form and web content: blogs, website pages, case studies, and white papers. This is the backbone of our content output, w…",
+   "role": null,
+   "city": null,
+   "experience_hint": "0–1 years",
+   "sources": [
+    "adzuna"
+   ],
+   "city_from_location": "Mumbai",
+   "logo": null
+  },
+  {
    "id": "adzuna:5963470648",
    "title": "QA Engineer-Fresher",
    "company": "Identixweb Limited",
@@ -8160,24 +8142,6 @@
    ],
    "city_from_location": "Bengaluru",
    "logo": "assets/logos/cloudthat.com.png"
-  },
-  {
-   "id": "adzuna:5963066166",
-   "title": "Tax Consultant I-GES - Swizz Payroll-Hyderabad",
-   "company": "Deloitte",
-   "location_raw": "Hyderabad, Telangana, India",
-   "url": "https://www.adzuna.in/details/5963066166?utm_medium=api&utm_source=167425b9",
-   "source": "adzuna",
-   "posted_at": "2026-11-12",
-   "description": "Summary Position Summary Tax Consultant I – Global Employer Services Payroll (Switzerland) Location: Hyderabad Employment Type: Full Time Work Model: Hybrid Experience: Freshers or 0–1 year of experience in any domain Language: French – B2 or C1 certified (mandatory) About The Role Deloitte’s Global Employer Services Payroll team supports clients with accurate, timely, and technology-enabled payroll services across multiple countries. We are building a new Swiss Payroll team and are looking for…",
-   "role": null,
-   "city": null,
-   "experience_hint": "0–1 year",
-   "sources": [
-    "adzuna"
-   ],
-   "city_from_location": "Hyderabad",
-   "logo": "assets/logos/deloitte.com.png"
   },
   {
    "id": "greenhouse:rubrik:8345283",
