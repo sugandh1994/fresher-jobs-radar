@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-03T12:10:22+00:00",
+  "started_at": "2026-12-04T01:21:23+00:00",
   "sources": {
     "adzuna": {
-      "fetched": 1254,
+      "fetched": 1275,
       "error": null,
-      "after_filter": 488,
-      "after_dedupe": 441
+      "after_filter": 483,
+      "after_dedupe": 435
     },
     "greenhouse": {
-      "fetched": 3545,
+      "fetched": 3538,
       "error": null,
       "boards": {
         "groww": {
@@ -17,12 +17,12 @@
           "after_filter": 1
         },
         "druva": {
-          "fetched": 16,
+          "fetched": 15,
           "error": null,
           "after_filter": 0
         },
         "inmobi": {
-          "fetched": 66,
+          "fetched": 64,
           "error": null,
           "after_filter": 0
         },
@@ -32,22 +32,22 @@
           "after_filter": 3
         },
         "databricks": {
-          "fetched": 872,
+          "fetched": 857,
           "error": null,
           "after_filter": 0
         },
         "stripe": {
-          "fetched": 759,
+          "fetched": 760,
           "error": null,
           "after_filter": 1
         },
         "mongodb": {
           "fetched": 431,
           "error": null,
-          "after_filter": 1
+          "after_filter": 0
         },
         "okta": {
-          "fetched": 364,
+          "fetched": 367,
           "error": null,
           "after_filter": 0
         },
@@ -57,12 +57,12 @@
           "after_filter": 0
         },
         "elastic": {
-          "fetched": 364,
+          "fetched": 367,
           "error": null,
           "after_filter": 0
         },
         "airbnb": {
-          "fetched": 188,
+          "fetched": 190,
           "error": null,
           "after_filter": 0
         },
@@ -72,7 +72,7 @@
           "after_filter": 2
         },
         "highradius": {
-          "fetched": 64,
+          "fetched": 66,
           "error": null,
           "after_filter": 0
         },
@@ -82,15 +82,15 @@
           "after_filter": 0
         }
       },
-      "after_filter": 8,
-      "after_dedupe": 8
+      "after_filter": 7,
+      "after_dedupe": 7
     },
     "lever": {
-      "fetched": 326,
+      "fetched": 325,
       "error": null,
       "boards": {
         "meesho": {
-          "fetched": 63,
+          "fetched": 62,
           "error": null,
           "after_filter": 1
         },
@@ -125,18 +125,18 @@
     }
   },
   "steps": {
-    "fetched": 5125,
-    "normalized": 5125,
-    "after_filter": 513,
-    "after_dedupe": 463,
+    "fetched": 5138,
+    "normalized": 5138,
+    "after_filter": 507,
+    "after_dedupe": 455,
     "tagged": 0,
-    "after_scope": 463,
-    "final": 463
+    "after_scope": 455,
+    "final": 455
   },
   "dedupe": {
     "removed_by_rule": {
       "url": 0,
-      "fingerprint": 48,
+      "fingerprint": 50,
       "fuzzy": 2
     },
     "examples": [
@@ -156,6 +156,24 @@
           "company": "Boolean Staffing Recruitment Solutions Pvt Ltd",
           "location": "India",
           "url": "https://www.adzuna.in/details/5987433564?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:5987936259",
+          "title": "Asset & Wealth Management - Ayco WSS - Analyst : CA Fresher - Bengaluru",
+          "company": "Goldman Sachs",
+          "location": "Bangalore, Karnataka, India",
+          "url": "https://www.adzuna.in/details/5987936259?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:5986477923",
+          "title": "Asset & Wealth Management - Ayco WSS - Analyst : CA Fresher - Bengaluru",
+          "company": "Goldman Sachs",
+          "location": "Bangalore, Karnataka, India",
+          "url": "https://www.adzuna.in/details/5986477923?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -198,36 +216,18 @@
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:5984298407",
-          "title": "Panel Helpdesk Trainee (Voice)",
-          "company": "Sago",
+          "id": "adzuna:5988284013",
+          "title": "Apprentice",
+          "company": "American Express",
           "location": "India",
-          "url": "https://www.adzuna.in/details/5984298407?utm_medium=api&utm_source=167425b9"
+          "url": "https://www.adzuna.in/details/5988284013?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:5984298408",
-          "title": "Panel Helpdesk Trainee - Voice",
-          "company": "Sago",
+          "id": "adzuna:5988269877",
+          "title": "Apprentice",
+          "company": "American Express",
           "location": "India",
-          "url": "https://www.adzuna.in/details/5984298408?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:5984617505",
-          "title": "AR Caller - International Voice (Fresher only)",
-          "company": "Harmony United Psychiatric Care",
-          "location": "Hyderabad, Telangana, India",
-          "url": "https://www.adzuna.in/details/5984617505?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5983678450",
-          "title": "AR Caller - International Voice (Fresher only)",
-          "company": "Harmony United Psychiatric Care",
-          "location": "Golconda, Hyderabad, India",
-          "url": "https://www.adzuna.in/details/5983678450?utm_medium=api&utm_source=167425b9"
+          "url": "https://www.adzuna.in/details/5988269877?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -272,8 +272,8 @@
     "from_cache": 0,
     "newly_tagged": 0,
     "fallback": 0,
-    "untagged": 463,
-    "error": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChemeGK6xchr4QCe6AEzN'}",
+    "untagged": 455,
+    "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChfoyYzE3YaDaQUgir2PZ, path: /v1/messages, type: invalid_request_error)",
     "usage": {
       "requests": 0,
       "input_tokens": 0,
@@ -286,11 +286,11 @@
     "role_not_other": 0,
     "city_not_other": 0,
     "total_tagged": 0,
-    "total": 463
+    "total": 455
   },
   "out_of_scope": {
     "hidden": 0,
     "examples": []
   },
-  "finished_at": "2026-12-03T12:11:45+00:00"
+  "finished_at": "2026-12-04T01:22:56+00:00"
 }
