@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-05T08:15:45+00:00",
+  "started_at": "2026-12-07T08:46:36+00:00",
   "sources": {
     "adzuna": {
-      "fetched": 1260,
+      "fetched": 1279,
       "error": null,
-      "after_filter": 482,
-      "after_dedupe": 429
+      "after_filter": 469,
+      "after_dedupe": 406
     },
     "greenhouse": {
-      "fetched": 3505,
+      "fetched": 3507,
       "error": null,
       "boards": {
         "groww": {
@@ -27,19 +27,19 @@
           "after_filter": 0
         },
         "rubrik": {
-          "fetched": 230,
+          "fetched": 231,
           "error": null,
           "after_filter": 2
         },
         "databricks": {
-          "fetched": 847,
+          "fetched": 844,
           "error": null,
           "after_filter": 0
         },
         "stripe": {
-          "fetched": 750,
+          "fetched": 753,
           "error": null,
-          "after_filter": 1
+          "after_filter": 2
         },
         "mongodb": {
           "fetched": 432,
@@ -47,7 +47,7 @@
           "after_filter": 0
         },
         "okta": {
-          "fetched": 360,
+          "fetched": 358,
           "error": null,
           "after_filter": 0
         },
@@ -57,7 +57,7 @@
           "after_filter": 0
         },
         "elastic": {
-          "fetched": 364,
+          "fetched": 367,
           "error": null,
           "after_filter": 0
         },
@@ -82,11 +82,11 @@
           "after_filter": 0
         }
       },
-      "after_filter": 6,
-      "after_dedupe": 6
+      "after_filter": 7,
+      "after_dedupe": 7
     },
     "lever": {
-      "fetched": 319,
+      "fetched": 320,
       "error": null,
       "boards": {
         "meesho": {
@@ -115,7 +115,7 @@
           "after_filter": 2
         },
         "paytm": {
-          "fetched": 184,
+          "fetched": 185,
           "error": null,
           "after_filter": 13
         }
@@ -125,21 +125,57 @@
     }
   },
   "steps": {
-    "fetched": 5084,
-    "normalized": 5084,
-    "after_filter": 505,
-    "after_dedupe": 449,
+    "fetched": 5106,
+    "normalized": 5106,
+    "after_filter": 493,
+    "after_dedupe": 427,
     "tagged": 0,
-    "after_scope": 449,
-    "final": 449
+    "after_scope": 427,
+    "final": 427
   },
   "dedupe": {
     "removed_by_rule": {
       "url": 0,
-      "fingerprint": 53,
-      "fuzzy": 3
+      "fingerprint": 64,
+      "fuzzy": 2
     },
     "examples": [
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:5991126381",
+          "title": "Electrical & Mechanical Maintenance positions in Naihati.",
+          "company": "Job Resource Point",
+          "location": "Asansol, Bardhaman, India",
+          "url": "https://www.adzuna.in/details/5991126381?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:5991126382",
+          "title": "Electrical & Mechanical Maintenance positions in Naihati",
+          "company": "Job Resource Point",
+          "location": "Asansol, Bardhaman, India",
+          "url": "https://www.adzuna.in/details/5991126382?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:5991126392",
+          "title": "Security Guard Job In Mejia.",
+          "company": "Job Resource Point",
+          "location": "Asansol, Bardhaman, India",
+          "url": "https://www.adzuna.in/details/5991126392?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:5991126402",
+          "title": "Security Guard Job in Mejia",
+          "company": "Job Resource Point",
+          "location": "Asansol, Bardhaman, India",
+          "url": "https://www.adzuna.in/details/5991126402?utm_medium=api&utm_source=167425b9"
+        }
+      },
       {
         "rule": "fingerprint",
         "score": null,
@@ -162,6 +198,24 @@
         "rule": "fingerprint",
         "score": null,
         "kept": {
+          "id": "adzuna:5991932835",
+          "title": "International Voice Process",
+          "company": "Hucon Solutions India Private Limited",
+          "location": "Hyderabad, Telangana, India",
+          "url": "https://www.adzuna.in/details/5991932835?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:5990454831",
+          "title": "International Voice Process",
+          "company": "Hucon Solutions India Private Limited",
+          "location": "Hyderabad, Telangana, India",
+          "url": "https://www.adzuna.in/details/5990454831?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
           "id": "adzuna:5990728959",
           "title": "Apprentice",
           "company": "American Express",
@@ -174,78 +228,6 @@
           "company": "American Express",
           "location": "India",
           "url": "https://www.adzuna.in/details/5989806879?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:5990728959",
-          "title": "Apprentice",
-          "company": "American Express",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/5990728959?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5989785867",
-          "title": "Apprentice",
-          "company": "American Express",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/5989785867?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:5990454831",
-          "title": "International Voice Process",
-          "company": "Hucon Solutions India Private Limited",
-          "location": "Hyderabad, Telangana, India",
-          "url": "https://www.adzuna.in/details/5990454831?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5989023628",
-          "title": "International Voice Process",
-          "company": "Hucon Solutions India Private Limited",
-          "location": "Hyderabad, Telangana, India",
-          "url": "https://www.adzuna.in/details/5989023628?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:5988184114",
-          "title": "Sales & Business Development Executive - (Fresher/ Experienced )",
-          "company": "BoxUp Luxury gifting Private Limited",
-          "location": "Richmond Town, Bangalore, India",
-          "url": "https://www.adzuna.in/details/5988184114?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5987835673",
-          "title": "Sales & Business Development Executive - (Fresher/ Experienced )",
-          "company": "BoxUp Luxury Gifting",
-          "location": "Bangalore, Karnataka, India",
-          "url": "https://www.adzuna.in/details/5987835673?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fuzzy",
-        "score": 96.96969696969697,
-        "kept": {
-          "id": "adzuna:5990454863",
-          "title": "curstomer support",
-          "company": "Artech Infosystems Private Limited",
-          "location": "Noida, Ghaziabad, India",
-          "url": "https://www.adzuna.in/details/5990454863?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5987239999",
-          "title": "Customer Support",
-          "company": "Artech Infosystems Private Limited",
-          "location": "Noida, Gautam Buddha Nagar, India",
-          "url": "https://www.adzuna.in/details/5987239999?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -290,8 +272,8 @@
     "from_cache": 0,
     "newly_tagged": 0,
     "fallback": 0,
-    "untagged": 449,
-    "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChiFNcLh8dGuwtH5EmKKT, path: /v1/messages, type: invalid_request_error)",
+    "untagged": 427,
+    "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chn5MencFpJpLwHfgLTs2, path: /v1/messages, type: invalid_request_error)",
     "usage": {
       "requests": 0,
       "input_tokens": 0,
@@ -304,11 +286,11 @@
     "role_not_other": 0,
     "city_not_other": 0,
     "total_tagged": 0,
-    "total": 449
+    "total": 427
   },
   "out_of_scope": {
     "hidden": 0,
     "examples": []
   },
-  "finished_at": "2026-12-05T08:17:11+00:00"
+  "finished_at": "2026-12-07T08:48:12+00:00"
 }
