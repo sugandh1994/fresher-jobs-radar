@@ -1,18 +1,18 @@
 {
-  "started_at": "2026-12-07T08:46:36+00:00",
+  "started_at": "2026-12-08T11:08:44+00:00",
   "sources": {
     "adzuna": {
-      "fetched": 1279,
+      "fetched": 1284,
       "error": null,
-      "after_filter": 469,
-      "after_dedupe": 406
+      "after_filter": 498,
+      "after_dedupe": 436
     },
     "greenhouse": {
-      "fetched": 3507,
+      "fetched": 3482,
       "error": null,
       "boards": {
         "groww": {
-          "fetched": 9,
+          "fetched": 10,
           "error": null,
           "after_filter": 1
         },
@@ -22,22 +22,22 @@
           "after_filter": 0
         },
         "inmobi": {
-          "fetched": 64,
+          "fetched": 65,
           "error": null,
           "after_filter": 0
         },
         "rubrik": {
-          "fetched": 231,
+          "fetched": 229,
           "error": null,
           "after_filter": 2
         },
         "databricks": {
-          "fetched": 844,
+          "fetched": 837,
           "error": null,
           "after_filter": 0
         },
         "stripe": {
-          "fetched": 753,
+          "fetched": 738,
           "error": null,
           "after_filter": 2
         },
@@ -47,7 +47,7 @@
           "after_filter": 0
         },
         "okta": {
-          "fetched": 358,
+          "fetched": 349,
           "error": null,
           "after_filter": 0
         },
@@ -62,40 +62,40 @@
           "after_filter": 0
         },
         "airbnb": {
-          "fetched": 191,
+          "fetched": 192,
           "error": null,
           "after_filter": 0
         },
         "hackerrank": {
-          "fetched": 31,
+          "fetched": 30,
           "error": null,
-          "after_filter": 2
+          "after_filter": 1
         },
         "highradius": {
-          "fetched": 66,
+          "fetched": 68,
           "error": null,
           "after_filter": 0
         },
         "sigmoid": {
-          "fetched": 44,
+          "fetched": 48,
           "error": null,
-          "after_filter": 0
+          "after_filter": 1
         }
       },
       "after_filter": 7,
       "after_dedupe": 7
     },
     "lever": {
-      "fetched": 320,
+      "fetched": 322,
       "error": null,
       "boards": {
         "meesho": {
-          "fetched": 60,
+          "fetched": 61,
           "error": null,
           "after_filter": 1
         },
         "cred": {
-          "fetched": 11,
+          "fetched": 10,
           "error": null,
           "after_filter": 0
         },
@@ -105,19 +105,19 @@
           "after_filter": 1
         },
         "mindtickle": {
-          "fetched": 17,
+          "fetched": 16,
           "error": null,
           "after_filter": 0
         },
         "fampay": {
-          "fetched": 10,
+          "fetched": 9,
           "error": null,
-          "after_filter": 2
+          "after_filter": 1
         },
         "paytm": {
-          "fetched": 185,
+          "fetched": 189,
           "error": null,
-          "after_filter": 13
+          "after_filter": 14
         }
       },
       "after_filter": 17,
@@ -125,21 +125,75 @@
     }
   },
   "steps": {
-    "fetched": 5106,
-    "normalized": 5106,
-    "after_filter": 493,
-    "after_dedupe": 427,
+    "fetched": 5088,
+    "normalized": 5088,
+    "after_filter": 522,
+    "after_dedupe": 457,
     "tagged": 0,
-    "after_scope": 427,
-    "final": 427
+    "after_scope": 457,
+    "final": 457
   },
   "dedupe": {
     "removed_by_rule": {
       "url": 0,
-      "fingerprint": 64,
+      "fingerprint": 63,
       "fuzzy": 2
     },
     "examples": [
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:5993598318",
+          "title": "Picker/Packer",
+          "company": "Happiest Resume",
+          "location": "Rajpura, Patiala, India",
+          "url": "https://www.adzuna.in/details/5993598318?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:5993598297",
+          "title": "Picker & Packer",
+          "company": "Happiest Resume",
+          "location": "Rajpura, Patiala, India",
+          "url": "https://www.adzuna.in/details/5993598297?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:5993598318",
+          "title": "Picker/Packer",
+          "company": "Happiest Resume",
+          "location": "Rajpura, Patiala, India",
+          "url": "https://www.adzuna.in/details/5993598318?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:5993598291",
+          "title": "Picker/Packer",
+          "company": "Happiest Resume",
+          "location": "Rajpura, Patiala, India",
+          "url": "https://www.adzuna.in/details/5993598291?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:5993598318",
+          "title": "Picker/Packer",
+          "company": "Happiest Resume",
+          "location": "Rajpura, Patiala, India",
+          "url": "https://www.adzuna.in/details/5993598318?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:5993598296",
+          "title": "Picker Packer",
+          "company": "Happiest Resume",
+          "location": "Rajpura, Patiala, India",
+          "url": "https://www.adzuna.in/details/5993598296?utm_medium=api&utm_source=167425b9"
+        }
+      },
       {
         "rule": "fingerprint",
         "score": null,
@@ -174,60 +228,6 @@
           "company": "Job Resource Point",
           "location": "Asansol, Bardhaman, India",
           "url": "https://www.adzuna.in/details/5991126402?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:5990728959",
-          "title": "Apprentice",
-          "company": "American Express",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/5990728959?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5990728949",
-          "title": "Apprentice",
-          "company": "American Express",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/5990728949?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:5991932835",
-          "title": "International Voice Process",
-          "company": "Hucon Solutions India Private Limited",
-          "location": "Hyderabad, Telangana, India",
-          "url": "https://www.adzuna.in/details/5991932835?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5990454831",
-          "title": "International Voice Process",
-          "company": "Hucon Solutions India Private Limited",
-          "location": "Hyderabad, Telangana, India",
-          "url": "https://www.adzuna.in/details/5990454831?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:5990728959",
-          "title": "Apprentice",
-          "company": "American Express",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/5990728959?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5989806879",
-          "title": "Apprentice",
-          "company": "American Express",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/5989806879?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -272,8 +272,8 @@
     "from_cache": 0,
     "newly_tagged": 0,
     "fallback": 0,
-    "untagged": 427,
-    "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chn5MencFpJpLwHfgLTs2, path: /v1/messages, type: invalid_request_error)",
+    "untagged": 457,
+    "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chp9yp3wnaqYTcuv6NcGc, path: /v1/messages, type: invalid_request_error)",
     "usage": {
       "requests": 0,
       "input_tokens": 0,
@@ -286,11 +286,11 @@
     "role_not_other": 0,
     "city_not_other": 0,
     "total_tagged": 0,
-    "total": 427
+    "total": 457
   },
   "out_of_scope": {
     "hidden": 0,
     "examples": []
   },
-  "finished_at": "2026-12-07T08:48:12+00:00"
+  "finished_at": "2026-12-08T11:10:01+00:00"
 }
