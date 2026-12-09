@@ -1,18 +1,18 @@
 {
-  "started_at": "2026-12-08T11:08:44+00:00",
+  "started_at": "2026-12-09T11:51:23+00:00",
   "sources": {
     "adzuna": {
-      "fetched": 1284,
+      "fetched": 1270,
       "error": null,
-      "after_filter": 498,
-      "after_dedupe": 436
+      "after_filter": 469,
+      "after_dedupe": 433
     },
     "greenhouse": {
-      "fetched": 3482,
+      "fetched": 3454,
       "error": null,
       "boards": {
         "groww": {
-          "fetched": 10,
+          "fetched": 11,
           "error": null,
           "after_filter": 1
         },
@@ -22,47 +22,47 @@
           "after_filter": 0
         },
         "inmobi": {
-          "fetched": 65,
+          "fetched": 68,
           "error": null,
           "after_filter": 0
         },
         "rubrik": {
-          "fetched": 229,
+          "fetched": 234,
           "error": null,
           "after_filter": 2
         },
         "databricks": {
-          "fetched": 837,
+          "fetched": 818,
           "error": null,
           "after_filter": 0
         },
         "stripe": {
-          "fetched": 738,
+          "fetched": 737,
           "error": null,
           "after_filter": 2
         },
         "mongodb": {
-          "fetched": 432,
+          "fetched": 434,
           "error": null,
           "after_filter": 0
         },
         "okta": {
-          "fetched": 349,
+          "fetched": 344,
           "error": null,
           "after_filter": 0
         },
         "twilio": {
-          "fetched": 102,
+          "fetched": 100,
           "error": null,
           "after_filter": 0
         },
         "elastic": {
-          "fetched": 367,
+          "fetched": 362,
           "error": null,
           "after_filter": 0
         },
         "airbnb": {
-          "fetched": 192,
+          "fetched": 186,
           "error": null,
           "after_filter": 0
         },
@@ -72,7 +72,7 @@
           "after_filter": 1
         },
         "highradius": {
-          "fetched": 68,
+          "fetched": 67,
           "error": null,
           "after_filter": 0
         },
@@ -86,60 +86,78 @@
       "after_dedupe": 7
     },
     "lever": {
-      "fetched": 322,
+      "fetched": 325,
       "error": null,
       "boards": {
         "meesho": {
-          "fetched": 61,
+          "fetched": 62,
           "error": null,
           "after_filter": 1
         },
         "cred": {
-          "fetched": 10,
+          "fetched": 11,
           "error": null,
           "after_filter": 0
         },
         "zeta": {
-          "fetched": 37,
+          "fetched": 38,
           "error": null,
           "after_filter": 1
         },
         "mindtickle": {
-          "fetched": 16,
+          "fetched": 17,
           "error": null,
           "after_filter": 0
         },
         "fampay": {
-          "fetched": 9,
+          "fetched": 8,
           "error": null,
           "after_filter": 1
         },
         "paytm": {
           "fetched": 189,
           "error": null,
-          "after_filter": 14
+          "after_filter": 15
         }
       },
-      "after_filter": 17,
-      "after_dedupe": 15
+      "after_filter": 18,
+      "after_dedupe": 16
     }
   },
   "steps": {
-    "fetched": 5088,
-    "normalized": 5088,
-    "after_filter": 522,
-    "after_dedupe": 457,
+    "fetched": 5049,
+    "normalized": 5049,
+    "after_filter": 494,
+    "after_dedupe": 455,
     "tagged": 0,
-    "after_scope": 457,
-    "final": 457
+    "after_scope": 455,
+    "final": 455
   },
   "dedupe": {
     "removed_by_rule": {
       "url": 0,
-      "fingerprint": 63,
+      "fingerprint": 37,
       "fuzzy": 2
     },
     "examples": [
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:5995668897",
+          "title": "2026: Backend Support - JR Executive (0 to 2 Years)",
+          "company": "WM",
+          "location": "Gurgaon, Haryana, India",
+          "url": "https://www.adzuna.in/details/5995668897?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:5994796926",
+          "title": "2026: Backend Support - JR Executive (0 to 2 Years)",
+          "company": "WM",
+          "location": "Gurgaon, Haryana, India",
+          "url": "https://www.adzuna.in/details/5994796926?utm_medium=api&utm_source=167425b9"
+        }
+      },
       {
         "rule": "fingerprint",
         "score": null,
@@ -198,36 +216,18 @@
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:5991126381",
-          "title": "Electrical & Mechanical Maintenance positions in Naihati.",
+          "id": "adzuna:5994593672",
+          "title": "Security Guard Job",
           "company": "Job Resource Point",
-          "location": "Asansol, Bardhaman, India",
-          "url": "https://www.adzuna.in/details/5991126381?utm_medium=api&utm_source=167425b9"
+          "location": "Kulti, Bardhaman, India",
+          "url": "https://www.adzuna.in/details/5994593672?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:5991126382",
-          "title": "Electrical & Mechanical Maintenance positions in Naihati",
+          "id": "adzuna:5992378147",
+          "title": "Security Guard Job",
           "company": "Job Resource Point",
-          "location": "Asansol, Bardhaman, India",
-          "url": "https://www.adzuna.in/details/5991126382?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:5991126392",
-          "title": "Security Guard Job In Mejia.",
-          "company": "Job Resource Point",
-          "location": "Asansol, Bardhaman, India",
-          "url": "https://www.adzuna.in/details/5991126392?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5991126402",
-          "title": "Security Guard Job in Mejia",
-          "company": "Job Resource Point",
-          "location": "Asansol, Bardhaman, India",
-          "url": "https://www.adzuna.in/details/5991126402?utm_medium=api&utm_source=167425b9"
+          "location": "Kulti, Bardhaman, India",
+          "url": "https://www.adzuna.in/details/5992378147?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -272,8 +272,8 @@
     "from_cache": 0,
     "newly_tagged": 0,
     "fallback": 0,
-    "untagged": 457,
-    "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chp9yp3wnaqYTcuv6NcGc, path: /v1/messages, type: invalid_request_error)",
+    "untagged": 455,
+    "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chr74BmgFpXm1trbDyyHc, path: /v1/messages, type: invalid_request_error)",
     "usage": {
       "requests": 0,
       "input_tokens": 0,
@@ -286,11 +286,11 @@
     "role_not_other": 0,
     "city_not_other": 0,
     "total_tagged": 0,
-    "total": 457
+    "total": 455
   },
   "out_of_scope": {
     "hidden": 0,
     "examples": []
   },
-  "finished_at": "2026-12-08T11:10:01+00:00"
+  "finished_at": "2026-12-09T11:52:51+00:00"
 }
