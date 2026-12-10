@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-09T11:51:23+00:00",
+  "started_at": "2026-12-10T14:45:04+00:00",
   "sources": {
     "adzuna": {
-      "fetched": 1270,
+      "fetched": 1237,
       "error": null,
-      "after_filter": 469,
-      "after_dedupe": 433
+      "after_filter": 502,
+      "after_dedupe": 463
     },
     "greenhouse": {
-      "fetched": 3454,
+      "fetched": 3445,
       "error": null,
       "boards": {
         "groww": {
@@ -17,7 +17,7 @@
           "after_filter": 1
         },
         "druva": {
-          "fetched": 15,
+          "fetched": 17,
           "error": null,
           "after_filter": 0
         },
@@ -27,42 +27,42 @@
           "after_filter": 0
         },
         "rubrik": {
-          "fetched": 234,
+          "fetched": 232,
           "error": null,
           "after_filter": 2
         },
         "databricks": {
-          "fetched": 818,
+          "fetched": 819,
           "error": null,
           "after_filter": 0
         },
         "stripe": {
-          "fetched": 737,
+          "fetched": 735,
           "error": null,
-          "after_filter": 2
+          "after_filter": 3
         },
         "mongodb": {
-          "fetched": 434,
+          "fetched": 441,
           "error": null,
           "after_filter": 0
         },
         "okta": {
-          "fetched": 344,
+          "fetched": 348,
           "error": null,
           "after_filter": 0
         },
         "twilio": {
-          "fetched": 100,
+          "fetched": 107,
           "error": null,
-          "after_filter": 0
+          "after_filter": 1
         },
         "elastic": {
-          "fetched": 362,
+          "fetched": 343,
           "error": null,
           "after_filter": 0
         },
         "airbnb": {
-          "fetched": 186,
+          "fetched": 184,
           "error": null,
           "after_filter": 0
         },
@@ -72,21 +72,21 @@
           "after_filter": 1
         },
         "highradius": {
-          "fetched": 67,
+          "fetched": 63,
           "error": null,
           "after_filter": 0
         },
         "sigmoid": {
-          "fetched": 48,
+          "fetched": 47,
           "error": null,
-          "after_filter": 1
+          "after_filter": 0
         }
       },
-      "after_filter": 7,
-      "after_dedupe": 7
+      "after_filter": 8,
+      "after_dedupe": 8
     },
     "lever": {
-      "fetched": 325,
+      "fetched": 321,
       "error": null,
       "boards": {
         "meesho": {
@@ -95,12 +95,12 @@
           "after_filter": 1
         },
         "cred": {
-          "fetched": 11,
+          "fetched": 7,
           "error": null,
           "after_filter": 0
         },
         "zeta": {
-          "fetched": 38,
+          "fetched": 37,
           "error": null,
           "after_filter": 1
         },
@@ -115,7 +115,7 @@
           "after_filter": 1
         },
         "paytm": {
-          "fetched": 189,
+          "fetched": 190,
           "error": null,
           "after_filter": 15
         }
@@ -125,21 +125,57 @@
     }
   },
   "steps": {
-    "fetched": 5049,
-    "normalized": 5049,
-    "after_filter": 494,
-    "after_dedupe": 455,
+    "fetched": 5003,
+    "normalized": 5003,
+    "after_filter": 528,
+    "after_dedupe": 486,
     "tagged": 0,
-    "after_scope": 455,
-    "final": 455
+    "after_scope": 486,
+    "final": 486
   },
   "dedupe": {
     "removed_by_rule": {
       "url": 0,
-      "fingerprint": 37,
+      "fingerprint": 40,
       "fuzzy": 2
     },
     "examples": [
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:5996268614",
+          "title": "Sewing Trainee",
+          "company": "Prithvi Inner Wears",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/5996268614?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:5996256922",
+          "title": "Sewing Trainee",
+          "company": "Prithvi Inner Wears",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/5996256922?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:5996263186",
+          "title": "CA Fresher - Mumbai",
+          "company": "CSC",
+          "location": "Mumbai, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/5996263186?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:5995981509",
+          "title": "CA Fresher - Mumbai",
+          "company": "CSC",
+          "location": "Mumbai, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/5995981509?utm_medium=api&utm_source=167425b9"
+        }
+      },
       {
         "rule": "fingerprint",
         "score": null,
@@ -162,90 +198,54 @@
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:5993598318",
-          "title": "Picker/Packer",
-          "company": "Happiest Resume",
-          "location": "Rajpura, Patiala, India",
-          "url": "https://www.adzuna.in/details/5993598318?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:5996271304",
+          "title": "IN_Intern/Trainee",
+          "company": "PricewaterhouseCoopers",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/5996271304?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:5993598297",
-          "title": "Picker & Packer",
-          "company": "Happiest Resume",
-          "location": "Rajpura, Patiala, India",
-          "url": "https://www.adzuna.in/details/5993598297?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:5996269889",
+          "title": "IN_Intern/Trainee",
+          "company": "PricewaterhouseCoopers",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/5996269889?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:5993598318",
-          "title": "Picker/Packer",
-          "company": "Happiest Resume",
-          "location": "Rajpura, Patiala, India",
-          "url": "https://www.adzuna.in/details/5993598318?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:5997132373",
+          "title": "Intern or Co op",
+          "company": "Emerson",
+          "location": "Pune, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/5997132373?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:5993598291",
-          "title": "Picker/Packer",
-          "company": "Happiest Resume",
-          "location": "Rajpura, Patiala, India",
-          "url": "https://www.adzuna.in/details/5993598291?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:5993598318",
-          "title": "Picker/Packer",
-          "company": "Happiest Resume",
-          "location": "Rajpura, Patiala, India",
-          "url": "https://www.adzuna.in/details/5993598318?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5993598296",
-          "title": "Picker Packer",
-          "company": "Happiest Resume",
-          "location": "Rajpura, Patiala, India",
-          "url": "https://www.adzuna.in/details/5993598296?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:5994593672",
-          "title": "Security Guard Job",
-          "company": "Job Resource Point",
-          "location": "Kulti, Bardhaman, India",
-          "url": "https://www.adzuna.in/details/5994593672?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:5992378147",
-          "title": "Security Guard Job",
-          "company": "Job Resource Point",
-          "location": "Kulti, Bardhaman, India",
-          "url": "https://www.adzuna.in/details/5992378147?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:5996268189",
+          "title": "Intern or Co op",
+          "company": "Emerson",
+          "location": "Pune, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/5996268189?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fuzzy",
-        "score": 96.96969696969697,
+        "score": 94.5054945054945,
         "kept": {
-          "id": "adzuna:5987240028",
-          "title": "Customer Service",
-          "company": "Aditya Jagdish Tanna",
-          "location": "Navi Mumbai, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/5987240028?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:5997848804",
+          "title": "Post-Investments Technology - Summer 2027 Intern",
+          "company": "iCapital",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/5997848804?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:5985708360",
-          "title": "Customers Service",
-          "company": "Aditya Jagdish Tanna",
-          "location": "Navi Mumbai, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/5985708360?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:5996003397",
+          "title": "Pre-Investments Technology - Summer 2027 Intern",
+          "company": "iCapital",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/5996003397?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -272,8 +272,8 @@
     "from_cache": 0,
     "newly_tagged": 0,
     "fallback": 0,
-    "untagged": 455,
-    "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chr74BmgFpXm1trbDyyHc, path: /v1/messages, type: invalid_request_error)",
+    "untagged": 486,
+    "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChtE7RULkmvoxrMrytKkH, path: /v1/messages, type: invalid_request_error)",
     "usage": {
       "requests": 0,
       "input_tokens": 0,
@@ -286,11 +286,11 @@
     "role_not_other": 0,
     "city_not_other": 0,
     "total_tagged": 0,
-    "total": 455
+    "total": 486
   },
   "out_of_scope": {
     "hidden": 0,
     "examples": []
   },
-  "finished_at": "2026-12-09T11:52:51+00:00"
+  "finished_at": "2026-12-10T14:46:34+00:00"
 }
