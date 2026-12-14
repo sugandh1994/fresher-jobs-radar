@@ -1,23 +1,23 @@
 {
-  "started_at": "2026-12-10T14:45:04+00:00",
+  "started_at": "2026-12-14T14:43:52+00:00",
   "sources": {
     "adzuna": {
-      "fetched": 1237,
+      "fetched": 1277,
       "error": null,
-      "after_filter": 502,
-      "after_dedupe": 463
+      "after_filter": 481,
+      "after_dedupe": 433
     },
     "greenhouse": {
-      "fetched": 3445,
+      "fetched": 3404,
       "error": null,
       "boards": {
         "groww": {
-          "fetched": 11,
+          "fetched": 10,
           "error": null,
           "after_filter": 1
         },
         "druva": {
-          "fetched": 17,
+          "fetched": 19,
           "error": null,
           "after_filter": 0
         },
@@ -27,42 +27,42 @@
           "after_filter": 0
         },
         "rubrik": {
-          "fetched": 232,
+          "fetched": 226,
           "error": null,
           "after_filter": 2
         },
         "databricks": {
-          "fetched": 819,
+          "fetched": 796,
           "error": null,
           "after_filter": 0
         },
         "stripe": {
-          "fetched": 735,
+          "fetched": 733,
           "error": null,
           "after_filter": 3
         },
         "mongodb": {
-          "fetched": 441,
+          "fetched": 453,
           "error": null,
           "after_filter": 0
         },
         "okta": {
-          "fetched": 348,
+          "fetched": 338,
           "error": null,
           "after_filter": 0
         },
         "twilio": {
-          "fetched": 107,
+          "fetched": 112,
           "error": null,
-          "after_filter": 1
+          "after_filter": 0
         },
         "elastic": {
-          "fetched": 343,
+          "fetched": 335,
           "error": null,
           "after_filter": 0
         },
         "airbnb": {
-          "fetched": 184,
+          "fetched": 177,
           "error": null,
           "after_filter": 0
         },
@@ -72,35 +72,35 @@
           "after_filter": 1
         },
         "highradius": {
-          "fetched": 63,
+          "fetched": 61,
           "error": null,
           "after_filter": 0
         },
         "sigmoid": {
-          "fetched": 47,
+          "fetched": 46,
           "error": null,
           "after_filter": 0
         }
       },
-      "after_filter": 8,
-      "after_dedupe": 8
+      "after_filter": 7,
+      "after_dedupe": 7
     },
     "lever": {
-      "fetched": 321,
+      "fetched": 322,
       "error": null,
       "boards": {
         "meesho": {
-          "fetched": 62,
+          "fetched": 63,
           "error": null,
           "after_filter": 1
         },
         "cred": {
-          "fetched": 7,
+          "fetched": 8,
           "error": null,
           "after_filter": 0
         },
         "zeta": {
-          "fetched": 37,
+          "fetched": 33,
           "error": null,
           "after_filter": 1
         },
@@ -110,33 +110,33 @@
           "after_filter": 0
         },
         "fampay": {
-          "fetched": 8,
+          "fetched": 10,
           "error": null,
-          "after_filter": 1
+          "after_filter": 3
         },
         "paytm": {
-          "fetched": 190,
+          "fetched": 191,
           "error": null,
           "after_filter": 15
         }
       },
-      "after_filter": 18,
-      "after_dedupe": 16
+      "after_filter": 20,
+      "after_dedupe": 18
     }
   },
   "steps": {
     "fetched": 5003,
     "normalized": 5003,
-    "after_filter": 528,
-    "after_dedupe": 486,
+    "after_filter": 508,
+    "after_dedupe": 456,
     "tagged": 0,
-    "after_scope": 486,
-    "final": 486
+    "after_scope": 456,
+    "final": 456
   },
   "dedupe": {
     "removed_by_rule": {
       "url": 0,
-      "fingerprint": 40,
+      "fingerprint": 50,
       "fuzzy": 2
     },
     "examples": [
@@ -144,108 +144,108 @@
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:5996268614",
-          "title": "Sewing Trainee",
-          "company": "Prithvi Inner Wears",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/5996268614?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6000360018",
+          "title": "Tally Accountant",
+          "company": "TalentMark Academy Placement Department",
+          "location": "Depalpur, Indore, India",
+          "url": "https://www.adzuna.in/details/6000360018?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:5996256922",
-          "title": "Sewing Trainee",
-          "company": "Prithvi Inner Wears",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/5996256922?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6000360016",
+          "title": "Tally Accountant",
+          "company": "TalentMark Academy Placement Department",
+          "location": "Depalpur, Indore, India",
+          "url": "https://www.adzuna.in/details/6000360016?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:5996263186",
-          "title": "CA Fresher - Mumbai",
-          "company": "CSC",
-          "location": "Mumbai, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/5996263186?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6001540312",
+          "title": "Paan Makers",
+          "company": "Happiest Resume",
+          "location": "Hyderabad, Telangana, India",
+          "url": "https://www.adzuna.in/details/6001540312?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:5995981509",
-          "title": "CA Fresher - Mumbai",
-          "company": "CSC",
-          "location": "Mumbai, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/5995981509?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6000048871",
+          "title": "Paan Makers",
+          "company": "Happiest Resume",
+          "location": "Hyderabad, Telangana, India",
+          "url": "https://www.adzuna.in/details/6000048871?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:5995668897",
-          "title": "2026: Backend Support - JR Executive (0 to 2 Years)",
-          "company": "WM",
-          "location": "Gurgaon, Haryana, India",
-          "url": "https://www.adzuna.in/details/5995668897?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6000360017",
+          "title": "Digital Marketing Executive",
+          "company": "TalentMark Academy Placement Department",
+          "location": "Depalpur, Indore, India",
+          "url": "https://www.adzuna.in/details/6000360017?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:5994796926",
-          "title": "2026: Backend Support - JR Executive (0 to 2 Years)",
-          "company": "WM",
-          "location": "Gurgaon, Haryana, India",
-          "url": "https://www.adzuna.in/details/5994796926?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:5999003290",
+          "title": "Digital Marketing Executive",
+          "company": "TalentMark Academy Placement Department",
+          "location": "Sanwer, Indore, India",
+          "url": "https://www.adzuna.in/details/5999003290?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:5996271304",
+          "id": "adzuna:6002736551",
           "title": "IN_Intern/Trainee",
           "company": "PricewaterhouseCoopers",
           "location": "India",
-          "url": "https://www.adzuna.in/details/5996271304?utm_medium=api&utm_source=167425b9"
+          "url": "https://www.adzuna.in/details/6002736551?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:5996269889",
+          "id": "adzuna:6002709556",
           "title": "IN_Intern/Trainee",
           "company": "PricewaterhouseCoopers",
           "location": "India",
-          "url": "https://www.adzuna.in/details/5996269889?utm_medium=api&utm_source=167425b9"
+          "url": "https://www.adzuna.in/details/6002709556?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:5997132373",
-          "title": "Intern or Co op",
-          "company": "Emerson",
-          "location": "Pune, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/5997132373?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6002733775",
+          "title": "Apprentice",
+          "company": "American Express",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/6002733775?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:5996268189",
-          "title": "Intern or Co op",
-          "company": "Emerson",
-          "location": "Pune, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/5996268189?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6002220873",
+          "title": "Apprentice",
+          "company": "American Express",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/6002220873?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fuzzy",
-        "score": 94.5054945054945,
+        "score": 95.0,
         "kept": {
-          "id": "adzuna:5997848804",
-          "title": "Post-Investments Technology - Summer 2027 Intern",
-          "company": "iCapital",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/5997848804?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6000359932",
+          "title": "HRMS Executive Intern",
+          "company": "MTAB Technology Center P Ltd",
+          "location": "Injambakkam, Chennai, India",
+          "url": "https://www.adzuna.in/details/6000359932?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:5996003397",
-          "title": "Pre-Investments Technology - Summer 2027 Intern",
-          "company": "iCapital",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/5996003397?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6000359935",
+          "title": "HR Executive Intern",
+          "company": "MTAB Technology Center P Ltd",
+          "location": "Injambakkam, Chennai, India",
+          "url": "https://www.adzuna.in/details/6000359935?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -272,8 +272,8 @@
     "from_cache": 0,
     "newly_tagged": 0,
     "fallback": 0,
-    "untagged": 486,
-    "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChtE7RULkmvoxrMrytKkH, path: /v1/messages, type: invalid_request_error)",
+    "untagged": 456,
+    "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci1oGDJUuDN1TB8B1Q1re, path: /v1/messages, type: invalid_request_error)",
     "usage": {
       "requests": 0,
       "input_tokens": 0,
@@ -286,11 +286,11 @@
     "role_not_other": 0,
     "city_not_other": 0,
     "total_tagged": 0,
-    "total": 486
+    "total": 456
   },
   "out_of_scope": {
     "hidden": 0,
     "examples": []
   },
-  "finished_at": "2026-12-10T14:46:34+00:00"
+  "finished_at": "2026-12-14T14:45:28+00:00"
 }
