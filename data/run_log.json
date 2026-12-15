@@ -1,20 +1,20 @@
 {
-  "started_at": "2026-12-14T14:43:52+00:00",
+  "started_at": "2026-12-15T19:46:03+00:00",
   "sources": {
     "adzuna": {
-      "fetched": 1277,
+      "fetched": 1261,
       "error": null,
-      "after_filter": 481,
-      "after_dedupe": 433
+      "after_filter": 488,
+      "after_dedupe": 444
     },
     "greenhouse": {
-      "fetched": 3404,
+      "fetched": 3358,
       "error": null,
       "boards": {
         "groww": {
-          "fetched": 10,
+          "fetched": 9,
           "error": null,
-          "after_filter": 1
+          "after_filter": 0
         },
         "druva": {
           "fetched": 19,
@@ -22,64 +22,64 @@
           "after_filter": 0
         },
         "inmobi": {
-          "fetched": 68,
+          "fetched": 67,
           "error": null,
           "after_filter": 0
         },
         "rubrik": {
-          "fetched": 226,
+          "fetched": 232,
           "error": null,
           "after_filter": 2
         },
         "databricks": {
-          "fetched": 796,
+          "fetched": 787,
           "error": null,
           "after_filter": 0
         },
         "stripe": {
-          "fetched": 733,
+          "fetched": 735,
           "error": null,
           "after_filter": 3
         },
         "mongodb": {
-          "fetched": 453,
+          "fetched": 448,
           "error": null,
           "after_filter": 0
         },
         "okta": {
-          "fetched": 338,
+          "fetched": 340,
           "error": null,
           "after_filter": 0
         },
         "twilio": {
-          "fetched": 112,
+          "fetched": 102,
           "error": null,
           "after_filter": 0
         },
         "elastic": {
-          "fetched": 335,
+          "fetched": 302,
           "error": null,
           "after_filter": 0
         },
         "airbnb": {
-          "fetched": 177,
+          "fetched": 175,
           "error": null,
           "after_filter": 0
         },
         "hackerrank": {
-          "fetched": 30,
+          "fetched": 31,
           "error": null,
           "after_filter": 1
         },
         "highradius": {
-          "fetched": 61,
+          "fetched": 65,
           "error": null,
           "after_filter": 0
         },
         "sigmoid": {
           "fetched": 46,
           "error": null,
-          "after_filter": 0
+          "after_filter": 1
         }
       },
       "after_filter": 7,
@@ -100,7 +100,7 @@
           "after_filter": 0
         },
         "zeta": {
-          "fetched": 33,
+          "fetched": 32,
           "error": null,
           "after_filter": 1
         },
@@ -115,7 +115,7 @@
           "after_filter": 3
         },
         "paytm": {
-          "fetched": 191,
+          "fetched": 192,
           "error": null,
           "after_filter": 15
         }
@@ -125,19 +125,19 @@
     }
   },
   "steps": {
-    "fetched": 5003,
-    "normalized": 5003,
-    "after_filter": 508,
-    "after_dedupe": 456,
+    "fetched": 4941,
+    "normalized": 4941,
+    "after_filter": 515,
+    "after_dedupe": 468,
     "tagged": 0,
-    "after_scope": 456,
-    "final": 456
+    "after_scope": 468,
+    "final": 468
   },
   "dedupe": {
     "removed_by_rule": {
       "url": 0,
-      "fingerprint": 50,
-      "fuzzy": 2
+      "fingerprint": 46,
+      "fuzzy": 1
     },
     "examples": [
       {
@@ -162,90 +162,72 @@
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6001540312",
-          "title": "Paan Makers",
-          "company": "Happiest Resume",
-          "location": "Hyderabad, Telangana, India",
-          "url": "https://www.adzuna.in/details/6001540312?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6005271180",
+          "title": "Intern - Talent Strategy Consulting",
+          "company": "Marsh McLennan",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/6005271180?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6000048871",
-          "title": "Paan Makers",
-          "company": "Happiest Resume",
-          "location": "Hyderabad, Telangana, India",
-          "url": "https://www.adzuna.in/details/6000048871?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6005263232",
+          "title": "Intern - Talent Strategy Consulting",
+          "company": "Marsh McLennan",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/6005263232?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6000360017",
-          "title": "Digital Marketing Executive",
-          "company": "TalentMark Academy Placement Department",
-          "location": "Depalpur, Indore, India",
-          "url": "https://www.adzuna.in/details/6000360017?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6005262612",
+          "title": "Intern",
+          "company": "Hitachi",
+          "location": "Chennai, Tamil Nadu, India",
+          "url": "https://www.adzuna.in/details/6005262612?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:5999003290",
-          "title": "Digital Marketing Executive",
-          "company": "TalentMark Academy Placement Department",
-          "location": "Sanwer, Indore, India",
-          "url": "https://www.adzuna.in/details/5999003290?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6005262300",
+          "title": "Intern",
+          "company": "Hitachi",
+          "location": "Chennai, Tamil Nadu, India",
+          "url": "https://www.adzuna.in/details/6005262300?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6002736551",
-          "title": "IN_Intern/Trainee",
-          "company": "PricewaterhouseCoopers",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/6002736551?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6005010514",
+          "title": "AI Intern - 6 Months Onsite Internship",
+          "company": "Seekho",
+          "location": "Bangalore, Karnataka, India",
+          "url": "https://www.adzuna.in/details/6005010514?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6002709556",
-          "title": "IN_Intern/Trainee",
-          "company": "PricewaterhouseCoopers",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/6002709556?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6004731886",
+          "title": "AI Intern - 6 Months Onsite Internship",
+          "company": "Seekho",
+          "location": "Kenchanahalli, Bangalore, India",
+          "url": "https://www.adzuna.in/details/6004731886?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6002733775",
-          "title": "Apprentice",
-          "company": "American Express",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/6002733775?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6004760068",
+          "title": "HR Operations - Retirement Benefits (Apprentice - 12 Months)",
+          "company": "HSBC",
+          "location": "Mumbai, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/6004760068?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6002220873",
-          "title": "Apprentice",
-          "company": "American Express",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/6002220873?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fuzzy",
-        "score": 95.0,
-        "kept": {
-          "id": "adzuna:6000359932",
-          "title": "HRMS Executive Intern",
-          "company": "MTAB Technology Center P Ltd",
-          "location": "Injambakkam, Chennai, India",
-          "url": "https://www.adzuna.in/details/6000359932?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:6000359935",
-          "title": "HR Executive Intern",
-          "company": "MTAB Technology Center P Ltd",
-          "location": "Injambakkam, Chennai, India",
-          "url": "https://www.adzuna.in/details/6000359935?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6003674715",
+          "title": "HR Operations - Retirement Benefits (Apprentice - 12 Months)",
+          "company": "HSBC",
+          "location": "Mumbai, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/6003674715?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -272,8 +254,8 @@
     "from_cache": 0,
     "newly_tagged": 0,
     "fallback": 0,
-    "untagged": 456,
-    "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci1oGDJUuDN1TB8B1Q1re, path: /v1/messages, type: invalid_request_error)",
+    "untagged": 468,
+    "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci46B5eT5mkGGZqr7Pm8h, path: /v1/messages, type: invalid_request_error)",
     "usage": {
       "requests": 0,
       "input_tokens": 0,
@@ -286,11 +268,11 @@
     "role_not_other": 0,
     "city_not_other": 0,
     "total_tagged": 0,
-    "total": 456
+    "total": 468
   },
   "out_of_scope": {
     "hidden": 0,
     "examples": []
   },
-  "finished_at": "2026-12-14T14:45:28+00:00"
+  "finished_at": "2026-12-15T19:48:26+00:00"
 }
