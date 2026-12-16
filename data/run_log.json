@@ -1,58 +1,58 @@
 {
-  "started_at": "2026-12-15T19:46:03+00:00",
+  "started_at": "2026-12-16T11:52:20+00:00",
   "sources": {
     "adzuna": {
-      "fetched": 1261,
+      "fetched": 1278,
       "error": null,
-      "after_filter": 488,
-      "after_dedupe": 444
+      "after_filter": 490,
+      "after_dedupe": 442
     },
     "greenhouse": {
-      "fetched": 3358,
+      "fetched": 3354,
       "error": null,
       "boards": {
         "groww": {
-          "fetched": 9,
+          "fetched": 10,
           "error": null,
           "after_filter": 0
         },
         "druva": {
-          "fetched": 19,
+          "fetched": 20,
           "error": null,
           "after_filter": 0
         },
         "inmobi": {
-          "fetched": 67,
+          "fetched": 66,
           "error": null,
           "after_filter": 0
         },
         "rubrik": {
-          "fetched": 232,
+          "fetched": 233,
           "error": null,
           "after_filter": 2
         },
         "databricks": {
-          "fetched": 787,
+          "fetched": 779,
           "error": null,
           "after_filter": 0
         },
         "stripe": {
-          "fetched": 735,
+          "fetched": 733,
           "error": null,
           "after_filter": 3
         },
         "mongodb": {
-          "fetched": 448,
+          "fetched": 451,
           "error": null,
           "after_filter": 0
         },
         "okta": {
-          "fetched": 340,
+          "fetched": 344,
           "error": null,
           "after_filter": 0
         },
         "twilio": {
-          "fetched": 102,
+          "fetched": 103,
           "error": null,
           "after_filter": 0
         },
@@ -62,17 +62,17 @@
           "after_filter": 0
         },
         "airbnb": {
-          "fetched": 175,
+          "fetched": 174,
           "error": null,
           "after_filter": 0
         },
         "hackerrank": {
-          "fetched": 31,
+          "fetched": 29,
           "error": null,
-          "after_filter": 1
+          "after_filter": 0
         },
         "highradius": {
-          "fetched": 65,
+          "fetched": 64,
           "error": null,
           "after_filter": 0
         },
@@ -82,80 +82,98 @@
           "after_filter": 1
         }
       },
-      "after_filter": 7,
-      "after_dedupe": 7
+      "after_filter": 6,
+      "after_dedupe": 6
     },
     "lever": {
-      "fetched": 322,
+      "fetched": 318,
       "error": null,
       "boards": {
         "meesho": {
-          "fetched": 63,
+          "fetched": 64,
           "error": null,
           "after_filter": 1
         },
         "cred": {
-          "fetched": 8,
+          "fetched": 9,
           "error": null,
           "after_filter": 0
         },
         "zeta": {
-          "fetched": 32,
+          "fetched": 31,
           "error": null,
           "after_filter": 1
         },
         "mindtickle": {
-          "fetched": 17,
+          "fetched": 18,
           "error": null,
           "after_filter": 0
         },
         "fampay": {
-          "fetched": 10,
+          "fetched": 9,
           "error": null,
-          "after_filter": 3
+          "after_filter": 2
         },
         "paytm": {
-          "fetched": 192,
+          "fetched": 187,
           "error": null,
-          "after_filter": 15
+          "after_filter": 14
         }
       },
-      "after_filter": 20,
-      "after_dedupe": 18
+      "after_filter": 18,
+      "after_dedupe": 16
     }
   },
   "steps": {
-    "fetched": 4941,
-    "normalized": 4941,
-    "after_filter": 515,
-    "after_dedupe": 468,
+    "fetched": 4950,
+    "normalized": 4950,
+    "after_filter": 514,
+    "after_dedupe": 463,
     "tagged": 0,
-    "after_scope": 468,
-    "final": 468
+    "after_scope": 463,
+    "final": 463
   },
   "dedupe": {
     "removed_by_rule": {
       "url": 0,
-      "fingerprint": 46,
-      "fuzzy": 1
+      "fingerprint": 49,
+      "fuzzy": 2
     },
     "examples": [
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6000360018",
-          "title": "Tally Accountant",
-          "company": "TalentMark Academy Placement Department",
-          "location": "Depalpur, Indore, India",
-          "url": "https://www.adzuna.in/details/6000360018?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6005010535",
+          "title": "Business Development Executive",
+          "company": "Weekday AI",
+          "location": "Ghaziabad, Uttar Pradesh, India",
+          "url": "https://www.adzuna.in/details/6005010535?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6000360016",
-          "title": "Tally Accountant",
-          "company": "TalentMark Academy Placement Department",
-          "location": "Depalpur, Indore, India",
-          "url": "https://www.adzuna.in/details/6000360016?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6005010533",
+          "title": "Business Development Executive",
+          "company": "Weekday AI",
+          "location": "Delhi, India",
+          "url": "https://www.adzuna.in/details/6005010533?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:6005010486",
+          "title": "Business Associate - Freshers 2026/27 grads or up to 1 yr of experience",
+          "company": "Seekho",
+          "location": "Bangalore, Karnataka, India",
+          "url": "https://www.adzuna.in/details/6005010486?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:6004731879",
+          "title": "Business Associate - Freshers 2026/27 grads or up to 1 yr of experience",
+          "company": "Seekho",
+          "location": "Kenchanahalli, Bangalore, India",
+          "url": "https://www.adzuna.in/details/6004731879?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -213,21 +231,21 @@
         }
       },
       {
-        "rule": "fingerprint",
-        "score": null,
+        "rule": "fuzzy",
+        "score": 94.11764705882352,
         "kept": {
-          "id": "adzuna:6004760068",
-          "title": "HR Operations - Retirement Benefits (Apprentice - 12 Months)",
-          "company": "HSBC",
-          "location": "Mumbai, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/6004760068?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6005271532",
+          "title": "Intern Hiring - EEE",
+          "company": "Hitachi",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/6005271532?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6003674715",
-          "title": "HR Operations - Retirement Benefits (Apprentice - 12 Months)",
-          "company": "HSBC",
-          "location": "Mumbai, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/6003674715?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6005267193",
+          "title": "Intern Hiring - ECE",
+          "company": "Hitachi",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/6005267193?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -254,8 +272,8 @@
     "from_cache": 0,
     "newly_tagged": 0,
     "fallback": 0,
-    "untagged": 468,
-    "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci46B5eT5mkGGZqr7Pm8h, path: /v1/messages, type: invalid_request_error)",
+    "untagged": 463,
+    "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5Mn68CpciGUx4GozkRc, path: /v1/messages, type: invalid_request_error)",
     "usage": {
       "requests": 0,
       "input_tokens": 0,
@@ -268,11 +286,11 @@
     "role_not_other": 0,
     "city_not_other": 0,
     "total_tagged": 0,
-    "total": 468
+    "total": 463
   },
   "out_of_scope": {
     "hidden": 0,
     "examples": []
   },
-  "finished_at": "2026-12-15T19:48:26+00:00"
+  "finished_at": "2026-12-16T11:53:39+00:00"
 }
