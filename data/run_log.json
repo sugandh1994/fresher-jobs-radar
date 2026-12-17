@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-16T11:52:20+00:00",
+  "started_at": "2026-12-17T06:23:46+00:00",
   "sources": {
     "adzuna": {
-      "fetched": 1278,
+      "fetched": 1285,
       "error": null,
-      "after_filter": 490,
+      "after_filter": 487,
       "after_dedupe": 442
     },
     "greenhouse": {
-      "fetched": 3354,
+      "fetched": 3345,
       "error": null,
       "boards": {
         "groww": {
@@ -17,62 +17,62 @@
           "after_filter": 0
         },
         "druva": {
-          "fetched": 20,
+          "fetched": 16,
           "error": null,
           "after_filter": 0
         },
         "inmobi": {
-          "fetched": 66,
+          "fetched": 59,
           "error": null,
           "after_filter": 0
         },
         "rubrik": {
-          "fetched": 233,
+          "fetched": 235,
           "error": null,
           "after_filter": 2
         },
         "databricks": {
-          "fetched": 779,
+          "fetched": 773,
           "error": null,
           "after_filter": 0
         },
         "stripe": {
-          "fetched": 733,
+          "fetched": 738,
           "error": null,
           "after_filter": 3
         },
         "mongodb": {
-          "fetched": 451,
+          "fetched": 449,
           "error": null,
           "after_filter": 0
         },
         "okta": {
-          "fetched": 344,
+          "fetched": 338,
           "error": null,
           "after_filter": 0
         },
         "twilio": {
-          "fetched": 103,
+          "fetched": 105,
           "error": null,
           "after_filter": 0
         },
         "elastic": {
-          "fetched": 302,
+          "fetched": 310,
           "error": null,
           "after_filter": 0
         },
         "airbnb": {
-          "fetched": 174,
+          "fetched": 176,
           "error": null,
           "after_filter": 0
         },
         "hackerrank": {
-          "fetched": 29,
+          "fetched": 28,
           "error": null,
           "after_filter": 0
         },
         "highradius": {
-          "fetched": 64,
+          "fetched": 62,
           "error": null,
           "after_filter": 0
         },
@@ -86,11 +86,11 @@
       "after_dedupe": 6
     },
     "lever": {
-      "fetched": 318,
+      "fetched": 316,
       "error": null,
       "boards": {
         "meesho": {
-          "fetched": 64,
+          "fetched": 62,
           "error": null,
           "after_filter": 1
         },
@@ -100,7 +100,7 @@
           "after_filter": 0
         },
         "zeta": {
-          "fetched": 31,
+          "fetched": 32,
           "error": null,
           "after_filter": 1
         },
@@ -115,7 +115,7 @@
           "after_filter": 2
         },
         "paytm": {
-          "fetched": 187,
+          "fetched": 186,
           "error": null,
           "after_filter": 14
         }
@@ -125,9 +125,9 @@
     }
   },
   "steps": {
-    "fetched": 4950,
-    "normalized": 4950,
-    "after_filter": 514,
+    "fetched": 4946,
+    "normalized": 4946,
+    "after_filter": 511,
     "after_dedupe": 463,
     "tagged": 0,
     "after_scope": 463,
@@ -136,10 +136,64 @@
   "dedupe": {
     "removed_by_rule": {
       "url": 0,
-      "fingerprint": 49,
+      "fingerprint": 46,
       "fuzzy": 2
     },
     "examples": [
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:6007701875",
+          "title": "Qc executive ( Solan)",
+          "company": "Naukripay",
+          "location": "Solan, Himachal Pradesh, India",
+          "url": "https://www.adzuna.in/details/6007701875?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:6007355335",
+          "title": "Qc executive ( Solan)",
+          "company": "Naukripay",
+          "location": "Solan, Himachal Pradesh, India",
+          "url": "https://www.adzuna.in/details/6007355335?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:6007701840",
+          "title": "CRM executive ( Patna)",
+          "company": "Naukripay",
+          "location": "Danapur, Patna, India",
+          "url": "https://www.adzuna.in/details/6007701840?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:6006480886",
+          "title": "CRM executive ( Patna)",
+          "company": "Naukripay",
+          "location": "Danapur, Patna, India",
+          "url": "https://www.adzuna.in/details/6006480886?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:6007701823",
+          "title": "CRM executive ( gurgaon)",
+          "company": "Naukripay",
+          "location": "Mini Sectt., Gurgaon, India",
+          "url": "https://www.adzuna.in/details/6007701823?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:6006480879",
+          "title": "CRM executive ( gurgaon)",
+          "company": "Naukripay",
+          "location": "Mini Sectt., Gurgaon, India",
+          "url": "https://www.adzuna.in/details/6006480879?utm_medium=api&utm_source=167425b9"
+        }
+      },
       {
         "rule": "fingerprint",
         "score": null,
@@ -174,60 +228,6 @@
           "company": "Seekho",
           "location": "Kenchanahalli, Bangalore, India",
           "url": "https://www.adzuna.in/details/6004731879?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:6005271180",
-          "title": "Intern - Talent Strategy Consulting",
-          "company": "Marsh McLennan",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/6005271180?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:6005263232",
-          "title": "Intern - Talent Strategy Consulting",
-          "company": "Marsh McLennan",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/6005263232?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:6005262612",
-          "title": "Intern",
-          "company": "Hitachi",
-          "location": "Chennai, Tamil Nadu, India",
-          "url": "https://www.adzuna.in/details/6005262612?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:6005262300",
-          "title": "Intern",
-          "company": "Hitachi",
-          "location": "Chennai, Tamil Nadu, India",
-          "url": "https://www.adzuna.in/details/6005262300?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:6005010514",
-          "title": "AI Intern - 6 Months Onsite Internship",
-          "company": "Seekho",
-          "location": "Bangalore, Karnataka, India",
-          "url": "https://www.adzuna.in/details/6005010514?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:6004731886",
-          "title": "AI Intern - 6 Months Onsite Internship",
-          "company": "Seekho",
-          "location": "Kenchanahalli, Bangalore, India",
-          "url": "https://www.adzuna.in/details/6004731886?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -273,7 +273,7 @@
     "newly_tagged": 0,
     "fallback": 0,
     "untagged": 463,
-    "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5Mn68CpciGUx4GozkRc, path: /v1/messages, type: invalid_request_error)",
+    "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011Ci6pXzzeGySM1ZdMz8AZx, path: /v1/messages, type: invalid_request_error)",
     "usage": {
       "requests": 0,
       "input_tokens": 0,
@@ -292,5 +292,5 @@
     "hidden": 0,
     "examples": []
   },
-  "finished_at": "2026-12-16T11:53:39+00:00"
+  "finished_at": "2026-12-17T06:25:07+00:00"
 }
