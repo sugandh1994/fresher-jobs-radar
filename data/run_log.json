@@ -1,43 +1,43 @@
 {
-  "started_at": "2026-12-17T06:23:46+00:00",
+  "started_at": "2026-12-18T05:45:48+00:00",
   "sources": {
     "adzuna": {
       "fetched": 1285,
       "error": null,
-      "after_filter": 487,
-      "after_dedupe": 442
+      "after_filter": 493,
+      "after_dedupe": 446
     },
     "greenhouse": {
-      "fetched": 3345,
+      "fetched": 3337,
       "error": null,
       "boards": {
         "groww": {
-          "fetched": 10,
+          "fetched": 11,
           "error": null,
           "after_filter": 0
         },
         "druva": {
-          "fetched": 16,
+          "fetched": 18,
           "error": null,
           "after_filter": 0
         },
         "inmobi": {
-          "fetched": 59,
+          "fetched": 57,
           "error": null,
           "after_filter": 0
         },
         "rubrik": {
-          "fetched": 235,
+          "fetched": 231,
           "error": null,
-          "after_filter": 2
+          "after_filter": 1
         },
         "databricks": {
-          "fetched": 773,
+          "fetched": 754,
           "error": null,
           "after_filter": 0
         },
         "stripe": {
-          "fetched": 738,
+          "fetched": 742,
           "error": null,
           "after_filter": 3
         },
@@ -52,22 +52,22 @@
           "after_filter": 0
         },
         "twilio": {
-          "fetched": 105,
+          "fetched": 108,
           "error": null,
           "after_filter": 0
         },
         "elastic": {
-          "fetched": 310,
+          "fetched": 311,
           "error": null,
           "after_filter": 0
         },
         "airbnb": {
-          "fetched": 176,
+          "fetched": 181,
           "error": null,
           "after_filter": 0
         },
         "hackerrank": {
-          "fetched": 28,
+          "fetched": 29,
           "error": null,
           "after_filter": 0
         },
@@ -82,20 +82,20 @@
           "after_filter": 1
         }
       },
-      "after_filter": 6,
-      "after_dedupe": 6
+      "after_filter": 5,
+      "after_dedupe": 5
     },
     "lever": {
-      "fetched": 316,
+      "fetched": 321,
       "error": null,
       "boards": {
         "meesho": {
-          "fetched": 62,
+          "fetched": 63,
           "error": null,
           "after_filter": 1
         },
         "cred": {
-          "fetched": 9,
+          "fetched": 13,
           "error": null,
           "after_filter": 0
         },
@@ -125,21 +125,75 @@
     }
   },
   "steps": {
-    "fetched": 4946,
-    "normalized": 4946,
-    "after_filter": 511,
-    "after_dedupe": 463,
+    "fetched": 4943,
+    "normalized": 4943,
+    "after_filter": 516,
+    "after_dedupe": 465,
     "tagged": 0,
-    "after_scope": 463,
-    "final": 463
+    "after_scope": 465,
+    "final": 465
   },
   "dedupe": {
     "removed_by_rule": {
       "url": 0,
-      "fingerprint": 46,
-      "fuzzy": 2
+      "fingerprint": 50,
+      "fuzzy": 1
     },
     "examples": [
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:6009167716",
+          "title": "Lighting sales executive ( gurgaon)",
+          "company": "Naukripay",
+          "location": "Mini Sectt., Gurgaon, India",
+          "url": "https://www.adzuna.in/details/6009167716?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:6008719391",
+          "title": "Lighting sales executive ( gurgaon)",
+          "company": "Naukripay",
+          "location": "Mini Sectt., Gurgaon, India",
+          "url": "https://www.adzuna.in/details/6008719391?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:6008705922",
+          "title": "Picker & Packer",
+          "company": "Happiest Resume",
+          "location": "Indore, Madhya Pradesh, India",
+          "url": "https://www.adzuna.in/details/6008705922?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:6008705941",
+          "title": "Picker/Packer",
+          "company": "Happiest Resume",
+          "location": "Indore, Madhya Pradesh, India",
+          "url": "https://www.adzuna.in/details/6008705941?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:6009167680",
+          "title": "SEO ( Gurgaon)",
+          "company": "Naukripay",
+          "location": "Mini Sectt., Gurgaon, India",
+          "url": "https://www.adzuna.in/details/6009167680?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:6008028042",
+          "title": "SEO ( Gurgaon)",
+          "company": "Naukripay",
+          "location": "Mini Sectt., Gurgaon, India",
+          "url": "https://www.adzuna.in/details/6008028042?utm_medium=api&utm_source=167425b9"
+        }
+      },
       {
         "rule": "fingerprint",
         "score": null,
@@ -162,90 +216,18 @@
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6007701840",
-          "title": "CRM executive ( Patna)",
-          "company": "Naukripay",
-          "location": "Danapur, Patna, India",
-          "url": "https://www.adzuna.in/details/6007701840?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6008253544",
+          "title": "Creative Interns",
+          "company": "HAMMOQ",
+          "location": "Ujjain, Madhya Pradesh, India",
+          "url": "https://www.adzuna.in/details/6008253544?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6006480886",
-          "title": "CRM executive ( Patna)",
-          "company": "Naukripay",
-          "location": "Danapur, Patna, India",
-          "url": "https://www.adzuna.in/details/6006480886?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:6007701823",
-          "title": "CRM executive ( gurgaon)",
-          "company": "Naukripay",
-          "location": "Mini Sectt., Gurgaon, India",
-          "url": "https://www.adzuna.in/details/6007701823?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:6006480879",
-          "title": "CRM executive ( gurgaon)",
-          "company": "Naukripay",
-          "location": "Mini Sectt., Gurgaon, India",
-          "url": "https://www.adzuna.in/details/6006480879?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:6005010535",
-          "title": "Business Development Executive",
-          "company": "Weekday AI",
-          "location": "Ghaziabad, Uttar Pradesh, India",
-          "url": "https://www.adzuna.in/details/6005010535?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:6005010533",
-          "title": "Business Development Executive",
-          "company": "Weekday AI",
-          "location": "Delhi, India",
-          "url": "https://www.adzuna.in/details/6005010533?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:6005010486",
-          "title": "Business Associate - Freshers 2026/27 grads or up to 1 yr of experience",
-          "company": "Seekho",
-          "location": "Bangalore, Karnataka, India",
-          "url": "https://www.adzuna.in/details/6005010486?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:6004731879",
-          "title": "Business Associate - Freshers 2026/27 grads or up to 1 yr of experience",
-          "company": "Seekho",
-          "location": "Kenchanahalli, Bangalore, India",
-          "url": "https://www.adzuna.in/details/6004731879?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fuzzy",
-        "score": 94.11764705882352,
-        "kept": {
-          "id": "adzuna:6005271532",
-          "title": "Intern Hiring - EEE",
-          "company": "Hitachi",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/6005271532?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:6005267193",
-          "title": "Intern Hiring - ECE",
-          "company": "Hitachi",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/6005267193?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6007129455",
+          "title": "Creative Interns",
+          "company": "HAMMOQ",
+          "location": "Ujjain, Madhya Pradesh, India",
+          "url": "https://www.adzuna.in/details/6007129455?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -272,8 +254,8 @@
     "from_cache": 0,
     "newly_tagged": 0,
     "fallback": 0,
-    "untagged": 463,
-    "error": "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011Ci6pXzzeGySM1ZdMz8AZx, path: /v1/messages, type: invalid_request_error)",
+    "untagged": 465,
+    "error": "AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci8fSeSD3jJXS2qdaucr3, path: /v1/messages, type: authentication_error)",
     "usage": {
       "requests": 0,
       "input_tokens": 0,
@@ -286,11 +268,11 @@
     "role_not_other": 0,
     "city_not_other": 0,
     "total_tagged": 0,
-    "total": 463
+    "total": 465
   },
   "out_of_scope": {
     "hidden": 0,
     "examples": []
   },
-  "finished_at": "2026-12-17T06:25:07+00:00"
+  "finished_at": "2026-12-18T05:47:05+00:00"
 }
