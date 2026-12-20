@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-19T05:36:44+00:00",
+  "started_at": "2026-12-20T05:30:22+00:00",
   "sources": {
     "adzuna": {
-      "fetched": 1276,
+      "fetched": 1286,
       "error": null,
-      "after_filter": 493,
-      "after_dedupe": 449
+      "after_filter": 477,
+      "after_dedupe": 433
     },
     "greenhouse": {
-      "fetched": 3352,
+      "fetched": 3349,
       "error": null,
       "boards": {
         "groww": {
@@ -27,7 +27,7 @@
           "after_filter": 0
         },
         "rubrik": {
-          "fetched": 241,
+          "fetched": 240,
           "error": null,
           "after_filter": 2
         },
@@ -37,7 +37,7 @@
           "after_filter": 0
         },
         "stripe": {
-          "fetched": 742,
+          "fetched": 741,
           "error": null,
           "after_filter": 3
         },
@@ -57,7 +57,7 @@
           "after_filter": 0
         },
         "elastic": {
-          "fetched": 324,
+          "fetched": 323,
           "error": null,
           "after_filter": 0
         },
@@ -125,13 +125,13 @@
     }
   },
   "steps": {
-    "fetched": 4953,
-    "normalized": 4953,
-    "after_filter": 518,
-    "after_dedupe": 470,
+    "fetched": 4960,
+    "normalized": 4960,
+    "after_filter": 502,
+    "after_dedupe": 454,
     "tagged": 0,
-    "after_scope": 470,
-    "final": 470
+    "after_scope": 454,
+    "final": 454
   },
   "dedupe": {
     "removed_by_rule": {
@@ -140,6 +140,60 @@
       "fuzzy": 2
     },
     "examples": [
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:6011818282",
+          "title": "Fresher SOftware Developer",
+          "company": "MAK",
+          "location": "Hyderabad, Telangana, India",
+          "url": "https://www.adzuna.in/details/6011818282?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:6011818301",
+          "title": "Fresher-Software-Developer",
+          "company": "MAK",
+          "location": "Hyderabad, Telangana, India",
+          "url": "https://www.adzuna.in/details/6011818301?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:6010765783",
+          "title": "Graduate Engineer Trainee",
+          "company": "Wabtec Corporation",
+          "location": "Bangalore, Karnataka, India",
+          "url": "https://www.adzuna.in/details/6010765783?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:6010124352",
+          "title": "Graduate Engineer Trainee",
+          "company": "Wabtec",
+          "location": "Bangalore, Karnataka, India",
+          "url": "https://www.adzuna.in/details/6010124352?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:6010614278",
+          "title": "Social media executive ( Delhi )",
+          "company": "Naukripay",
+          "location": "Chandni Chowk, North Delhi, India",
+          "url": "https://www.adzuna.in/details/6010614278?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:6009872113",
+          "title": "Social media executive ( Delhi )",
+          "company": "Naukripay",
+          "location": "Chandni Chowk, North Delhi, India",
+          "url": "https://www.adzuna.in/details/6009872113?utm_medium=api&utm_source=167425b9"
+        }
+      },
       {
         "rule": "fingerprint",
         "score": null,
@@ -162,72 +216,18 @@
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6008705922",
-          "title": "Picker & Packer",
-          "company": "Happiest Resume",
-          "location": "Indore, Madhya Pradesh, India",
-          "url": "https://www.adzuna.in/details/6008705922?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
           "id": "adzuna:6008705941",
           "title": "Picker/Packer",
           "company": "Happiest Resume",
           "location": "Indore, Madhya Pradesh, India",
           "url": "https://www.adzuna.in/details/6008705941?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:6009336839",
-          "title": "India Junior Analyst, Process",
-          "company": "WM",
-          "location": "Gurgaon, Haryana, India",
-          "url": "https://www.adzuna.in/details/6009336839?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6008601622",
-          "title": "India Junior Analyst, Process",
-          "company": "WM",
-          "location": "Gurgaon, Haryana, India",
-          "url": "https://www.adzuna.in/details/6008601622?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:6009167680",
-          "title": "SEO ( Gurgaon)",
-          "company": "Naukripay",
-          "location": "Mini Sectt., Gurgaon, India",
-          "url": "https://www.adzuna.in/details/6009167680?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:6008028042",
-          "title": "SEO ( Gurgaon)",
-          "company": "Naukripay",
-          "location": "Mini Sectt., Gurgaon, India",
-          "url": "https://www.adzuna.in/details/6008028042?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:6009974157",
-          "title": "IN_Intern/Trainee",
-          "company": "PricewaterhouseCoopers",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/6009974157?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:6009967560",
-          "title": "IN_Intern/Trainee",
-          "company": "PricewaterhouseCoopers",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/6009967560?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6008705922",
+          "title": "Picker & Packer",
+          "company": "Happiest Resume",
+          "location": "Indore, Madhya Pradesh, India",
+          "url": "https://www.adzuna.in/details/6008705922?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -272,8 +272,8 @@
     "from_cache": 0,
     "newly_tagged": 0,
     "fallback": 0,
-    "untagged": 470,
-    "error": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CiAYZk3gZ51A9VPhoSWQA, path: /v1/messages, type: authentication_error)",
+    "untagged": 454,
+    "error": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CiCRujUhrWAy6GNosncoo, path: /v1/messages, type: authentication_error)",
     "usage": {
       "requests": 0,
       "input_tokens": 0,
@@ -286,11 +286,11 @@
     "role_not_other": 0,
     "city_not_other": 0,
     "total_tagged": 0,
-    "total": 470
+    "total": 454
   },
   "out_of_scope": {
     "hidden": 0,
     "examples": []
   },
-  "finished_at": "2026-12-19T05:38:04+00:00"
+  "finished_at": "2026-12-20T05:31:59+00:00"
 }
