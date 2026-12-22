@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-20T05:30:22+00:00",
+  "started_at": "2026-12-22T06:56:58+00:00",
   "sources": {
     "adzuna": {
-      "fetched": 1286,
+      "fetched": 1273,
       "error": null,
-      "after_filter": 477,
-      "after_dedupe": 433
+      "after_filter": 487,
+      "after_dedupe": 456
     },
     "greenhouse": {
-      "fetched": 3349,
+      "fetched": 3332,
       "error": null,
       "boards": {
         "groww": {
@@ -22,47 +22,47 @@
           "after_filter": 0
         },
         "inmobi": {
-          "fetched": 56,
+          "fetched": 55,
           "error": null,
           "after_filter": 0
         },
         "rubrik": {
-          "fetched": 240,
+          "fetched": 238,
           "error": null,
           "after_filter": 2
         },
         "databricks": {
-          "fetched": 745,
+          "fetched": 729,
           "error": null,
           "after_filter": 0
         },
         "stripe": {
-          "fetched": 741,
+          "fetched": 730,
           "error": null,
-          "after_filter": 3
+          "after_filter": 2
         },
         "mongodb": {
-          "fetched": 455,
+          "fetched": 448,
           "error": null,
           "after_filter": 0
         },
         "okta": {
-          "fetched": 331,
+          "fetched": 336,
           "error": null,
           "after_filter": 0
         },
         "twilio": {
-          "fetched": 103,
+          "fetched": 107,
           "error": null,
           "after_filter": 0
         },
         "elastic": {
-          "fetched": 323,
+          "fetched": 329,
           "error": null,
           "after_filter": 0
         },
         "airbnb": {
-          "fetched": 189,
+          "fetched": 195,
           "error": null,
           "after_filter": 0
         },
@@ -72,7 +72,7 @@
           "after_filter": 0
         },
         "highradius": {
-          "fetched": 62,
+          "fetched": 61,
           "error": null,
           "after_filter": 0
         },
@@ -82,25 +82,25 @@
           "after_filter": 1
         }
       },
-      "after_filter": 6,
-      "after_dedupe": 6
+      "after_filter": 5,
+      "after_dedupe": 5
     },
     "lever": {
-      "fetched": 325,
+      "fetched": 322,
       "error": null,
       "boards": {
         "meesho": {
-          "fetched": 64,
+          "fetched": 62,
           "error": null,
-          "after_filter": 1
+          "after_filter": 0
         },
         "cred": {
-          "fetched": 14,
+          "fetched": 15,
           "error": null,
           "after_filter": 0
         },
         "zeta": {
-          "fetched": 32,
+          "fetched": 30,
           "error": null,
           "after_filter": 1
         },
@@ -117,29 +117,47 @@
         "paytm": {
           "fetched": 188,
           "error": null,
-          "after_filter": 15
+          "after_filter": 14
         }
       },
-      "after_filter": 19,
-      "after_dedupe": 17
+      "after_filter": 17,
+      "after_dedupe": 15
     }
   },
   "steps": {
-    "fetched": 4960,
-    "normalized": 4960,
-    "after_filter": 502,
-    "after_dedupe": 454,
+    "fetched": 4927,
+    "normalized": 4927,
+    "after_filter": 509,
+    "after_dedupe": 474,
     "tagged": 0,
-    "after_scope": 454,
-    "final": 454
+    "after_scope": 474,
+    "final": 474
   },
   "dedupe": {
     "removed_by_rule": {
       "url": 0,
-      "fingerprint": 46,
+      "fingerprint": 33,
       "fuzzy": 2
     },
     "examples": [
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:6015937734",
+          "title": "International Sales Process(Voice) - Fresher and Experienced both apply",
+          "company": "Eclick Softwares and Solutions Pvt Ltd",
+          "location": "Kolkata, West Bengal, India",
+          "url": "https://www.adzuna.in/details/6015937734?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:6015849527",
+          "title": "International Sales Process(Voice) - Fresher and Experienced both apply",
+          "company": "Eclick Softwares and Solutions Pvt Ltd",
+          "location": "Kolkata, West Bengal, India",
+          "url": "https://www.adzuna.in/details/6015849527?utm_medium=api&utm_source=167425b9"
+        }
+      },
       {
         "rule": "fingerprint",
         "score": null,
@@ -162,72 +180,54 @@
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6010765783",
+          "id": "adzuna:6012637765",
+          "title": "Hiring for MNC Company- Pune",
+          "company": "Shhambhaawee Services",
+          "location": "Chennai, Tamil Nadu, India",
+          "url": "https://www.adzuna.in/details/6012637765?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:6011406371",
+          "title": "Hiring for MNC Company- Pune",
+          "company": "Shhambhaawee Services",
+          "location": "Chennai, Tamil Nadu, India",
+          "url": "https://www.adzuna.in/details/6011406371?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:6015306230",
+          "title": "Client Relationship Support (Apprentice-12 Months)",
+          "company": "HSBC",
+          "location": "Mumbai, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/6015306230?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:6015306255",
+          "title": "Client Relationship Support (Apprentice - 12 Months)",
+          "company": "HSBC",
+          "location": "Mumbai, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/6015306255?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:6012631414",
           "title": "Graduate Engineer Trainee",
-          "company": "Wabtec Corporation",
+          "company": "GE HealthCare",
           "location": "Bangalore, Karnataka, India",
-          "url": "https://www.adzuna.in/details/6010765783?utm_medium=api&utm_source=167425b9"
+          "url": "https://www.adzuna.in/details/6012631414?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6010124352",
+          "id": "adzuna:6012630662",
           "title": "Graduate Engineer Trainee",
-          "company": "Wabtec",
+          "company": "GE HealthCare",
           "location": "Bangalore, Karnataka, India",
-          "url": "https://www.adzuna.in/details/6010124352?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:6010614278",
-          "title": "Social media executive ( Delhi )",
-          "company": "Naukripay",
-          "location": "Chandni Chowk, North Delhi, India",
-          "url": "https://www.adzuna.in/details/6010614278?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:6009872113",
-          "title": "Social media executive ( Delhi )",
-          "company": "Naukripay",
-          "location": "Chandni Chowk, North Delhi, India",
-          "url": "https://www.adzuna.in/details/6009872113?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:6009167716",
-          "title": "Lighting sales executive ( gurgaon)",
-          "company": "Naukripay",
-          "location": "Mini Sectt., Gurgaon, India",
-          "url": "https://www.adzuna.in/details/6009167716?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:6008719391",
-          "title": "Lighting sales executive ( gurgaon)",
-          "company": "Naukripay",
-          "location": "Mini Sectt., Gurgaon, India",
-          "url": "https://www.adzuna.in/details/6008719391?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:6008705941",
-          "title": "Picker/Packer",
-          "company": "Happiest Resume",
-          "location": "Indore, Madhya Pradesh, India",
-          "url": "https://www.adzuna.in/details/6008705941?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:6008705922",
-          "title": "Picker & Packer",
-          "company": "Happiest Resume",
-          "location": "Indore, Madhya Pradesh, India",
-          "url": "https://www.adzuna.in/details/6008705922?utm_medium=api&utm_source=167425b9"
+          "url": "https://www.adzuna.in/details/6012630662?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -272,8 +272,8 @@
     "from_cache": 0,
     "newly_tagged": 0,
     "fallback": 0,
-    "untagged": 454,
-    "error": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CiCRujUhrWAy6GNosncoo, path: /v1/messages, type: authentication_error)",
+    "untagged": 474,
+    "error": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CiGL6uTqoAWQ64p9hpo8F, path: /v1/messages, type: authentication_error)",
     "usage": {
       "requests": 0,
       "input_tokens": 0,
@@ -286,11 +286,11 @@
     "role_not_other": 0,
     "city_not_other": 0,
     "total_tagged": 0,
-    "total": 454
+    "total": 474
   },
   "out_of_scope": {
     "hidden": 0,
     "examples": []
   },
-  "finished_at": "2026-12-20T05:31:59+00:00"
+  "finished_at": "2026-12-22T06:58:12+00:00"
 }
