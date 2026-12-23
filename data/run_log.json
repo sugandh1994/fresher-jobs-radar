@@ -1,18 +1,18 @@
 {
-  "started_at": "2026-12-22T06:56:58+00:00",
+  "started_at": "2026-12-23T06:24:42+00:00",
   "sources": {
     "adzuna": {
-      "fetched": 1273,
+      "fetched": 1252,
       "error": null,
-      "after_filter": 487,
-      "after_dedupe": 456
+      "after_filter": 501,
+      "after_dedupe": 465
     },
     "greenhouse": {
-      "fetched": 3332,
+      "fetched": 3309,
       "error": null,
       "boards": {
         "groww": {
-          "fetched": 10,
+          "fetched": 8,
           "error": null,
           "after_filter": 0
         },
@@ -22,47 +22,47 @@
           "after_filter": 0
         },
         "inmobi": {
-          "fetched": 55,
+          "fetched": 53,
           "error": null,
           "after_filter": 0
         },
         "rubrik": {
-          "fetched": 238,
+          "fetched": 236,
           "error": null,
           "after_filter": 2
         },
         "databricks": {
-          "fetched": 729,
+          "fetched": 727,
           "error": null,
           "after_filter": 0
         },
         "stripe": {
-          "fetched": 730,
+          "fetched": 727,
           "error": null,
           "after_filter": 2
         },
         "mongodb": {
-          "fetched": 448,
+          "fetched": 446,
           "error": null,
           "after_filter": 0
         },
         "okta": {
-          "fetched": 336,
+          "fetched": 327,
           "error": null,
           "after_filter": 0
         },
         "twilio": {
-          "fetched": 107,
+          "fetched": 109,
           "error": null,
           "after_filter": 0
         },
         "elastic": {
-          "fetched": 329,
+          "fetched": 319,
           "error": null,
           "after_filter": 0
         },
         "airbnb": {
-          "fetched": 195,
+          "fetched": 200,
           "error": null,
           "after_filter": 0
         },
@@ -77,7 +77,7 @@
           "after_filter": 0
         },
         "sigmoid": {
-          "fetched": 47,
+          "fetched": 49,
           "error": null,
           "after_filter": 1
         }
@@ -86,7 +86,7 @@
       "after_dedupe": 5
     },
     "lever": {
-      "fetched": 322,
+      "fetched": 319,
       "error": null,
       "boards": {
         "meesho": {
@@ -112,34 +112,52 @@
         "fampay": {
           "fetched": 9,
           "error": null,
-          "after_filter": 2
+          "after_filter": 1
         },
         "paytm": {
-          "fetched": 188,
+          "fetched": 185,
           "error": null,
-          "after_filter": 14
+          "after_filter": 13
         }
       },
-      "after_filter": 17,
-      "after_dedupe": 15
+      "after_filter": 15,
+      "after_dedupe": 13
     }
   },
   "steps": {
-    "fetched": 4927,
-    "normalized": 4927,
-    "after_filter": 509,
-    "after_dedupe": 474,
+    "fetched": 4880,
+    "normalized": 4880,
+    "after_filter": 521,
+    "after_dedupe": 481,
     "tagged": 0,
-    "after_scope": 474,
-    "final": 474
+    "after_scope": 481,
+    "final": 481
   },
   "dedupe": {
     "removed_by_rule": {
       "url": 0,
-      "fingerprint": 33,
+      "fingerprint": 38,
       "fuzzy": 2
     },
     "examples": [
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:6017416364",
+          "title": "Airport Jobs Air Ticketing Ground Staff , CSA Fresher Job",
+          "company": "Fronix Services",
+          "location": "Guwahati, Kamrup, India",
+          "url": "https://www.adzuna.in/details/6017416364?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:6016378553",
+          "title": "Airport Jobs Air Ticketing Ground Staff , CSA Fresher Job",
+          "company": "Fronix Services",
+          "location": "Guwahati, Kamrup, India",
+          "url": "https://www.adzuna.in/details/6016378553?utm_medium=api&utm_source=167425b9"
+        }
+      },
       {
         "rule": "fingerprint",
         "score": null,
@@ -162,36 +180,36 @@
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6011818282",
-          "title": "Fresher SOftware Developer",
-          "company": "MAK",
-          "location": "Hyderabad, Telangana, India",
-          "url": "https://www.adzuna.in/details/6011818282?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
           "id": "adzuna:6011818301",
           "title": "Fresher-Software-Developer",
           "company": "MAK",
           "location": "Hyderabad, Telangana, India",
           "url": "https://www.adzuna.in/details/6011818301?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:6011818282",
+          "title": "Fresher SOftware Developer",
+          "company": "MAK",
+          "location": "Hyderabad, Telangana, India",
+          "url": "https://www.adzuna.in/details/6011818282?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6012637765",
-          "title": "Hiring for MNC Company- Pune",
-          "company": "Shhambhaawee Services",
-          "location": "Chennai, Tamil Nadu, India",
-          "url": "https://www.adzuna.in/details/6012637765?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6016624661",
+          "title": "CRM executive ( Panipat)",
+          "company": "Naukripay",
+          "location": "Panipat, Haryana, India",
+          "url": "https://www.adzuna.in/details/6016624661?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6011406371",
-          "title": "Hiring for MNC Company- Pune",
-          "company": "Shhambhaawee Services",
-          "location": "Chennai, Tamil Nadu, India",
-          "url": "https://www.adzuna.in/details/6011406371?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6011598497",
+          "title": "CRM executive ( Panipat)",
+          "company": "Naukripay",
+          "location": "Panipat, Haryana, India",
+          "url": "https://www.adzuna.in/details/6011598497?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -210,24 +228,6 @@
           "company": "HSBC",
           "location": "Mumbai, Maharashtra, India",
           "url": "https://www.adzuna.in/details/6015306255?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:6012631414",
-          "title": "Graduate Engineer Trainee",
-          "company": "GE HealthCare",
-          "location": "Bangalore, Karnataka, India",
-          "url": "https://www.adzuna.in/details/6012631414?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:6012630662",
-          "title": "Graduate Engineer Trainee",
-          "company": "GE HealthCare",
-          "location": "Bangalore, Karnataka, India",
-          "url": "https://www.adzuna.in/details/6012630662?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -272,8 +272,8 @@
     "from_cache": 0,
     "newly_tagged": 0,
     "fallback": 0,
-    "untagged": 474,
-    "error": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CiGL6uTqoAWQ64p9hpo8F, path: /v1/messages, type: authentication_error)",
+    "untagged": 481,
+    "error": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CiJBSppoySCKfZ9gqADFA, path: /v1/messages, type: authentication_error)",
     "usage": {
       "requests": 0,
       "input_tokens": 0,
@@ -286,11 +286,11 @@
     "role_not_other": 0,
     "city_not_other": 0,
     "total_tagged": 0,
-    "total": 474
+    "total": 481
   },
   "out_of_scope": {
     "hidden": 0,
     "examples": []
   },
-  "finished_at": "2026-12-22T06:58:12+00:00"
+  "finished_at": "2026-12-23T06:25:52+00:00"
 }
