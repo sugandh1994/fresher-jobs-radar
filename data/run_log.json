@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-23T06:24:42+00:00",
+  "started_at": "2026-12-24T06:34:46+00:00",
   "sources": {
     "adzuna": {
-      "fetched": 1252,
+      "fetched": 1265,
       "error": null,
-      "after_filter": 501,
-      "after_dedupe": 465
+      "after_filter": 460,
+      "after_dedupe": 424
     },
     "greenhouse": {
-      "fetched": 3309,
+      "fetched": 3298,
       "error": null,
       "boards": {
         "groww": {
@@ -17,57 +17,57 @@
           "after_filter": 0
         },
         "druva": {
-          "fetched": 18,
+          "fetched": 17,
           "error": null,
           "after_filter": 0
         },
         "inmobi": {
-          "fetched": 53,
+          "fetched": 54,
           "error": null,
           "after_filter": 0
         },
         "rubrik": {
           "fetched": 236,
           "error": null,
-          "after_filter": 2
+          "after_filter": 3
         },
         "databricks": {
-          "fetched": 727,
+          "fetched": 723,
           "error": null,
           "after_filter": 0
         },
         "stripe": {
-          "fetched": 727,
+          "fetched": 726,
           "error": null,
           "after_filter": 2
         },
         "mongodb": {
-          "fetched": 446,
+          "fetched": 445,
           "error": null,
           "after_filter": 0
         },
         "okta": {
-          "fetched": 327,
+          "fetched": 326,
           "error": null,
           "after_filter": 0
         },
         "twilio": {
-          "fetched": 109,
+          "fetched": 110,
           "error": null,
           "after_filter": 0
         },
         "elastic": {
-          "fetched": 319,
+          "fetched": 315,
           "error": null,
           "after_filter": 0
         },
         "airbnb": {
-          "fetched": 200,
+          "fetched": 198,
           "error": null,
           "after_filter": 0
         },
         "hackerrank": {
-          "fetched": 29,
+          "fetched": 30,
           "error": null,
           "after_filter": 0
         },
@@ -82,15 +82,15 @@
           "after_filter": 1
         }
       },
-      "after_filter": 5,
+      "after_filter": 6,
       "after_dedupe": 5
     },
     "lever": {
-      "fetched": 319,
+      "fetched": 322,
       "error": null,
       "boards": {
         "meesho": {
-          "fetched": 62,
+          "fetched": 63,
           "error": null,
           "after_filter": 0
         },
@@ -115,7 +115,7 @@
           "after_filter": 1
         },
         "paytm": {
-          "fetched": 185,
+          "fetched": 187,
           "error": null,
           "after_filter": 13
         }
@@ -125,39 +125,21 @@
     }
   },
   "steps": {
-    "fetched": 4880,
-    "normalized": 4880,
-    "after_filter": 521,
-    "after_dedupe": 481,
+    "fetched": 4885,
+    "normalized": 4885,
+    "after_filter": 481,
+    "after_dedupe": 441,
     "tagged": 0,
-    "after_scope": 481,
-    "final": 481
+    "after_scope": 441,
+    "final": 441
   },
   "dedupe": {
     "removed_by_rule": {
       "url": 0,
-      "fingerprint": 38,
-      "fuzzy": 2
+      "fingerprint": 37,
+      "fuzzy": 3
     },
     "examples": [
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:6017416364",
-          "title": "Airport Jobs Air Ticketing Ground Staff , CSA Fresher Job",
-          "company": "Fronix Services",
-          "location": "Guwahati, Kamrup, India",
-          "url": "https://www.adzuna.in/details/6017416364?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:6016378553",
-          "title": "Airport Jobs Air Ticketing Ground Staff , CSA Fresher Job",
-          "company": "Fronix Services",
-          "location": "Guwahati, Kamrup, India",
-          "url": "https://www.adzuna.in/details/6016378553?utm_medium=api&utm_source=167425b9"
-        }
-      },
       {
         "rule": "fingerprint",
         "score": null,
@@ -180,54 +162,90 @@
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6011818301",
-          "title": "Fresher-Software-Developer",
-          "company": "MAK",
-          "location": "Hyderabad, Telangana, India",
-          "url": "https://www.adzuna.in/details/6011818301?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6018603290",
+          "title": "Materials Process and Physics Engineer Intern",
+          "company": "Boeing",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/6018603290?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6011818282",
-          "title": "Fresher SOftware Developer",
-          "company": "MAK",
-          "location": "Hyderabad, Telangana, India",
-          "url": "https://www.adzuna.in/details/6011818282?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6018580349",
+          "title": "Materials Process and Physics Engineer Intern",
+          "company": "Boeing",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/6018580349?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6016624661",
-          "title": "CRM executive ( Panipat)",
-          "company": "Naukripay",
-          "location": "Panipat, Haryana, India",
-          "url": "https://www.adzuna.in/details/6016624661?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6018579599",
+          "title": "Intern-Technology",
+          "company": "Emerson",
+          "location": "Noida, Ghaziabad, India",
+          "url": "https://www.adzuna.in/details/6018579599?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6011598497",
-          "title": "CRM executive ( Panipat)",
-          "company": "Naukripay",
-          "location": "Panipat, Haryana, India",
-          "url": "https://www.adzuna.in/details/6011598497?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6017993480",
+          "title": "Intern-Technology",
+          "company": "Emerson",
+          "location": "Noida, Ghaziabad, India",
+          "url": "https://www.adzuna.in/details/6017993480?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6015306230",
-          "title": "Client Relationship Support (Apprentice-12 Months)",
-          "company": "HSBC",
-          "location": "Mumbai, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/6015306230?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6018590749",
+          "title": "Intern-Power Greenfield",
+          "company": "Emerson",
+          "location": "Noida, Ghaziabad, India",
+          "url": "https://www.adzuna.in/details/6018590749?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6015306255",
-          "title": "Client Relationship Support (Apprentice - 12 Months)",
-          "company": "HSBC",
-          "location": "Mumbai, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/6015306255?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6017993483",
+          "title": "Intern-Power Greenfield",
+          "company": "Emerson",
+          "location": "Noida, Ghaziabad, India",
+          "url": "https://www.adzuna.in/details/6017993483?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:6017137860",
+          "title": "HR Trainee",
+          "company": "Smiths Group",
+          "location": "Pune, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/6017137860?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:6016481105",
+          "title": "HR Trainee",
+          "company": "Smiths Group",
+          "location": "Pune, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/6016481105?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fuzzy",
+        "score": 91.30434782608697,
+        "kept": {
+          "id": "adzuna:6018612953",
+          "title": "RTW Intern - Non - Technology",
+          "company": "Morgan Stanley",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/6018612953?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:6018607388",
+          "title": "RTW Intern - Technology",
+          "company": "Morgan Stanley",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/6018607388?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -272,8 +290,8 @@
     "from_cache": 0,
     "newly_tagged": 0,
     "fallback": 0,
-    "untagged": 481,
-    "error": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CiJBSppoySCKfZ9gqADFA, path: /v1/messages, type: authentication_error)",
+    "untagged": 441,
+    "error": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CiL62owjcqZE5f38vVRzT, path: /v1/messages, type: authentication_error)",
     "usage": {
       "requests": 0,
       "input_tokens": 0,
@@ -286,11 +304,11 @@
     "role_not_other": 0,
     "city_not_other": 0,
     "total_tagged": 0,
-    "total": 481
+    "total": 441
   },
   "out_of_scope": {
     "hidden": 0,
     "examples": []
   },
-  "finished_at": "2026-12-23T06:25:52+00:00"
+  "finished_at": "2026-12-24T06:36:04+00:00"
 }
