@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-24T06:34:46+00:00",
+  "started_at": "2026-12-25T06:45:43+00:00",
   "sources": {
     "adzuna": {
-      "fetched": 1265,
+      "fetched": 1276,
       "error": null,
       "after_filter": 460,
-      "after_dedupe": 424
+      "after_dedupe": 428
     },
     "greenhouse": {
-      "fetched": 3298,
+      "fetched": 3273,
       "error": null,
       "boards": {
         "groww": {
@@ -22,42 +22,42 @@
           "after_filter": 0
         },
         "inmobi": {
-          "fetched": 54,
+          "fetched": 55,
           "error": null,
           "after_filter": 0
         },
         "rubrik": {
-          "fetched": 236,
+          "fetched": 234,
           "error": null,
           "after_filter": 3
         },
         "databricks": {
-          "fetched": 723,
+          "fetched": 719,
           "error": null,
           "after_filter": 0
         },
         "stripe": {
-          "fetched": 726,
+          "fetched": 721,
           "error": null,
           "after_filter": 2
         },
         "mongodb": {
-          "fetched": 445,
+          "fetched": 441,
           "error": null,
           "after_filter": 0
         },
         "okta": {
-          "fetched": 326,
+          "fetched": 314,
           "error": null,
           "after_filter": 0
         },
         "twilio": {
-          "fetched": 110,
+          "fetched": 111,
           "error": null,
           "after_filter": 0
         },
         "elastic": {
-          "fetched": 315,
+          "fetched": 316,
           "error": null,
           "after_filter": 0
         },
@@ -77,16 +77,16 @@
           "after_filter": 0
         },
         "sigmoid": {
-          "fetched": 49,
+          "fetched": 48,
           "error": null,
-          "after_filter": 1
+          "after_filter": 0
         }
       },
-      "after_filter": 6,
-      "after_dedupe": 5
+      "after_filter": 5,
+      "after_dedupe": 4
     },
     "lever": {
-      "fetched": 322,
+      "fetched": 323,
       "error": null,
       "boards": {
         "meesho": {
@@ -100,12 +100,12 @@
           "after_filter": 0
         },
         "zeta": {
-          "fetched": 30,
+          "fetched": 31,
           "error": null,
           "after_filter": 1
         },
         "mindtickle": {
-          "fetched": 18,
+          "fetched": 17,
           "error": null,
           "after_filter": 0
         },
@@ -115,7 +115,7 @@
           "after_filter": 1
         },
         "paytm": {
-          "fetched": 187,
+          "fetched": 188,
           "error": null,
           "after_filter": 13
         }
@@ -125,18 +125,18 @@
     }
   },
   "steps": {
-    "fetched": 4885,
-    "normalized": 4885,
-    "after_filter": 481,
-    "after_dedupe": 441,
+    "fetched": 4872,
+    "normalized": 4872,
+    "after_filter": 480,
+    "after_dedupe": 445,
     "tagged": 0,
-    "after_scope": 441,
-    "final": 441
+    "after_scope": 445,
+    "final": 445
   },
   "dedupe": {
     "removed_by_rule": {
       "url": 0,
-      "fingerprint": 37,
+      "fingerprint": 32,
       "fuzzy": 3
     },
     "examples": [
@@ -144,101 +144,101 @@
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6015937734",
-          "title": "International Sales Process(Voice) - Fresher and Experienced both apply",
-          "company": "Eclick Softwares and Solutions Pvt Ltd",
-          "location": "Kolkata, West Bengal, India",
-          "url": "https://www.adzuna.in/details/6015937734?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6020363612",
+          "title": "Mechanical Engineer Fresher",
+          "company": "Tushar Trans Equipment Pvt. Ltd.",
+          "location": "Vadodara, Gujarat, India",
+          "url": "https://www.adzuna.in/details/6020363612?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6015849527",
-          "title": "International Sales Process(Voice) - Fresher and Experienced both apply",
-          "company": "Eclick Softwares and Solutions Pvt Ltd",
-          "location": "Kolkata, West Bengal, India",
-          "url": "https://www.adzuna.in/details/6015849527?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6019327972",
+          "title": "Mechanical Engineer Fresher",
+          "company": "Tushar Trans Equipment Pvt. Ltd.",
+          "location": "Vadodara, Gujarat, India",
+          "url": "https://www.adzuna.in/details/6019327972?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6018603290",
-          "title": "Materials Process and Physics Engineer Intern",
-          "company": "Boeing",
+          "id": "adzuna:6020030943",
+          "title": "Apprentice",
+          "company": "American Express",
           "location": "India",
-          "url": "https://www.adzuna.in/details/6018603290?utm_medium=api&utm_source=167425b9"
+          "url": "https://www.adzuna.in/details/6020030943?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6018580349",
-          "title": "Materials Process and Physics Engineer Intern",
-          "company": "Boeing",
+          "id": "adzuna:6020028772",
+          "title": "Apprentice",
+          "company": "American Express",
           "location": "India",
-          "url": "https://www.adzuna.in/details/6018580349?utm_medium=api&utm_source=167425b9"
+          "url": "https://www.adzuna.in/details/6020028772?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6018579599",
-          "title": "Intern-Technology",
-          "company": "Emerson",
-          "location": "Noida, Ghaziabad, India",
-          "url": "https://www.adzuna.in/details/6018579599?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6020033638",
+          "title": "Interns",
+          "company": "Genpact",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/6020033638?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6017993480",
-          "title": "Intern-Technology",
-          "company": "Emerson",
-          "location": "Noida, Ghaziabad, India",
-          "url": "https://www.adzuna.in/details/6017993480?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6020027901",
+          "title": "Interns",
+          "company": "Genpact",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/6020027901?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6018590749",
-          "title": "Intern-Power Greenfield",
-          "company": "Emerson",
-          "location": "Noida, Ghaziabad, India",
-          "url": "https://www.adzuna.in/details/6018590749?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6020033638",
+          "title": "Interns",
+          "company": "Genpact",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/6020033638?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6017993483",
-          "title": "Intern-Power Greenfield",
-          "company": "Emerson",
-          "location": "Noida, Ghaziabad, India",
-          "url": "https://www.adzuna.in/details/6017993483?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6020025011",
+          "title": "Interns",
+          "company": "Genpact",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/6020025011?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6017137860",
-          "title": "HR Trainee",
-          "company": "Smiths Group",
-          "location": "Pune, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/6017137860?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6020033638",
+          "title": "Interns",
+          "company": "Genpact",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/6020033638?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6016481105",
-          "title": "HR Trainee",
-          "company": "Smiths Group",
-          "location": "Pune, Maharashtra, India",
-          "url": "https://www.adzuna.in/details/6016481105?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6020023483",
+          "title": "Interns",
+          "company": "Genpact",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/6020023483?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fuzzy",
         "score": 91.30434782608697,
         "kept": {
-          "id": "adzuna:6018612953",
+          "id": "adzuna:6020015799",
           "title": "RTW Intern - Non - Technology",
           "company": "Morgan Stanley",
           "location": "India",
-          "url": "https://www.adzuna.in/details/6018612953?utm_medium=api&utm_source=167425b9"
+          "url": "https://www.adzuna.in/details/6020015799?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
           "id": "adzuna:6018607388",
@@ -290,8 +290,8 @@
     "from_cache": 0,
     "newly_tagged": 0,
     "fallback": 0,
-    "untagged": 441,
-    "error": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CiL62owjcqZE5f38vVRzT, path: /v1/messages, type: authentication_error)",
+    "untagged": 445,
+    "error": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CiMzgCT9ym8V33VVfXCCJ, path: /v1/messages, type: authentication_error)",
     "usage": {
       "requests": 0,
       "input_tokens": 0,
@@ -304,11 +304,11 @@
     "role_not_other": 0,
     "city_not_other": 0,
     "total_tagged": 0,
-    "total": 441
+    "total": 445
   },
   "out_of_scope": {
     "hidden": 0,
     "examples": []
   },
-  "finished_at": "2026-12-24T06:36:04+00:00"
+  "finished_at": "2026-12-25T06:47:01+00:00"
 }
