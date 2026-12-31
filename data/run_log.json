@@ -1,20 +1,20 @@
 {
-  "started_at": "2026-12-29T07:33:49+00:00",
+  "started_at": "2026-12-31T07:04:26+00:00",
   "sources": {
     "adzuna": {
-      "fetched": 1230,
+      "fetched": 1255,
       "error": null,
-      "after_filter": 452,
-      "after_dedupe": 419
+      "after_filter": 471,
+      "after_dedupe": 423
     },
     "greenhouse": {
-      "fetched": 3234,
+      "fetched": 3193,
       "error": null,
       "boards": {
         "groww": {
-          "fetched": 8,
+          "fetched": 9,
           "error": null,
-          "after_filter": 0
+          "after_filter": 1
         },
         "druva": {
           "fetched": 19,
@@ -27,27 +27,27 @@
           "after_filter": 0
         },
         "rubrik": {
-          "fetched": 233,
+          "fetched": 235,
           "error": null,
           "after_filter": 3
         },
         "databricks": {
-          "fetched": 699,
+          "fetched": 684,
           "error": null,
           "after_filter": 0
         },
         "stripe": {
-          "fetched": 720,
+          "fetched": 717,
           "error": null,
           "after_filter": 2
         },
         "mongodb": {
-          "fetched": 436,
+          "fetched": 430,
           "error": null,
           "after_filter": 0
         },
         "okta": {
-          "fetched": 308,
+          "fetched": 307,
           "error": null,
           "after_filter": 0
         },
@@ -57,12 +57,12 @@
           "after_filter": 0
         },
         "elastic": {
-          "fetched": 311,
+          "fetched": 295,
           "error": null,
           "after_filter": 0
         },
         "airbnb": {
-          "fetched": 198,
+          "fetched": 197,
           "error": null,
           "after_filter": 0
         },
@@ -72,7 +72,7 @@
           "after_filter": 0
         },
         "highradius": {
-          "fetched": 60,
+          "fetched": 58,
           "error": null,
           "after_filter": 0
         },
@@ -82,20 +82,20 @@
           "after_filter": 0
         }
       },
-      "after_filter": 5,
-      "after_dedupe": 4
+      "after_filter": 6,
+      "after_dedupe": 5
     },
     "lever": {
-      "fetched": 321,
+      "fetched": 317,
       "error": null,
       "boards": {
         "meesho": {
-          "fetched": 63,
+          "fetched": 61,
           "error": null,
           "after_filter": 0
         },
         "cred": {
-          "fetched": 15,
+          "fetched": 12,
           "error": null,
           "after_filter": 0
         },
@@ -115,7 +115,7 @@
           "after_filter": 1
         },
         "paytm": {
-          "fetched": 187,
+          "fetched": 188,
           "error": null,
           "after_filter": 13
         }
@@ -125,109 +125,127 @@
     }
   },
   "steps": {
-    "fetched": 4785,
-    "normalized": 4785,
-    "after_filter": 472,
-    "after_dedupe": 435,
+    "fetched": 4765,
+    "normalized": 4765,
+    "after_filter": 492,
+    "after_dedupe": 441,
     "tagged": 0,
-    "after_scope": 435,
-    "final": 435
+    "after_scope": 441,
+    "final": 441
   },
   "dedupe": {
     "removed_by_rule": {
       "url": 0,
-      "fingerprint": 35,
-      "fuzzy": 2
+      "fingerprint": 47,
+      "fuzzy": 4
     },
     "examples": [
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6021964675",
-          "title": "Associate",
-          "company": "Varun Beverages",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/6021964675?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6026064201",
+          "title": "International Voice Process",
+          "company": "Hucon Solutions India Private Limited",
+          "location": "Hyderabad, Telangana, India",
+          "url": "https://www.adzuna.in/details/6026064201?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6021953664",
-          "title": "Associate",
-          "company": "Varun Beverages",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/6021953664?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6026064154",
+          "title": "International Voice Process",
+          "company": "Hucon Solutions India Private Limited",
+          "location": "Hyderabad, Telangana, India",
+          "url": "https://www.adzuna.in/details/6026064154?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6023695378",
+          "id": "adzuna:6025801696",
           "title": "Intern",
-          "company": "CSC",
+          "company": "IQVIA",
           "location": "Bangalore, Karnataka, India",
-          "url": "https://www.adzuna.in/details/6023695378?utm_medium=api&utm_source=167425b9"
+          "url": "https://www.adzuna.in/details/6025801696?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6023692519",
+          "id": "adzuna:6025233666",
           "title": "Intern",
-          "company": "CSC",
+          "company": "IQVIA",
           "location": "Bangalore, Karnataka, India",
-          "url": "https://www.adzuna.in/details/6023692519?utm_medium=api&utm_source=167425b9"
+          "url": "https://www.adzuna.in/details/6025233666?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6023695931",
-          "title": "Intern",
-          "company": "GE Vernova",
-          "location": "Bangalore, Karnataka, India",
-          "url": "https://www.adzuna.in/details/6023695931?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6026064201",
+          "title": "International Voice Process",
+          "company": "Hucon Solutions India Private Limited",
+          "location": "Hyderabad, Telangana, India",
+          "url": "https://www.adzuna.in/details/6026064201?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6023286693",
-          "title": "Intern",
-          "company": "GE Vernova",
-          "location": "Bangalore, Karnataka, India",
-          "url": "https://www.adzuna.in/details/6023286693?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6025056685",
+          "title": "International Voice Process",
+          "company": "Hucon Solutions India Private Limited",
+          "location": "Hyderabad, Telangana, India",
+          "url": "https://www.adzuna.in/details/6025056685?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6021983265",
-          "title": "IN_Intern/Trainee",
-          "company": "PricewaterhouseCoopers",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/6021983265?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6026064201",
+          "title": "International Voice Process",
+          "company": "Hucon Solutions India Private Limited",
+          "location": "Hyderabad, Telangana, India",
+          "url": "https://www.adzuna.in/details/6026064201?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6021982308",
-          "title": "IN_Intern/Trainee",
-          "company": "PricewaterhouseCoopers",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/6021982308?utm_medium=api&utm_source=167425b9"
+          "id": "adzuna:6025056681",
+          "title": "International voice process",
+          "company": "Hucon Solutions India Private Limited",
+          "location": "Hyderabad, Telangana, India",
+          "url": "https://www.adzuna.in/details/6025056681?utm_medium=api&utm_source=167425b9"
         }
       },
       {
         "rule": "fingerprint",
         "score": null,
         "kept": {
-          "id": "adzuna:6021983265",
-          "title": "IN_Intern/Trainee",
-          "company": "PricewaterhouseCoopers",
+          "id": "adzuna:6025798603",
+          "title": "Intern - Product Cost Work",
+          "company": "Rolls-Royce",
           "location": "India",
-          "url": "https://www.adzuna.in/details/6021983265?utm_medium=api&utm_source=167425b9"
+          "url": "https://www.adzuna.in/details/6025798603?utm_medium=api&utm_source=167425b9"
         },
         "dropped": {
-          "id": "adzuna:6021977794",
-          "title": "IN_Intern/Trainee",
-          "company": "PricewaterhouseCoopers",
+          "id": "adzuna:6025796576",
+          "title": "Intern - Product Cost Work",
+          "company": "Rolls-Royce",
           "location": "India",
-          "url": "https://www.adzuna.in/details/6021977794?utm_medium=api&utm_source=167425b9"
+          "url": "https://www.adzuna.in/details/6025796576?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fuzzy",
+        "score": 93.10344827586206,
+        "kept": {
+          "id": "adzuna:6026064201",
+          "title": "International Voice Process",
+          "company": "Hucon Solutions India Private Limited",
+          "location": "Hyderabad, Telangana, India",
+          "url": "https://www.adzuna.in/details/6026064201?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:6025056683",
+          "title": "International Non Voice Process",
+          "company": "Hucon Solutions India Private Limited",
+          "location": "Hyderabad, Telangana, India",
+          "url": "https://www.adzuna.in/details/6025056683?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -246,6 +264,24 @@
           "company": "FyerX",
           "location": "Kenchanahalli, Bangalore, India",
           "url": "https://www.adzuna.in/details/6023683291?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fuzzy",
+        "score": 91.17647058823529,
+        "kept": {
+          "id": "adzuna:6025793980",
+          "title": "Business Advisory New Associate",
+          "company": "Accenture",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/6025793980?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:6025788463",
+          "title": "Business Advisory New Associate-Voice",
+          "company": "Accenture",
+          "location": "India",
+          "url": "https://www.adzuna.in/details/6025788463?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -272,8 +308,8 @@
     "from_cache": 0,
     "newly_tagged": 0,
     "fallback": 0,
-    "untagged": 435,
-    "error": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CiVdZuX6QSrqkpRk5Prt3, path: /v1/messages, type: authentication_error)",
+    "untagged": 441,
+    "error": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CiZNxw2o9W5prn2b7Cxq1, path: /v1/messages, type: authentication_error)",
     "usage": {
       "requests": 0,
       "input_tokens": 0,
@@ -286,11 +322,11 @@
     "role_not_other": 0,
     "city_not_other": 0,
     "total_tagged": 0,
-    "total": 435
+    "total": 441
   },
   "out_of_scope": {
     "hidden": 0,
     "examples": []
   },
-  "finished_at": "2026-12-29T07:34:58+00:00"
+  "finished_at": "2026-12-31T07:05:51+00:00"
 }
