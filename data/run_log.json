@@ -1,14 +1,14 @@
 {
-  "started_at": "2027-01-01T07:28:13+00:00",
+  "started_at": "2027-01-02T06:56:23+00:00",
   "sources": {
     "adzuna": {
-      "fetched": 1256,
+      "fetched": 1241,
       "error": null,
-      "after_filter": 458,
-      "after_dedupe": 431
+      "after_filter": 454,
+      "after_dedupe": 426
     },
     "greenhouse": {
-      "fetched": 3189,
+      "fetched": 3188,
       "error": null,
       "boards": {
         "groww": {
@@ -37,7 +37,7 @@
           "after_filter": 0
         },
         "stripe": {
-          "fetched": 717,
+          "fetched": 716,
           "error": null,
           "after_filter": 2
         },
@@ -125,21 +125,39 @@
     }
   },
   "steps": {
-    "fetched": 4763,
-    "normalized": 4763,
-    "after_filter": 479,
-    "after_dedupe": 449,
+    "fetched": 4747,
+    "normalized": 4747,
+    "after_filter": 475,
+    "after_dedupe": 444,
     "tagged": 0,
-    "after_scope": 449,
-    "final": 449
+    "after_scope": 444,
+    "final": 444
   },
   "dedupe": {
     "removed_by_rule": {
       "url": 0,
-      "fingerprint": 28,
+      "fingerprint": 29,
       "fuzzy": 2
     },
     "examples": [
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
+          "id": "adzuna:6028149420",
+          "title": "Associate - Accounts Payable(US Shifts) - Mumbai 5 days WFO (B.com/BBA/BAF - Freshers Only)",
+          "company": "WNS Global Services",
+          "location": "Mumbai, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/6028149420?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:6027969546",
+          "title": "Associate - Accounts Payable(US Shifts) - Mumbai 5 days WFO (B.com/BBA/BAF - Freshers Only)",
+          "company": "WNS Global Services",
+          "location": "Mumbai, Maharashtra, India",
+          "url": "https://www.adzuna.in/details/6027969546?utm_medium=api&utm_source=167425b9"
+        }
+      },
       {
         "rule": "fingerprint",
         "score": null,
@@ -180,6 +198,24 @@
         "rule": "fingerprint",
         "score": null,
         "kept": {
+          "id": "adzuna:6025801696",
+          "title": "Intern",
+          "company": "IQVIA",
+          "location": "Bangalore, Karnataka, India",
+          "url": "https://www.adzuna.in/details/6025801696?utm_medium=api&utm_source=167425b9"
+        },
+        "dropped": {
+          "id": "adzuna:6025233666",
+          "title": "Intern",
+          "company": "IQVIA",
+          "location": "Bangalore, Karnataka, India",
+          "url": "https://www.adzuna.in/details/6025233666?utm_medium=api&utm_source=167425b9"
+        }
+      },
+      {
+        "rule": "fingerprint",
+        "score": null,
+        "kept": {
           "id": "adzuna:6026064201",
           "title": "International Voice Process",
           "company": "Hucon Solutions India Private Limited",
@@ -192,42 +228,6 @@
           "company": "Hucon Solutions India Private Limited",
           "location": "Hyderabad, Telangana, India",
           "url": "https://www.adzuna.in/details/6025056681?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:6026064201",
-          "title": "International Voice Process",
-          "company": "Hucon Solutions India Private Limited",
-          "location": "Hyderabad, Telangana, India",
-          "url": "https://www.adzuna.in/details/6026064201?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:6025056685",
-          "title": "International Voice Process",
-          "company": "Hucon Solutions India Private Limited",
-          "location": "Hyderabad, Telangana, India",
-          "url": "https://www.adzuna.in/details/6025056685?utm_medium=api&utm_source=167425b9"
-        }
-      },
-      {
-        "rule": "fingerprint",
-        "score": null,
-        "kept": {
-          "id": "adzuna:6025798603",
-          "title": "Intern - Product Cost Work",
-          "company": "Rolls-Royce",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/6025798603?utm_medium=api&utm_source=167425b9"
-        },
-        "dropped": {
-          "id": "adzuna:6025796576",
-          "title": "Intern - Product Cost Work",
-          "company": "Rolls-Royce",
-          "location": "India",
-          "url": "https://www.adzuna.in/details/6025796576?utm_medium=api&utm_source=167425b9"
         }
       },
       {
@@ -272,8 +272,8 @@
     "from_cache": 0,
     "newly_tagged": 0,
     "fallback": 0,
-    "untagged": 449,
-    "error": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CibJaEi4v6zcRwWcWESXG, path: /v1/messages, type: authentication_error)",
+    "untagged": 444,
+    "error": "AuthenticationError: 401 invalid x-api-key (request_id: req_011Cid9xQ4DgfiJQZYnaZUjY, path: /v1/messages, type: authentication_error)",
     "usage": {
       "requests": 0,
       "input_tokens": 0,
@@ -286,11 +286,11 @@
     "role_not_other": 0,
     "city_not_other": 0,
     "total_tagged": 0,
-    "total": 449
+    "total": 444
   },
   "out_of_scope": {
     "hidden": 0,
     "examples": []
   },
-  "finished_at": "2027-01-01T07:29:27+00:00"
+  "finished_at": "2027-01-02T06:57:37+00:00"
 }
